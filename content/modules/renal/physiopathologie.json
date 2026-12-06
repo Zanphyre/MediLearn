@@ -1,0 +1,40 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Les 3 mécanismes de l'**insuffisance rénale aiguë** ?", "a": "**Fonctionnelle** (pré-rénale : manque de sang), **organique** (rein abîmé), **obstructive** (post-rénale : obstacle à l'écoulement de l'urine)." },
+    { "id": "p2", "q": "Causes d'IRA **fonctionnelle** ?", "a": "**Déshydratation**, hémorragie, insuffisance cardiaque, association **AINS + IEC/sartan + diurétique**." },
+    { "id": "p3", "q": "Quel examen simple dépiste une IRA **obstructive** ?", "a": "L'**échographie** des reins et des voies urinaires (cavités dilatées)." },
+    { "id": "p4", "q": "Comment le glomérule maintient-il sa filtration quand la pression baisse ?", "a": "Il **dilate l'artériole d'entrée** (prostaglandines) et **contracte l'artériole de sortie** (angiotensine II)." },
+    { "id": "p5", "q": "Pourquoi l'association AINS + IEC + diurétique est-elle dangereuse pour le rein ?", "a": "AINS : l'entrée du glomérule se ferme. IEC : la sortie s'ouvre. Diurétique : moins de volume. La **pression de filtration s'effondre**." },
+    { "id": "p6", "q": "Pourquoi l'insuffisance rénale chronique donne-t-elle une **anémie** ?", "a": "Le rein produit moins d'**EPO**, qui stimule la fabrication des globules rouges." },
+    { "id": "p7", "q": "Pourquoi l'IRC donne-t-elle une **hyperkaliémie** ?", "a": "Le rein n'élimine plus assez le **potassium**." },
+    { "id": "p8", "q": "Comment dépiste-t-on l'IRC chez les diabétiques et hypertendus ?", "a": "**Créatinine** (DFG estimé) et recherche d'**albumine dans les urines**." },
+    { "id": "p9", "q": "Une **hyponatrémie** traduit en général… ?", "a": "**Un excès d'eau** par rapport au sel (et non un simple manque de sel)." },
+    { "id": "p10", "q": "Danger d'une hyponatrémie sévère et rapide ?", "a": "**Œdème cérébral** : confusion, convulsions." },
+    { "id": "p11", "q": "Situation typique d'**hypernatrémie** ?", "a": "La **personne âgée qui ne boit pas assez** (soif diminuée) : manque d'eau." },
+    { "id": "p12", "q": "Médicaments qui donnent une **hypokaliémie** ? Une **hyperkaliémie** ?", "a": "**Hypo** : diurétiques de l'anse et thiazidiques. **Hyper** : IEC, sartans, spironolactone (et l'insuffisance rénale)." },
+    { "id": "p13", "q": "Pourquoi la pyélonéphrite donne-t-elle de la fièvre et pas la cystite ?", "a": "Elle atteint le **tissu du rein**, très vascularisé : la réaction est générale et la bactérie peut passer dans le sang. La cystite reste superficielle." },
+    { "id": "p14", "q": "Pourquoi une infection urinaire avec obstacle est-elle une urgence ?", "a": "L'urine infectée ne s'écoule plus : risque de **septicémie**. Il faut **drainer**." },
+    { "id": "p15", "q": "Mécanisme de la douleur de la **colique néphrétique** ?", "a": "L'uretère se contracte contre le **calcul** et le rein se **dilate** en amont (mise en tension)." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Classe ces causes : un gros adénome de la prostate qui bloque la vessie donne une insuffisance rénale…", "options": ["Fonctionnelle", "Organique", "Obstructive"], "answer": [2], "explication": "L'urine ne peut plus s'écouler : c'est une cause post-rénale, diagnostiquée par l'échographie et traitée par sondage." },
+    { "id": "pq2", "q": "Une personne âgée déshydratée par une gastro-entérite a une créatinine élevée. Quelles propositions sont justes ?", "options": ["Il s'agit probablement d'une IRA fonctionnelle", "La réhydratation peut la corriger", "Il faut suspendre temporairement IEC et diurétiques", "Il faut lui donner un AINS pour la douleur"], "answer": [0, 1, 2], "explication": "Les AINS aggraveraient la chute de filtration." },
+    { "id": "pq3", "q": "Complications attendues de l'insuffisance rénale chronique avancée :", "options": ["Anémie", "Hyperkaliémie", "Acidose", "Hypertension", "Hypoglycémie systématique"], "answer": [0, 1, 2, 3], "explication": "Chaque fonction perdue du rein donne une complication." },
+    { "id": "pq4", "q": "Une patiente sous diurétique thiazidique a une natrémie à 126 mmol/L. Cela signifie :", "options": ["Une hyponatrémie", "Un excès relatif d'eau par rapport au sel", "Un risque de confusion si elle est sévère", "Une hypernatrémie"], "answer": [0, 1, 2], "explication": "Les thiazidiques sont une cause classique d'hyponatrémie, surtout chez la femme âgée." },
+    { "id": "pq5", "q": "Pourquoi les IEC/sartans protègent-ils les reins des diabétiques ?", "options": ["Ils diminuent la pression dans les glomérules", "Ils réduisent la fuite d'albumine", "Ils guérissent le diabète", "Ils augmentent l'EPO"], "answer": [0, 1], "explication": "En dilatant l'artériole de sortie, ils soulagent les glomérules surchargés." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "titre": "Une créatinine qui grimpe pendant la canicule",
+      "contexte": "Mme G., 81 ans, hypertendue, est traitée par **ramipril** (IEC) et **hydrochlorothiazide**. Pendant la canicule, elle boit peu et prend de l'**ibuprofène** pour son arthrose. Elle est fatiguée et urine peu. **Créatinine** : 210 µmol/L (contre 85 il y a 3 mois). **Kaliémie** : 6,1 mmol/L.",
+      "etapes": [
+        { "q": "De quel type d'insuffisance rénale aiguë s'agit-il probablement ?", "options": ["Fonctionnelle (pré-rénale)", "Obstructive", "Une insuffisance rénale chronique ancienne"], "answer": [0], "explication": "Déshydratation + médicaments qui diminuent la filtration : IRA fonctionnelle. La créatinine était normale 3 mois plus tôt." },
+        { "q": "Explique le rôle de chaque médicament :", "options": ["Ibuprofène : bloque les prostaglandines qui dilatent l'artériole d'entrée", "Ramipril : bloque l'angiotensine II qui contracte l'artériole de sortie", "Hydrochlorothiazide : diminue le volume sanguin", "Ces trois médicaments n'ont aucun effet sur le rein"], "answer": [0, 1, 2], "explication": "C'est la « triple association » à éviter, surtout chez le sujet âgé." },
+        { "q": "Pourquoi la kaliémie est-elle élevée ?", "options": ["Le rein filtre moins et élimine moins de potassium", "L'IEC diminue l'aldostérone, qui fait éliminer le potassium", "Elle a mangé trop de sel"], "answer": [0, 1], "explication": "Insuffisance rénale + IEC : deux causes d'hyperkaliémie, avec un risque de trouble du rythme (ECG)." },
+        { "q": "Quelle prise en charge ?", "options": ["Réhydrater", "Arrêter l'ibuprofène", "Suspendre temporairement IEC et diurétique", "Surveiller l'ECG et la kaliémie", "Préférer le paracétamol pour l'arthrose"], "answer": [0, 1, 2, 3, 4], "explication": "Une IRA fonctionnelle prise à temps est réversible." }
+      ],
+      "conclusion": "IRA fonctionnelle : le rein sain reçoit trop peu de sang. AINS + IEC + diurétique + déshydratation font chuter la pression de filtration. Réhydrater, arrêter les médicaments en cause, surveiller le potassium."
+    }
+  ]
+}

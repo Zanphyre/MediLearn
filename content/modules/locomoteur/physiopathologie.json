@@ -1,0 +1,41 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Les 4 signes de l'inflammation et leurs mécanismes ?", "a": "**Rougeur et chaleur** : vasodilatation. **Gonflement** : vaisseaux perméables (œdème). **Douleur** : médiateurs (prostaglandines) qui sensibilisent les nerfs." },
+    { "id": "p2", "q": "COX-1 vs COX-2 ?", "a": "**COX-1** : permanente, prostaglandines utiles (estomac, rein, plaquettes). **COX-2** : surtout produite pendant l'**inflammation**." },
+    { "id": "p3", "q": "Pourquoi les AINS abîment-ils l'estomac et le rein ?", "a": "En bloquant la **COX-1**, ils suppriment les prostaglandines qui **protègent l'estomac** et maintiennent le **débit sanguin rénal**." },
+    { "id": "p4", "q": "Pourquoi l'effet antiagrégant de l'aspirine dure-t-il plusieurs jours ?", "a": "Elle bloque **irréversiblement** la COX-1 des plaquettes, qui n'ont **pas de noyau** et ne peuvent pas refabriquer l'enzyme (durée de vie 7 à 10 jours)." },
+    { "id": "p5", "q": "Qu'est-ce qu'un **ostéophyte** ?", "a": "Une excroissance osseuse (« bec de perroquet ») qui se forme au bord d'une articulation arthrosique." },
+    { "id": "p6", "q": "Pourquoi l'activité physique est-elle recommandée dans l'arthrose ?", "a": "Le **renforcement musculaire** protège l'articulation et la **perte de poids** diminue la charge (genou)." },
+    { "id": "p7", "q": "Mécanisme de la **polyarthrite rhumatoïde** ?", "a": "Maladie **auto-immune** : inflammation de la **membrane synoviale** (synovite), avec TNF-alpha et IL-6, qui **érode** cartilage et os." },
+    { "id": "p8", "q": "Signes typiques de la polyarthrite rhumatoïde ?", "a": "Douleurs **inflammatoires**, raideur matinale > 1 h, atteinte **symétrique** des **petites articulations des mains et poignets**." },
+    { "id": "p9", "q": "Que ciblent les **anti-TNF** ? Principal risque ?", "a": "Le **TNF-alpha**, cytokine de l'inflammation. Risque : **infections** (défenses diminuées)." },
+    { "id": "p10", "q": "D'où vient l'**acide urique** ?", "a": "De la dégradation des **purines** (ADN ; abats, charcuterie, bière…)." },
+    { "id": "p11", "q": "Mécanisme de la **crise de goutte** ?", "a": "L'acide urique en excès précipite en **cristaux** dans l'articulation ; les globules blancs les attaquent → inflammation explosive (souvent le **gros orteil**)." },
+    { "id": "p12", "q": "Mécanisme de l'**allopurinol** ?", "a": "Il bloque la **xanthine oxydase**, l'enzyme qui fabrique l'acide urique (prévention des crises)." },
+    { "id": "p13", "q": "Pourquoi la ménopause favorise-t-elle l'ostéoporose ?", "a": "Les **œstrogènes** freinaient les **ostéoclastes** ; leur chute accélère la résorption osseuse." },
+    { "id": "p14", "q": "Pourquoi les corticoïdes au long cours donnent-ils une ostéoporose ?", "a": "Le cortisol **freine les ostéoblastes** (moins de formation osseuse)." },
+    { "id": "p15", "q": "Douleur **nociceptive** vs **neuropathique** ?", "a": "**Nociceptive** : capteurs stimulés par une lésion des tissus. **Neuropathique** : le **système nerveux lui-même** est lésé (brûlures, décharges électriques)." },
+    { "id": "p16", "q": "Traitements de la douleur neuropathique ?", "a": "Certains **antiépileptiques** (gabapentine, prégabaline) et **antidépresseurs** (amitriptyline, duloxétine) ; peu sensible aux antalgiques classiques." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Quels effets des AINS s'expliquent par le blocage de la **COX-1** ?", "options": ["Ulcère gastrique", "Insuffisance rénale", "Saignements", "Diminution de l'inflammation"], "answer": [0, 1, 2], "explication": "L'effet anti-inflammatoire passe surtout par le blocage de la COX-2." },
+    { "id": "pq2", "q": "Une femme de 45 ans a des douleurs et gonflements des deux poignets et des doigts, qui la réveillent la nuit, avec une raideur matinale de 2 heures. On évoque :", "options": ["Une polyarthrite rhumatoïde", "Une arthrose", "Une crise de goutte", "Une entorse"], "answer": [0], "explication": "Atteinte inflammatoire, symétrique, des petites articulations des mains." },
+    { "id": "pq3", "q": "Un homme se réveille la nuit avec un gros orteil rouge, chaud et extrêmement douloureux après un repas riche et arrosé. Il prend un diurétique. Quelles propositions sont justes ?", "options": ["Il faut évoquer une crise de goutte", "Le diurétique peut favoriser l'hyperuricémie", "La colchicine peut calmer la crise", "L'allopurinol se débute pendant la crise pour la calmer"], "answer": [0, 1, 2], "explication": "L'allopurinol est un traitement de fond, qui prévient les crises ; il ne calme pas la crise aiguë." },
+    { "id": "pq4", "q": "Les bisphosphonates :", "options": ["Freinent les ostéoclastes", "Traitent l'ostéoporose", "Détruisent le cartilage", "Sont associés si besoin à la vitamine D et au calcium"], "answer": [0, 1, 3], "explication": "Ils diminuent la résorption osseuse." },
+    { "id": "pq5", "q": "Une douleur à type de brûlures et de décharges électriques après un zona évoque :", "options": ["Une douleur neuropathique", "Une douleur nociceptive inflammatoire", "Une crise de goutte"], "answer": [0], "explication": "Le virus a lésé le nerf : la douleur est neuropathique, traitée par exemple par gabapentine ou prégabaline." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "titre": "Des mains qui se raidissent le matin",
+      "contexte": "Mme N., 42 ans, a depuis 3 mois des **douleurs et gonflements des poignets et des doigts des deux mains**. Elle met **plus d'une heure** à « dérouiller » le matin et les douleurs la réveillent la nuit. Prise de sang : **CRP élevée** (marqueur d'inflammation), **anticorps anti-CCP positifs**.",
+      "etapes": [
+        { "q": "Quel diagnostic retenir ?", "options": ["Une polyarthrite rhumatoïde", "Une arthrose des mains", "Une goutte", "Une ostéoporose"], "answer": [0], "explication": "Atteinte inflammatoire, symétrique, des petites articulations, avec anti-CCP : polyarthrite rhumatoïde." },
+        { "q": "Que se passe-t-il dans ses articulations ?", "options": ["La membrane synoviale est enflammée par une réaction auto-immune", "Le cartilage s'use par simple surcharge mécanique", "Des cristaux d'acide urique se déposent"], "answer": [0], "explication": "La synovite produit des cytokines (TNF-alpha, IL-6) qui érodent cartilage et os." },
+        { "q": "Pourquoi faut-il traiter rapidement ?", "options": ["Pour éviter la destruction et la déformation des articulations", "Parce que la maladie guérit seule en quelques jours", "Ce n'est pas nécessaire"], "answer": [0], "explication": "Les érosions sont irréversibles : on traite tôt pour les prévenir." },
+        { "q": "Quel traitement de fond est proposé en premier ?", "options": ["Méthotrexate, une fois par semaine", "Paracétamol seul", "Allopurinol", "Méthotrexate tous les jours"], "answer": [0], "explication": "Le méthotrexate se prend une fois par semaine (jamais quotidiennement), avec de l'acide folique. Si besoin, on ajoute une biothérapie (anti-TNF…)." }
+      ],
+      "conclusion": "Polyarthrite rhumatoïde : synovite auto-immune (TNF-alpha, IL-6) qui érode les articulations. Traiter tôt par méthotrexate hebdomadaire, puis biothérapies si besoin, en surveillant le risque infectieux."
+    }
+  ]
+}

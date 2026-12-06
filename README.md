@@ -9,7 +9,10 @@ Application web (PWA) pour se construire une culture générale médicale solide
 - **10 modules** : le langage médical, cellule et tissus, homéostasie et bases du médicament, puis les 7 grands appareils (cardiovasculaire, respiratoire, rein, nerveux, digestif, endocrinien, locomoteur).
 - **Leçons** illustrées : schémas SVG interactifs (clic sur chaque élément) et images libres de droits (Wikimedia Commons, planches du Gray's Anatomy), avec leurs sources.
 - **Termes médicaux survolables** et **glossaire** généré automatiquement.
-- **Flashcards en répétition espacée** (variante de SM-2, comme Anki), révisions entrelacées entre modules, raccourcis clavier.
+- **Physiopathologie** pour chaque appareil (HTA, asthme, insuffisance rénale, AVC, diabète, arthrose…), avec ses propres cartes, QCM et cas.
+- **Flashcards en répétition espacée avec FSRS** (l'algorithme récent d'Anki), rétention cible réglable (85/90/95 %), progression SM-2 migrée automatiquement.
+- **Révisions mélangées** : cartes de plusieurs modules entrelacées (jamais deux du même module d'affilée), modules au choix, ou révision bloc par bloc.
+- **Schémas à compléter** (légendes masquées, en liste ou de mémoire) et **flux à remettre dans l'ordre** (circulation, trajet de l'urine, potentiel d'action…).
 - **QCM** au format EDN (plusieurs réponses justes possibles) et **cas cliniques** en dossiers progressifs.
 - **Tableau de bord** : cartes à réviser, série de jours, activité sur 30 jours, progression par module.
 - **PWA** : installable sur Mac (Safari › Fichier › Ajouter au Dock) et iPhone, fonctionne hors ligne.
@@ -35,7 +38,11 @@ Chaque module est un dossier `content/modules/<id>/` avec deux fichiers :
   - `@schema: fichier.svg | légende` : schéma interactif de `assets/schemas/` (les éléments portant `data-title` et `data-info` sont cliquables).
 - `exercices.json` : `flashcards` (`id`, `q`, `a`), `qcm` (`id`, `q`, `options`, `answer` = indices des bonnes réponses, `explication`) et `cas` (`id`, `titre`, `contexte`, `etapes`, `conclusion`).
 
+Deux fichiers optionnels ajoutent l'onglet physiopathologie : `physiopathologie.md` (même syntaxe) et `physiopathologie.json` (même format qu'`exercices.json`, ids distincts : `p1`, `pq1`, `pc1`…).
+
 Puis déclarer le module dans `content/index.json` (liste `modules` et une `part`).
+
+Les exercices de schémas et de flux sont déclarés dans `content/schemas.json`. Un groupe SVG peut porter `data-anchor="x,y"` pour placer le numéro de l'exercice.
 
 > Ne pas changer l'`id` d'une carte existante : la progression y est rattachée.
 
@@ -45,7 +52,7 @@ Puis déclarer le module dans `content/index.json` (liste `modules` et une `part
 index.html, css/, manifest.webmanifest, sw.js   coquille de l'app (PWA)
 js/app.js       routeur et vues
 js/store.js     stockage de la progression (adapter local, prêt pour une synchro)
-js/srs.js       algorithme de répétition espacée
+js/srs.js       algorithme de répétition espacée (FSRS-4.5)
 js/markdown.js  rendu Markdown + extensions
 js/content.js   chargement du contenu
 content/        leçons et exercices

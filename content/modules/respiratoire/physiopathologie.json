@@ -1,0 +1,40 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Trouble ventilatoire **obstructif** : définition et exemples ?", "a": "Bronches rétrécies, l'air sort mal : **VEMS/CV < 0,7**. Ex. : **asthme**, **BPCO**." },
+    { "id": "p2", "q": "Trouble ventilatoire **restrictif** : définition et exemples ?", "a": "Poumons plus petits ou moins dilatables : volumes diminués. Ex. : **fibrose pulmonaire**, déformations du thorax, maladies neuromusculaires." },
+    { "id": "p3", "q": "Les 3 anomalies de l'asthme ?", "a": "**Inflammation chronique** (souvent allergique, éosinophiles), **hyperréactivité bronchique**, et lors des crises **bronchospasme + œdème + mucus**." },
+    { "id": "p4", "q": "Quel test montre la **réversibilité** de l'obstruction dans l'asthme ?", "a": "La spirométrie avant/après **bronchodilatateur** : le VEMS s'améliore nettement." },
+    { "id": "p5", "q": "Pourquoi le traitement de fond de l'asthme repose-t-il sur les corticoïdes inhalés ?", "a": "Parce que c'est l'**inflammation** qui entretient la maladie et l'hyperréactivité ; les bronchodilatateurs ne traitent que le spasme." },
+    { "id": "p6", "q": "Qu'est-ce que l'**emphysème** ?", "a": "La **destruction des parois alvéolaires** (BPCO) : surface d'échange réduite et perte d'élasticité, l'air reste piégé." },
+    { "id": "p7", "q": "Seul traitement qui freine l'évolution de la BPCO ?", "a": "L'**arrêt du tabac**." },
+    { "id": "p8", "q": "Pourquoi être prudent avec l'oxygène dans une BPCO sévère ?", "a": "Certains patients sont **hypercapniques** : trop d'O₂ peut diminuer leur ventilation et aggraver l'excès de CO₂. Objectif SpO₂ **88 à 92 %**." },
+    { "id": "p9", "q": "Qu'est-ce que l'**hypercapnie** ?", "a": "Un **excès de CO₂** dans le sang artériel, par ventilation insuffisante." },
+    { "id": "p10", "q": "Mécanisme de l'hypoxémie dans la **pneumonie** ?", "a": "Les alvéoles remplies de pus ne sont plus ventilées mais encore irriguées : **effet shunt** (le sang ressort non oxygéné)." },
+    { "id": "p11", "q": "Mécanisme de l'**embolie pulmonaire** ?", "a": "Un caillot bloque une artère pulmonaire : alvéoles **ventilées mais non irriguées** (espace mort), hypoxémie, surcharge du **ventricule droit**." },
+    { "id": "p12", "q": "À quoi sert le dosage des **D-dimères** ?", "a": "À **écarter** une thrombose ou une embolie pulmonaire quand le risque clinique est faible (s'ils sont normaux)." },
+    { "id": "p13", "q": "Insuffisance respiratoire **hypoxémique** vs **hypercapnique** ?", "a": "**Hypoxémique** : O₂ bas, CO₂ normal (problème d'échange). **Hypercapnique** : O₂ bas et **CO₂ élevé** (ventilation insuffisante)." },
+    { "id": "p14", "q": "Pourquoi un surdosage en morphine tue-t-il ?", "a": "Il déprime les **centres respiratoires du tronc cérébral** : hypoventilation, hypercapnie, arrêt respiratoire. Antidote : **naloxone**." },
+    { "id": "p15", "q": "Antibiotique de 1re intention d'une pneumonie de l'adulte sans facteur de risque ?", "a": "L'**amoxicilline** (cible le pneumocoque)." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Un rapport VEMS/CV à 0,55 indique :", "options": ["Un trouble ventilatoire obstructif", "Un trouble restrictif", "Une spirométrie normale", "Une maladie comme l'asthme ou la BPCO est possible"], "answer": [0, 3], "explication": "Un rapport de Tiffeneau inférieur à 0,7 définit l'obstruction." },
+    { "id": "pq2", "q": "Dans l'asthme :", "options": ["L'inflammation est souvent allergique", "Les bronches sont hyperréactives", "L'obstruction est réversible", "Les alvéoles sont détruites", "Le froid et l'effort peuvent déclencher une crise"], "answer": [0, 1, 2, 4], "explication": "La destruction des alvéoles (emphysème) caractérise la BPCO." },
+    { "id": "pq3", "q": "Différences entre pneumonie et embolie pulmonaire :", "options": ["Pneumonie : alvéoles non ventilées mais irriguées (shunt)", "Embolie : alvéoles ventilées mais non irriguées (espace mort)", "Les deux peuvent donner une hypoxémie", "L'embolie se traite par antibiotique"], "answer": [0, 1, 2], "explication": "L'embolie se traite par anticoagulant ; la pneumonie bactérienne par antibiotique." },
+    { "id": "pq4", "q": "Un patient en overdose d'héroïne respire 4 fois par minute. Quelles anomalies attend-on à la gazométrie ?", "options": ["O₂ bas", "CO₂ élevé", "CO₂ bas", "Insuffisance respiratoire hypercapnique"], "answer": [0, 1, 3], "explication": "Hypoventilation d'origine centrale : le CO₂ s'accumule. Antidote : naloxone." },
+    { "id": "pq5", "q": "Concernant la BPCO :", "options": ["Le tabac en est la cause principale", "L'obstruction est peu réversible", "L'arrêt du tabac freine son évolution", "Elle touche surtout les enfants allergiques"], "answer": [0, 1, 2], "explication": "Le profil « enfant allergique » évoque l'asthme." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "titre": "Essoufflement brutal après un plâtre",
+      "contexte": "Julie, 32 ans, sous **pilule œstroprogestative**, porte un **plâtre** à la jambe depuis 3 semaines. Ce matin, elle a ressenti un **essoufflement brutal** et une douleur thoracique qui augmente quand elle inspire. Fréquence cardiaque 115/min, SpO₂ 91 %.",
+      "etapes": [
+        { "q": "Quel diagnostic redouter ?", "options": ["Une embolie pulmonaire", "Une crise d'asthme", "Une BPCO", "Une angine"], "answer": [0], "explication": "Essoufflement brutal + douleur thoracique + facteurs de risque de thrombose : embolie pulmonaire." },
+        { "q": "Quels facteurs de la triade de Virchow présente-t-elle ?", "options": ["Stase (immobilisation par le plâtre)", "Hypercoagulabilité (pilule œstroprogestative)", "Aucun"], "answer": [0, 1], "explication": "La pilule œstroprogestative augmente la coagulabilité, et l'immobilisation favorise la stase veineuse." },
+        { "q": "Pourquoi sa saturation est-elle basse ?", "options": ["Des zones du poumon sont ventilées mais plus irriguées, et le sang dévié vers d'autres zones est mal oxygéné", "Ses alvéoles sont remplies de pus", "Ses bronches sont contractées"], "answer": [0], "explication": "L'embolie crée un espace mort et une mauvaise répartition ventilation-perfusion." },
+        { "q": "Quel examen confirme le diagnostic, et quel traitement ?", "options": ["Angioscanner thoracique ; anticoagulant", "Spirométrie ; salbutamol", "Radiographie ; antibiotique", "ECG seul ; aspirine"], "answer": [0], "explication": "L'angioscanner visualise le caillot dans les artères pulmonaires. Le traitement est anticoagulant ; la pilule œstroprogestative sera arrêtée." }
+      ],
+      "conclusion": "Embolie pulmonaire : un caillot venu des jambes bloque une artère pulmonaire → espace mort, hypoxémie, surcharge du cœur droit. Facteurs : stase, lésion de paroi, hypercoagulabilité. Traitement : anticoagulants."
+    }
+  ]
+}

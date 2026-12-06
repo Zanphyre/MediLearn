@@ -1,0 +1,41 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Pourquoi les neurones meurent-ils si vite sans sang ?", "a": "Le cerveau consomme environ **20 % de l'O₂** et du glucose mais n'a **presque aucune réserve** ; un neurone mort n'est pratiquement pas remplacé." },
+    { "id": "p2", "q": "AVC ischémique vs hémorragique : proportions et mécanismes ?", "a": "**Ischémique (≈ 80 %)** : artère bouchée. **Hémorragique (≈ 20 %)** : artère rompue, souvent due à l'**HTA**." },
+    { "id": "p3", "q": "Causes principales de l'AVC ischémique ?", "a": "**Athérosclérose** (carotides), **embolie d'origine cardiaque** (fibrillation atriale), maladie des **petites artères** (HTA, diabète)." },
+    { "id": "p4", "q": "Pourquoi faire un scanner ou une IRM avant de traiter un AVC ?", "a": "Pour distinguer **ischémie** et **hémorragie** : la thrombolyse serait catastrophique en cas d'hémorragie." },
+    { "id": "p5", "q": "Thrombolyse vs thrombectomie ?", "a": "**Thrombolyse** : médicament qui dissout le caillot. **Thrombectomie** : retrait du caillot par un cathéter." },
+    { "id": "p6", "q": "Qu'est-ce que la **pénombre ischémique** ?", "a": "La zone autour de l'infarctus cérébral, en souffrance mais **encore récupérable** si l'artère est débouchée vite." },
+    { "id": "p7", "q": "Qu'est-ce qu'un **AIT** ? Pourquoi est-ce une urgence ?", "a": "Accident ischémique **transitoire** : signes d'AVC qui disparaissent en quelques minutes. Risque élevé d'**AVC constitué** dans les jours suivants." },
+    { "id": "p8", "q": "Mécanisme d'une crise d'épilepsie ?", "a": "Décharge **excessive et synchronisée** d'un groupe de neurones, par déséquilibre entre excitation (**glutamate**) et inhibition (**GABA**)." },
+    { "id": "p9", "q": "Traitement d'une crise d'épilepsie qui dure plus de 5 minutes ?", "a": "Une **benzodiazépine** (renforce le GABA). C'est une urgence." },
+    { "id": "p10", "q": "Quels neurones dégénèrent dans la maladie de Parkinson ?", "a": "Les neurones à **dopamine** de la **substance noire**, qui projettent vers les noyaux gris centraux." },
+    { "id": "p11", "q": "Pourquoi donne-t-on de la **lévodopa** et pas de la dopamine ?", "a": "La dopamine **ne franchit pas la barrière hémato-encéphalique** ; son précurseur, la lévodopa, oui." },
+    { "id": "p12", "q": "Quels médicaments peuvent provoquer un syndrome parkinsonien ?", "a": "Ceux qui **bloquent la dopamine** : **antipsychotiques**, certains antiémétiques (**métoclopramide**)." },
+    { "id": "p13", "q": "Les deux lésions de la maladie d'Alzheimer ?", "a": "**Plaques amyloïdes** (entre les neurones) et **dégénérescences neurofibrillaires** (protéine **tau**, dans les neurones)." },
+    { "id": "p14", "q": "Pourquoi la maladie d'Alzheimer commence-t-elle par des oublis récents ?", "a": "Elle touche d'abord l'**hippocampe**, essentiel à la mémoire récente." },
+    { "id": "p15", "q": "Mécanisme de la **sclérose en plaques** ?", "a": "Maladie **auto-immune** : des lymphocytes détruisent la **myéline** du système nerveux central ; l'influx est ralenti ou bloqué." },
+    { "id": "p16", "q": "Sur quelle hypothèse reposent les antidépresseurs ? Sa limite ?", "a": "L'hypothèse **monoaminergique** (déficit de sérotonine/noradrénaline). Limite : l'effet met **2 à 4 semaines** alors que la sérotonine augmente en quelques heures." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Un patient a une paralysie brutale du côté droit. Avant toute thrombolyse, il faut :", "options": ["Réaliser une imagerie cérébrale (scanner ou IRM)", "Attendre le lendemain", "Donner de l'aspirine à forte dose sans imagerie", "Éliminer une hémorragie cérébrale"], "answer": [0, 3], "explication": "Seule l'imagerie distingue ischémie et hémorragie." },
+    { "id": "pq2", "q": "La fibrillation atriale peut causer un AVC :", "options": ["Ischémique, par embolie d'un caillot formé dans l'oreillette gauche", "Hémorragique, par rupture d'artère", "Uniquement chez l'enfant"], "answer": [0], "explication": "D'où l'anticoagulant dans la fibrillation atriale." },
+    { "id": "pq3", "q": "Dans la maladie de Parkinson :", "options": ["Les neurones dopaminergiques de la substance noire dégénèrent", "Les signes apparaissent dès la perte des premiers neurones", "La lévodopa est transformée en dopamine dans le cerveau", "Les antipsychotiques améliorent les symptômes"], "answer": [0, 2], "explication": "Les signes apparaissent quand environ la moitié des neurones a disparu ; les antipsychotiques aggravent les symptômes." },
+    { "id": "pq4", "q": "Quelles propositions sur l'épilepsie sont justes ?", "options": ["La crise est une décharge neuronale excessive et synchronisée", "Certains antiépileptiques bloquent les canaux sodium", "Les benzodiazépines renforcent le GABA", "Une crise de plus de 5 minutes peut attendre le lendemain"], "answer": [0, 1, 2], "explication": "Une crise prolongée (état de mal épileptique) est une urgence." },
+    { "id": "pq5", "q": "La sclérose en plaques :", "options": ["Est une maladie auto-immune", "Détruit la myéline du système nerveux central", "Touche surtout les jeunes adultes", "Est due à une infection bactérienne du cerveau", "Évolue souvent par poussées"], "answer": [0, 1, 2, 4], "explication": "Ce n'est pas une infection." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "titre": "La bouche qui tombe à 9 h 05",
+      "contexte": "À 9 h 05, la femme de M. P., 72 ans, remarque que sa **bouche est déformée** et qu'il **n'arrive plus à lever le bras droit** ni à trouver ses mots. Il est connu pour une **fibrillation atriale**, mais il a arrêté son anticoagulant il y a un mois.",
+      "etapes": [
+        { "q": "Que doit faire sa femme ?", "options": ["Appeler le 15 immédiatement en notant l'heure de début", "Attendre une heure pour voir si ça passe", "L'emmener chez son médecin traitant demain", "Lui donner de l'aspirine et le coucher"], "answer": [0], "explication": "L'heure de début conditionne les traitements possibles. Pas de médicament avant l'imagerie." },
+        { "q": "Quel est le mécanisme le plus probable ?", "options": ["Un caillot formé dans l'oreillette gauche est parti boucher une artère cérébrale gauche", "Une hémorragie due à l'anticoagulant", "Une crise d'épilepsie", "Une hypoglycémie certaine"], "answer": [0], "explication": "Fibrillation atriale non anticoagulée : embolie cardiaque typique. Paralysie droite et trouble du langage = hémisphère gauche. (On vérifie toujours aussi la glycémie, car une hypoglycémie peut imiter un AVC.)" },
+        { "contexte": "À l'hôpital, l'**IRM** montre un infarctus cérébral débutant et une artère sylvienne gauche bouchée, sans hémorragie. Il est 10 h 15.", "q": "Quels traitements peuvent être proposés ?", "options": ["Thrombolyse (dans les délais)", "Thrombectomie (retrait mécanique du caillot)", "Antibiotiques", "Rien, il est trop tard dans tous les cas"], "answer": [0, 1], "explication": "Il est dans les délais : on cherche à sauver la pénombre ischémique." },
+        { "q": "Après la phase aiguë, quelle prévention ?", "options": ["Reprendre un anticoagulant", "Rééducation (kinésithérapie, orthophonie)", "Contrôler les autres facteurs de risque", "Ne rien changer"], "answer": [0, 1, 2], "explication": "L'anticoagulant prévient la récidive d'embolie ; l'orthophonie aide à récupérer le langage." }
+      ],
+      "conclusion": "AVC ischémique par embolie (fibrillation atriale) : appeler le 15, imagerie pour éliminer une hémorragie, puis déboucher l'artère (thrombolyse, thrombectomie) pour sauver la pénombre. Prévention : anticoagulant."
+    }
+  ]
+}

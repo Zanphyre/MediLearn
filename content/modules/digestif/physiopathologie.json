@@ -1,0 +1,40 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Facteurs d'**agression** et de **défense** de la muqueuse gastrique ?", "a": "**Agression** : acide, pepsine. **Défense** : mucus, bicarbonates, débit sanguin, renouvellement cellulaire, entretenus par les **prostaglandines**." },
+    { "id": "p2", "q": "Les deux grandes causes d'ulcère ?", "a": "*Helicobacter pylori* et les **AINS/aspirine**." },
+    { "id": "p3", "q": "Comment *H. pylori* survit-il dans l'estomac ?", "a": "Il **neutralise l'acide** autour de lui et s'installe sous le **mucus**, où il entretient une inflammation (gastrite)." },
+    { "id": "p4", "q": "Complications de l'ulcère ?", "a": "**Hémorragie** (vomissements de sang, **méléna** = selles noires) et **perforation** (urgence chirurgicale)." },
+    { "id": "p5", "q": "Mécanisme du **RGO** ?", "a": "Le **sphincter inférieur de l'œsophage** se relâche trop ou est affaibli (hernie hiatale) : l'acide remonte dans l'œsophage." },
+    { "id": "p6", "q": "Qu'est-ce que la **cirrhose** ?", "a": "Remplacement du tissu hépatique par de la **fibrose** et des **nodules** après une agression chronique (alcool, hépatites B/C, stéatose)." },
+    { "id": "p7", "q": "Les deux familles de conséquences de la cirrhose ?", "a": "**Insuffisance hépatocellulaire** (le foie ne fait plus son travail) et **hypertension portale** (le sang bute sur le foie)." },
+    { "id": "p8", "q": "Pourquoi un cirrhotique saigne-t-il facilement ?", "a": "Le foie fabrique moins de **facteurs de coagulation** (TP bas), et la rate grossie retient les **plaquettes**." },
+    { "id": "p9", "q": "Qu'est-ce que l'**encéphalopathie hépatique** ?", "a": "Confusion, somnolence, voire coma, dus à l'accumulation d'**ammoniac** que le foie n'élimine plus." },
+    { "id": "p10", "q": "Conséquences de l'**hypertension portale** ?", "a": "**Varices œsophagiennes** (risque d'hémorragie), **ascite**, grosse rate." },
+    { "id": "p11", "q": "Quel médicament diminue la pression portale ?", "a": "Un **bêtabloquant** non sélectif (**propranolol**)." },
+    { "id": "p12", "q": "Pourquoi les solutés de réhydratation orale contiennent-ils du **sucre** ?", "a": "Un transporteur intestinal fait entrer **sodium et glucose ensemble**, même pendant une diarrhée, et l'**eau suit** par osmose." },
+    { "id": "p13", "q": "Quand éviter le lopéramide dans une diarrhée ?", "a": "En cas de **fièvre** ou de **sang dans les selles** (infection bactérienne invasive)." },
+    { "id": "p14", "q": "Mécanisme de la **pancréatite aiguë** ? Causes principales ?", "a": "Les enzymes s'activent **dans le pancréas** qui s'autodigère. Causes : **calcul biliaire** et **alcool**. On dose la **lipase**." },
+    { "id": "p15", "q": "Que sont les **MICI** ?", "a": "**Maladie de Crohn** et **rectocolite hémorragique** : inflammations chroniques de l'intestin par réponse immunitaire anormale contre le microbiote." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Un patient sous ibuprofène au long cours vomit du sang. Quelles propositions sont justes ?", "options": ["Il faut évoquer un ulcère compliqué d'hémorragie", "Les AINS privent la muqueuse de prostaglandines protectrices", "Il faut poursuivre l'ibuprofène", "Un IPP fait partie du traitement", "C'est une urgence"], "answer": [0, 1, 3, 4], "explication": "On arrête l'AINS, on traite par IPP, et une endoscopie en urgence permet de traiter la lésion." },
+    { "id": "pq2", "q": "Dans la cirrhose, quels signes relèvent de l'**insuffisance hépatocellulaire** ?", "options": ["Ictère", "Troubles de la coagulation", "Encéphalopathie", "Varices œsophagiennes"], "answer": [0, 1, 2], "explication": "Les varices relèvent de l'hypertension portale." },
+    { "id": "pq3", "q": "Pour réhydrater un enfant atteint de gastro-entérite, on privilégie :", "options": ["Un soluté de réhydratation orale (sel + sucre)", "De l'eau pure en grande quantité", "Des antibiotiques", "Un antidiarrhéique en premier lieu"], "answer": [0], "explication": "Le cotransport sodium-glucose permet d'absorber l'eau même pendant la diarrhée." },
+    { "id": "pq4", "q": "Une douleur abdominale violente irradiant dans le dos avec une lipase très élevée évoque :", "options": ["Une pancréatite aiguë", "Un RGO", "Une appendicite", "Une cystite"], "answer": [0], "explication": "La lipase est le marqueur de la pancréatite." },
+    { "id": "pq5", "q": "Chez un patient cirrhotique, quelles précautions médicamenteuses ?", "options": ["Prudence avec le paracétamol à forte dose", "Prudence avec les sédatifs (risque d'encéphalopathie)", "Éviter les AINS", "Aucune, le foie n'intervient pas dans le métabolisme des médicaments"], "answer": [0, 1, 2], "explication": "Le foie malade métabolise mal ; les AINS aggravent aussi le risque de saignement et l'atteinte rénale." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "titre": "Un ventre qui gonfle et des yeux jaunes",
+      "contexte": "M. V., 58 ans, boit environ **une bouteille de vin par jour** depuis 20 ans. Il consulte car son **ventre a beaucoup gonflé**. Ses **yeux sont jaunes**, il a des bleus au moindre choc. Bilan : **TP bas**, **albumine basse**, plaquettes basses.",
+      "etapes": [
+        { "q": "Quel diagnostic est le plus probable ?", "options": ["Une cirrhose alcoolique", "Une pancréatite aiguë", "Un RGO", "Une gastro-entérite"], "answer": [0], "explication": "Consommation chronique d'alcool + ascite + ictère + troubles de la coagulation." },
+        { "q": "Pourquoi a-t-il des bleus facilement ?", "options": ["Le foie fabrique moins de facteurs de coagulation", "La rate grossie retient les plaquettes", "Il a trop de plaquettes"], "answer": [0, 1], "explication": "Insuffisance hépatocellulaire (TP bas) et hypertension portale (hypersplénisme)." },
+        { "q": "Pourquoi son ventre a-t-il gonflé ?", "options": ["Hypertension portale : le liquide fuit dans l'abdomen", "Albumine basse : l'eau ne reste plus dans les vaisseaux", "Excès de gaz uniquement"], "answer": [0, 1], "explication": "L'ascite associe hypertension portale et manque d'albumine (avec rétention de sel par le rein)." },
+        { "q": "Quel risque grave faut-il rechercher par une endoscopie ?", "options": ["Des varices œsophagiennes, qui peuvent saigner", "Un ulcère de la jambe", "Une appendicite"], "answer": [0], "explication": "Si elles sont présentes : bêtabloquant (propranolol) ou ligature. Le sevrage de l'alcool est la mesure essentielle." }
+      ],
+      "conclusion": "Cirrhose : fibrose du foie → insuffisance hépatocellulaire (ictère, coagulation, albumine, encéphalopathie) + hypertension portale (varices, ascite, grosse rate). L'arrêt de l'alcool reste le traitement principal."
+    }
+  ]
+}

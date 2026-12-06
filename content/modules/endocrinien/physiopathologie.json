@@ -1,0 +1,41 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "La question à se poser face à une maladie endocrinienne ?", "a": "**Que fait normalement cette hormone ?** L'excès donne les effets exagérés, le déficit les effets inverses." },
+    { "id": "p2", "q": "Pourquoi un diabétique de type 1 maigrit-il malgré l'appétit ?", "a": "Sans insuline, les cellules ne captent plus le glucose et puisent dans les **graisses** et les **muscles**." },
+    { "id": "p3", "q": "Que signifient **polyurie** et **polydipsie** dans le diabète ?", "a": "**Polyurie** : urines abondantes (le glucose entraîne l'eau). **Polydipsie** : soif intense qui en découle." },
+    { "id": "p4", "q": "Mécanisme de l'**acidocétose** diabétique ?", "a": "Manque d'insuline → dégradation massive des graisses → **corps cétoniques** acides → acidose. Urgence vitale." },
+    { "id": "p5", "q": "Signes de l'acidocétose ?", "a": "Nausées, douleurs abdominales, **respiration ample et rapide**, haleine à l'odeur de **pomme**, troubles de la conscience." },
+    { "id": "p6", "q": "Pourquoi surveiller le potassium quand on traite une acidocétose par insuline ?", "a": "L'insuline fait **entrer le potassium dans les cellules** : la kaliémie peut chuter brutalement." },
+    { "id": "p7", "q": "Les 3 étapes du diabète de type 2 ?", "a": "**Insulinorésistance** → **hyperinsulinisme compensateur** (glycémie normale) → **épuisement** des cellules bêta (hyperglycémie)." },
+    { "id": "p8", "q": "Pourquoi l'activité physique améliore-t-elle le diabète de type 2 ?", "a": "Le muscle actif capte le glucose **même sans insuline**, et l'activité régulière améliore la **sensibilité à l'insuline**." },
+    { "id": "p9", "q": "Microangiopathie vs macroangiopathie diabétique ?", "a": "**Micro** (petits vaisseaux) : rétinopathie, néphropathie, neuropathie. **Macro** (gros vaisseaux) : infarctus, AVC, artérite." },
+    { "id": "p10", "q": "Mécanisme du **pied diabétique** ?", "a": "**Neuropathie** (on ne sent pas la blessure) + **artérite** (elle cicatrise mal) + **infection**." },
+    { "id": "p11", "q": "Cause la plus fréquente d'hypothyroïdie en France ?", "a": "La **thyroïdite de Hashimoto** (auto-immune, anticorps anti-TPO)." },
+    { "id": "p12", "q": "Mécanisme de la **maladie de Basedow** ?", "a": "Des anticorps **imitent la TSH** et stimulent en permanence la thyroïde → hyperthyroïdie, **TSH effondrée**." },
+    { "id": "p13", "q": "Pourquoi donne-t-on un bêtabloquant dans l'hyperthyroïdie ?", "a": "Pour soulager vite la **tachycardie** et les **tremblements** (signes liés à l'adrénaline), en attendant l'effet des antithyroïdiens." },
+    { "id": "p14", "q": "Cause la plus fréquente de **syndrome de Cushing** ?", "a": "Une **corticothérapie prolongée** (cause iatrogène)." },
+    { "id": "p15", "q": "Signes du syndrome de Cushing ?", "a": "Graisse sur le tronc et le **visage lunaire**, vergetures pourpres, muscles fondus, peau fine, **diabète**, **HTA**, ostéoporose, infections." },
+    { "id": "p16", "q": "Pourquoi la peau brunit-elle dans la **maladie d'Addison** ?", "a": "Sans cortisol, plus de rétrocontrôle : l'hypophyse produit beaucoup d'**ACTH**, dont le précurseur stimule aussi les **mélanocytes**." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Un adolescent maigrit, urine beaucoup, a très soif, puis vomit et respire vite et profondément. Quelles propositions sont justes ?", "options": ["Il faut évoquer un diabète de type 1 révélé par une acidocétose", "La respiration rapide compense l'acidité du sang", "C'est une urgence vitale", "Le traitement repose sur l'insuline et la réhydratation", "Une simple gastro-entérite explique tout"], "answer": [0, 1, 2, 3], "explication": "Le syndrome polyuro-polydipsique avec amaigrissement oriente vers le diabète ; les vomissements et la respiration ample vers l'acidocétose." },
+    { "id": "pq2", "q": "Dans le diabète de type 2 débutant :", "options": ["L'insuline est souvent produite en excès", "Les cellules répondent mal à l'insuline", "Les cellules bêta sont détruites par des auto-anticorps", "L'excès de graisse abdominale favorise la maladie"], "answer": [0, 1, 3], "explication": "La destruction auto-immune caractérise le type 1." },
+    { "id": "pq3", "q": "Une patiente a une TSH effondrée, une T4 élevée, un goitre et les yeux exorbités. Il s'agit probablement :", "options": ["D'une maladie de Basedow", "D'une thyroïdite de Hashimoto", "D'une carence en iode", "D'une hypothyroïdie"], "answer": [0], "explication": "Hyperthyroïdie avec atteinte oculaire : maladie de Basedow (anticorps anti-récepteur de la TSH)." },
+    { "id": "pq4", "q": "Un patient sous prednisone depuis 1 an l'arrête brutalement. Quel risque ?", "options": ["Une insuffisance surrénalienne aiguë", "Une hyperthyroïdie", "Un diabète de type 1", "Aucun"], "answer": [0], "explication": "Les surrénales, mises au repos par le rétrocontrôle, ne produisent plus assez de cortisol." },
+    { "id": "pq5", "q": "Parmi ces complications du diabète, lesquelles sont **microangiopathiques** ?", "options": ["Rétinopathie", "Néphropathie", "Neuropathie", "Infarctus du myocarde", "AVC"], "answer": [0, 1, 2], "explication": "Infarctus et AVC relèvent de la macroangiopathie." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "titre": "Palpitations, chaleur et perte de poids",
+      "contexte": "Sarah, 29 ans, se sent **nerveuse**, a toujours **trop chaud**, a perdu **5 kg en 2 mois** sans régime, a des **palpitations** et ses mains tremblent. Son cou paraît gonflé. Pouls : 112/min.",
+      "etapes": [
+        { "q": "Quel trouble hormonal évoquer ?", "options": ["Une hyperthyroïdie", "Une hypothyroïdie", "Un diabète de type 2", "Une insuffisance surrénalienne"], "answer": [0], "explication": "Tout « accélère » : signes d'excès d'hormones thyroïdiennes." },
+        { "q": "Quel résultat de TSH attend-on si la cause est thyroïdienne ?", "options": ["TSH effondrée", "TSH très élevée", "TSH normale"], "answer": [0], "explication": "L'excès d'hormones thyroïdiennes freine l'hypophyse par rétrocontrôle." },
+        { "contexte": "La TSH est effondrée, la T4 élevée, et l'on trouve des **anticorps anti-récepteur de la TSH**.", "q": "Quel est le mécanisme ?", "options": ["Des anticorps imitent la TSH et stimulent la thyroïde en permanence", "Des anticorps détruisent la thyroïde", "Un manque d'iode", "Une tumeur de l'hypophyse qui produit trop de TSH"], "answer": [0], "explication": "C'est la maladie de Basedow. Une tumeur hypophysaire donnerait une TSH élevée." },
+        { "q": "Quels traitements ?", "options": ["Un bêtabloquant pour soulager vite palpitations et tremblements", "Des antithyroïdiens de synthèse", "De la lévothyroxine", "De l'insuline"], "answer": [0, 1], "explication": "La lévothyroxine aggraverait l'hyperthyroïdie. L'iode radioactif ou la chirurgie sont discutés en cas d'échec ou de rechute." }
+      ],
+      "conclusion": "Basedow : anticorps stimulant le récepteur de la TSH → hyperthyroïdie, TSH effondrée. Bêtabloquant pour les symptômes, antithyroïdiens pour la cause."
+    }
+  ]
+}

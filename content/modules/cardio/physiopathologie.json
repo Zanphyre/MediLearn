@@ -1,0 +1,43 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "La chaîne de raisonnement physiopathologique ?", "a": "**Cause** → **mécanisme** → **conséquences** (signes, complications) → **traitement** (qui agit sur un maillon)." },
+    { "id": "p2", "q": "Équation de la pression artérielle ?", "a": "**PA = débit cardiaque × résistances périphériques**." },
+    { "id": "p3", "q": "Quels sont les **organes cibles** de l'HTA ?", "a": "**Cœur** (hypertrophie, insuffisance), **artères** (athérosclérose), **cerveau** (AVC), **rein** (insuffisance rénale), **yeux** (rétinopathie)." },
+    { "id": "p4", "q": "HTA essentielle vs secondaire ?", "a": "**Essentielle** (≈ 90 %) : multifactorielle, sans cause unique. **Secondaire** (≈ 10 %) : due à une cause identifiable (rein, surrénales, apnées du sommeil, médicaments…)." },
+    { "id": "p5", "q": "Étapes de la formation d'une **plaque d'athérome** ?", "a": "Lésion de l'**endothélium** → infiltration du **LDL** → macrophages et **inflammation** → plaque avec un cœur graisseux et une **chape fibreuse**." },
+    { "id": "p6", "q": "Qu'est-ce que l'**ischémie** ? La **nécrose** ?", "a": "**Ischémie** : apport de sang insuffisant par rapport aux besoins. **Nécrose** : mort des cellules (irréversible) si l'ischémie se prolonge." },
+    { "id": "p7", "q": "Mécanisme de l'**angor stable** ?", "a": "Une plaque rétrécit une coronaire : le débit suffit au repos mais pas à l'**effort** → douleur d'effort qui cède au repos." },
+    { "id": "p8", "q": "Mécanisme du **syndrome coronarien aigu** ?", "a": "**Rupture** de la chape d'une plaque → agrégation des **plaquettes** → **thrombus** qui bouche la coronaire → ischémie puis nécrose." },
+    { "id": "p9", "q": "Quel marqueur sanguin confirme un infarctus ?", "a": "La **troponine**, libérée par les cellules cardiaques qui meurent." },
+    { "id": "p10", "q": "Quels mécanismes de compensation s'activent dans l'insuffisance cardiaque ? Pourquoi sont-ils délétères ?", "a": "Le **sympathique** et le **SRAA**. Ils maintiennent la pression à court terme, mais **surchargent et épuisent** le cœur à long terme (cercle vicieux)." },
+    { "id": "p11", "q": "Quels médicaments prolongent la vie dans l'insuffisance cardiaque à FE diminuée ?", "a": "Ceux qui **bloquent les compensations** : **bêtabloquants**, **IEC/sartans** (ou sacubitril-valsartan), **antagonistes de l'aldostérone**, et les **gliflozines**. Les diurétiques soulagent les symptômes." },
+    { "id": "p12", "q": "Insuffisance cardiaque **gauche** : pourquoi l'essoufflement ?", "a": "Le sang reflue dans les **poumons** → liquide dans les alvéoles (**œdème pulmonaire**) → essoufflement, pire allongé." },
+    { "id": "p13", "q": "Insuffisance cardiaque **droite** : quels signes ?", "a": "Congestion veineuse : **œdèmes des jambes**, gros foie, veines du cou gonflées." },
+    { "id": "p14", "q": "Qu'est-ce que la **fraction d'éjection** ? Normale ?", "a": "Le pourcentage du sang du ventricule gauche éjecté à chaque battement. Normale : environ **55 à 70 %** (échographie)." },
+    { "id": "p15", "q": "Pourquoi la **fibrillation atriale** cause-t-elle des AVC ?", "a": "L'oreillette ne se contracte plus → le sang **stagne** → **caillot** dans l'oreillette gauche → il part vers le **cerveau**." },
+    { "id": "p16", "q": "La **triade de Virchow** ?", "a": "**Stase** sanguine, **lésion de la paroi** veineuse, **hypercoagulabilité** : les trois facteurs de la thrombose." },
+    { "id": "p17", "q": "D'où vient le plus souvent le caillot d'une **embolie pulmonaire** ?", "a": "D'une **thrombose veineuse profonde** des jambes (phlébite)." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Pourquoi associe-t-on souvent plusieurs antihypertenseurs ?", "options": ["Parce que chaque classe ne baisse la pression que de quelques mmHg", "Parce qu'ils agissent sur des termes différents de l'équation PA = débit × résistances", "Parce qu'un seul médicament est toujours dangereux", "Parce que les mécanismes de l'HTA sont multiples"], "answer": [0, 1, 3], "explication": "Les classes ont des mécanismes complémentaires (volume, SRAA, résistances, débit)." },
+    { "id": "pq2", "q": "Concernant la plaque d'athérome :", "options": ["Elle commence par une lésion de l'endothélium", "Le cholestérol LDL s'infiltre dans la paroi", "C'est un processus inflammatoire chronique", "Elle se forme en quelques heures", "Sa rupture peut provoquer un infarctus"], "answer": [0, 1, 2, 4], "explication": "La plaque se forme lentement, sur des années ; c'est sa rupture qui est brutale." },
+    { "id": "pq3", "q": "Après un infarctus, pourquoi prescrit-on un **bêtabloquant** ?", "options": ["Pour diminuer le travail et les besoins en oxygène du cœur", "Pour réduire le risque de troubles du rythme", "Pour dissoudre le caillot", "Pour baisser le cholestérol"], "answer": [0, 1], "explication": "Il ralentit le cœur et le protège de l'adrénaline. Les antiagrégants préviennent les caillots ; la statine baisse le LDL." },
+    { "id": "pq4", "q": "Dans l'insuffisance cardiaque, quelles propositions sont justes ?", "options": ["Le SRAA et le sympathique sont activés", "Ces compensations sont bénéfiques à long terme", "Bloquer ces compensations améliore la survie", "Les diurétiques soulagent les œdèmes", "L'essoufflement vient d'une congestion pulmonaire"], "answer": [0, 2, 3, 4], "explication": "Les compensations sont utiles à court terme mais délétères à long terme." },
+    { "id": "pq5", "q": "Un patient en fibrillation atriale doit souvent recevoir :", "options": ["Un anticoagulant, pour prévenir l'AVC", "Un médicament qui ralentit le cœur", "Un antibiotique", "Une statine pour régulariser le rythme"], "answer": [0, 1], "explication": "Prévenir l'embolie (anticoagulant) et contrôler la fréquence (bêtabloquant…)." },
+    { "id": "pq6", "q": "Quelles situations favorisent une phlébite (thrombose veineuse profonde) ?", "options": ["Un plâtre de la jambe", "Un long voyage en avion", "Un cancer", "La grossesse", "La marche quotidienne"], "answer": [0, 1, 2, 3], "explication": "Stase (plâtre, avion), hypercoagulabilité (cancer, grossesse). La marche favorise au contraire le retour veineux." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "titre": "Essoufflée la nuit, trois ans après un infarctus",
+      "contexte": "Mme T., 68 ans, a fait un **infarctus** il y a 3 ans. Depuis quelques semaines, elle s'essouffle au moindre effort, doit **dormir assise** et a les **chevilles gonflées**. L'échographie montre une **fraction d'éjection à 30 %**.",
+      "etapes": [
+        { "q": "Pourquoi son cœur pompe-t-il mal ?", "options": ["Une partie du muscle cardiaque est morte lors de l'infarctus et a été remplacée par une cicatrice", "Ses valves sont trop grandes", "Son cœur bat trop lentement", "Elle a trop de globules rouges"], "answer": [0], "explication": "La zone nécrosée ne se contracte plus : la fraction d'éjection chute (normale ≈ 55 à 70 %)." },
+        { "q": "Pourquoi doit-elle dormir assise ?", "options": ["Allongée, le sang des jambes revient vers le thorax et aggrave la congestion pulmonaire", "Par habitude", "Parce que ses chevilles lui font mal", "Parce que sa tension baisse debout"], "answer": [0], "explication": "C'est l'**orthopnée** : signe de congestion pulmonaire (insuffisance cardiaque gauche)." },
+        { "q": "Quels systèmes de son corps sont activés et aggravent la situation ?", "options": ["Le système sympathique", "Le système rénine-angiotensine-aldostérone", "Le système parasympathique", "La sécrétion d'insuline"], "answer": [0, 1], "explication": "Sympathique et SRAA font retenir eau et sel et contractent les vaisseaux : le cœur s'épuise." },
+        { "q": "Quel traitement de fond est logique ?", "options": ["Bêtabloquant", "IEC (ou sartan, ou sacubitril-valsartan)", "Antagoniste de l'aldostérone et gliflozine", "Diurétique de l'anse pour les œdèmes", "AINS pour soulager"], "answer": [0, 1, 2, 3], "explication": "Bloquer les compensations prolonge la vie ; le diurétique soulage la congestion. Les AINS font retenir eau et sel : à éviter." }
+      ],
+      "conclusion": "Insuffisance cardiaque post-infarctus : muscle détruit → débit bas → activation du sympathique et du SRAA → cercle vicieux. Traitement : bloquer ces systèmes (bêtabloquant, IEC/ARNI, anti-aldostérone, gliflozine) et diurétique pour la congestion."
+    }
+  ]
+}

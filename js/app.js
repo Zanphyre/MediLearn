@@ -155,7 +155,7 @@ async function viewModule(id, tab = 'lecon') {
     <div id="tab"></div>`;
   const el = document.getElementById('tab');
   if (tab === 'lecon') return renderLesson(el, mod, s, false);
-  if (tab === 'physio' && mod.physio) return renderLesson(el, mod, s, true);
+  if (tab === 'physio') return renderLesson(el, mod, s, !!mod.physio);
   if (tab === 'cartes') return renderCardList(el, mod);
   if (tab === 'qcm') return runQcm(el, mod.qcm.map((q) => ({ ...q, moduleId: mod.id })), mod.id);
   if (tab === 'cas') return renderCaseList(el, [mod]);
