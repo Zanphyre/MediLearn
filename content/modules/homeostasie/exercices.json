@@ -1,0 +1,48 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Définis l'**homéostasie**.", "a": "La capacité de l'organisme à **maintenir stables** les paramètres de son milieu intérieur (température, glycémie, pH…)." },
+    { "id": "f2", "q": "Les 3 éléments d'une boucle de régulation ?", "a": "**Capteur** → **centre intégrateur** (compare à la consigne) → **effecteur** (corrige)." },
+    { "id": "f3", "q": "Qu'est-ce qu'un **rétrocontrôle négatif** ?", "a": "La réponse **s'oppose** à la variation qui l'a déclenchée, ce qui ramène le paramètre à la normale (principe du thermostat)." },
+    { "id": "f4", "q": "Donne un exemple de **rétrocontrôle positif**.", "a": "Les contractions de l'**accouchement** ou la **coagulation** : la réponse amplifie la variation." },
+    { "id": "f5", "q": "Quelle part du poids d'un adulte est de l'eau ?", "a": "Environ **60 %**." },
+    { "id": "f6", "q": "Répartition de l'eau : intracellulaire vs extracellulaire ?", "a": "Environ **2/3 intracellulaire**, **1/3 extracellulaire** (dont 3/4 interstitiel et 1/4 plasma)." },
+    { "id": "f7", "q": "Natrémie normale ?", "a": "**135 à 145 mmol/L**." },
+    { "id": "f8", "q": "Kaliémie normale ? Pourquoi est-elle surveillée ?", "a": "**3,5 à 5 mmol/L**. Ses anomalies peuvent provoquer des **troubles graves du rythme cardiaque**." },
+    { "id": "f9", "q": "Glycémie à jeun normale ?", "a": "Environ **0,7 à 1,1 g/L**." },
+    { "id": "f10", "q": "pH artériel normal ? Noms des anomalies ?", "a": "**7,38 à 7,42**. Trop bas = **acidose**, trop haut = **alcalose**." },
+    { "id": "f11", "q": "Qu'est-ce que la **DCI** ?", "a": "**Dénomination commune internationale** : le nom officiel de la molécule (ex. paracétamol), par opposition au nom commercial (Doliprane®)." },
+    { "id": "f12", "q": "Qu'est-ce qu'un **générique** ?", "a": "Un médicament avec la **même molécule**, au même dosage et sous la même forme qu'un original dont le brevet a expiré." },
+    { "id": "f13", "q": "**Agoniste** vs **antagoniste** ?", "a": "**Agoniste** : se fixe sur le récepteur et l'**active**. **Antagoniste** : s'y fixe **sans l'activer** et bloque le messager naturel." },
+    { "id": "f14", "q": "Que signifie **ADME** ?", "a": "**Absorption, Distribution, Métabolisme, Élimination** : le trajet du médicament dans le corps (pharmacocinétique)." },
+    { "id": "f15", "q": "Quel organe métabolise surtout les médicaments ? Lequel les élimine surtout ?", "a": "Métabolisme : le **foie**. Élimination : les **reins**." },
+    { "id": "f16", "q": "Qu'est-ce que l'**effet de premier passage hépatique** ?", "a": "Une partie d'un médicament pris par la bouche est dégradée par le **foie** avant d'atteindre la circulation générale." },
+    { "id": "f17", "q": "Définis la **biodisponibilité**.", "a": "La fraction de la dose qui atteint la **circulation générale** sous forme active (100 % en IV)." },
+    { "id": "f18", "q": "Définis la **demi-vie** d'un médicament.", "a": "Le temps pour que sa concentration sanguine **diminue de moitié**. Elle détermine le rythme des prises." },
+    { "id": "f19", "q": "Que signifient les terminaisons **-olol**, **-pril**, **-statine** ?", "a": "**-olol** : bêtabloquant. **-pril** : IEC (antihypertenseur). **-statine** : baisse du cholestérol." },
+    { "id": "f20", "q": "Que signifie *per os* ? Et SC ?", "a": "*Per os* = **par la bouche**. SC = **sous-cutanée** (ex. insuline)." },
+    { "id": "f21", "q": "Qu'est-ce que la **pharmacovigilance** ?", "a": "La surveillance des **effets indésirables** des médicaments après leur mise sur le marché (ANSM en France)." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Quand la température du corps augmente, quelles réponses sont déclenchées ?", "options": ["Transpiration", "Dilatation des vaisseaux de la peau", "Frissons", "Contraction des vaisseaux de la peau"], "answer": [0, 1], "explication": "Frissons et vasoconstriction servent au contraire à produire et conserver la chaleur quand on a froid." },
+    { "id": "q2", "q": "Un patient a une kaliémie à 6,5 mmol/L. Quelles propositions sont justes ?", "options": ["C'est une hyperkaliémie", "C'est une hypokaliémie", "Il y a un risque de trouble du rythme cardiaque", "C'est une valeur normale"], "answer": [0, 2], "explication": "Normale : 3,5 à 5 mmol/L. Au-dessus = hyperkaliémie, avec un risque cardiaque." },
+    { "id": "q3", "q": "Les bêtabloquants empêchent l'adrénaline d'agir sur ses récepteurs du cœur. Ce sont des :", "options": ["Agonistes", "Antagonistes", "Inhibiteurs enzymatiques", "Hormones"], "answer": [1], "explication": "Ils occupent le récepteur sans l'activer : ce sont des antagonistes." },
+    { "id": "q4", "q": "Par quelle voie la biodisponibilité est-elle toujours de 100 % ?", "options": ["Orale", "Intraveineuse", "Sublinguale", "Rectale"], "answer": [1], "explication": "En IV, tout le médicament arrive directement dans le sang : il n'y a ni absorption, ni premier passage hépatique." },
+    { "id": "q5", "q": "Chez un patient en insuffisance rénale :", "options": ["Les médicaments éliminés par le rein risquent de s'accumuler", "Il faut parfois réduire les doses", "Les médicaments sont éliminés plus vite", "Le métabolisme hépatique disparaît"], "answer": [0, 1], "explication": "Le rein élimine moins : la concentration monte. On adapte les doses à la fonction rénale." },
+    { "id": "q6", "q": "Associe : quelle molécule est un **bêtabloquant** ?", "options": ["Ramipril", "Bisoprolol", "Atorvastatine", "Oméprazole", "Losartan"], "answer": [1], "explication": "-olol = bêtabloquant. Ramipril (-pril) = IEC, atorvastatine (-statine), oméprazole (-prazole) = IPP, losartan (-sartan) = ARA2." },
+    { "id": "q7", "q": "Où se trouve la majorité de l'eau du corps ?", "options": ["Dans le plasma", "Dans les cellules", "Dans le liquide interstitiel", "Dans les urines"], "answer": [1], "explication": "Environ 2/3 de l'eau est intracellulaire." },
+    { "id": "q8", "q": "Le Doliprane® et le paracétamol :", "options": ["Sont deux molécules différentes", "Doliprane® est un nom commercial, paracétamol la DCI", "Le paracétamol est un générique du Doliprane®", "Ont la même molécule active"], "answer": [1, 3], "explication": "Doliprane® est une marque ; la molécule active (DCI) est le paracétamol. « Paracétamol » n'est pas un générique : c'est le nom de la molécule." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Un coup de chaleur pendant la canicule",
+      "contexte": "Un homme de 84 ans, vivant seul, est retrouvé confus chez lui pendant une canicule. Il boit peu. Température : **40,5 °C**.",
+      "etapes": [
+        { "q": "Pourquoi les personnes âgées sont-elles plus fragiles face à la chaleur ?", "options": ["Leur corps contient moins d'eau", "Leur sensation de soif est diminuée", "Leur régulation de la température est moins efficace", "Elles transpirent plus"], "answer": [0, 1, 2], "explication": "Moins d'eau, moins de soif, et une thermorégulation moins efficace : la boucle de régulation est affaiblie." },
+        { "contexte": "Le bilan sanguin montre une **natrémie à 152 mmol/L**.", "q": "Comment s'appelle cette anomalie ?", "options": ["Hyponatrémie", "Hypernatrémie", "Hyperkaliémie", "Hyperglycémie"], "answer": [1], "explication": "Normale 135 à 145 mmol/L : il y a trop de sodium par rapport à l'eau, le patient est déshydraté." },
+        { "q": "Le patient doit recevoir des médicaments. Que faut-il vérifier ?", "options": ["La fonction rénale, car la déshydratation peut l'altérer", "Rien, l'âge ne change pas les doses", "Les interactions avec ses traitements habituels", "Que les médicaments éliminés par le rein ne s'accumulent pas"], "answer": [0, 2, 3], "explication": "Âge et déshydratation diminuent la fonction rénale : risque d'accumulation des médicaments. On vérifie toujours les interactions." }
+      ],
+      "conclusion": "La canicule dépasse les capacités de régulation des personnes âgées (moins d'eau, moins de soif). Déshydratation → hypernatrémie et risque d'insuffisance rénale, qui modifie l'élimination des médicaments."
+    }
+  ]
+}

@@ -106,7 +106,7 @@ function activityChart(activity) {
     const bh = (v / max) * (h - 20);
     return `<rect x="${i * bw + 2}" y="${h - 16 - bh}" width="${bw - 4}" height="${Math.max(bh, v ? 2 : 0)}" rx="2"><title>${days[i].toLocaleDateString('fr-FR')} : ${v}</title></rect>`;
   }).join('');
-  const labels = [0, 10, 20, 29].map((i) => `<text x="${i * bw + bw / 2}" y="${h - 2}" text-anchor="middle">${days[i].toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}</text>`).join('');
+  const labels = [0, 10, 20, 29].map((i) => `<text x="${i === 0 ? 2 : i === 29 ? w - 2 : i * bw + bw / 2}" y="${h - 2}" text-anchor="${i === 0 ? 'start' : i === 29 ? 'end' : 'middle'}">${days[i].toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}</text>`).join('');
   const total = vals.reduce((a, b) => a + b, 0);
   return `<svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Activité">${bars}${labels}</svg>
     <p style="margin:6px 0 0;color:var(--muted);font-size:.85rem">${total} révisions et réponses sur les 30 derniers jours.</p>`;

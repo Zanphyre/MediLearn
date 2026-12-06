@@ -1,0 +1,48 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Quel organite produit l'**énergie** (ATP) de la cellule ?", "a": "La **mitochondrie**, grâce à l'oxygène (respiration cellulaire)." },
+    { "id": "f2", "q": "Où se trouve l'ADN dans la cellule ?", "a": "Dans le **noyau** (sous forme de chromosomes). Il y en a aussi un peu dans les mitochondries." },
+    { "id": "f3", "q": "Quel organite fabrique les **protéines** ?", "a": "Le **ribosome** (libre ou fixé sur le réticulum endoplasmique rugueux)." },
+    { "id": "f4", "q": "Rôle de l'**appareil de Golgi** ?", "a": "Modifier, trier et emballer les protéines pour les expédier (le « centre de tri postal »)." },
+    { "id": "f5", "q": "Rôle du **lysosome** ?", "a": "Digérer les déchets et éléments usés grâce à ses enzymes (recyclage)." },
+    { "id": "f6", "q": "Les étapes du gène à la protéine ?", "a": "**ADN** → transcription (noyau) → **ARN messager** → traduction (ribosome) → **protéine**." },
+    { "id": "f7", "q": "De quoi est faite la **membrane plasmique** ?", "a": "D'une **double couche de phospholipides** dans laquelle sont enchâssées des protéines (canaux, transporteurs, récepteurs)." },
+    { "id": "f8", "q": "Que fait la **pompe Na⁺/K⁺-ATPase** ?", "a": "Elle **sort 3 Na⁺ et fait entrer 2 K⁺** en consommant de l'ATP (transport actif)." },
+    { "id": "f9", "q": "Quel ion est concentré **à l'intérieur** des cellules ? Lequel **à l'extérieur** ?", "a": "**Potassium (K⁺) à l'intérieur**, **sodium (Na⁺) à l'extérieur**." },
+    { "id": "f10", "q": "Définis l'**osmose**.", "a": "Passage de l'**eau** à travers une membrane semi-perméable vers le milieu **le plus concentré** en particules." },
+    { "id": "f11", "q": "Qu'est-ce que le **sérum physiologique** ?", "a": "Une solution de **NaCl à 0,9 %**, de même concentration que le plasma (isotonique)." },
+    { "id": "f12", "q": "Mitose vs méiose ?", "a": "**Mitose** : 2 cellules identiques à 46 chromosomes (croissance, renouvellement). **Méiose** : gamètes à 23 chromosomes." },
+    { "id": "f13", "q": "Quels sont les **4 grands types de tissus** ?", "a": "**Épithélial**, **conjonctif**, **musculaire**, **nerveux**." },
+    { "id": "f14", "q": "Glande **exocrine** vs **endocrine** ?", "a": "**Exocrine** : sécrète dans un canal vers l'extérieur ou une cavité (salive, sueur). **Endocrine** : sécrète des hormones directement dans le sang." },
+    { "id": "f15", "q": "Les 3 types de tissu musculaire ?", "a": "**Squelettique** (strié, volontaire), **cardiaque** (strié, involontaire), **lisse** (non strié, involontaire : vaisseaux, intestin, bronches)." },
+    { "id": "f16", "q": "Nom savant des globules rouges, blancs, et des plaquettes ?", "a": "**Érythrocytes**, **leucocytes**, **thrombocytes**." },
+    { "id": "f17", "q": "Où sont fabriquées les cellules du sang ?", "a": "Dans la **moelle osseuse** (hématopoïèse)." },
+    { "id": "f18", "q": "Qu'est-ce qu'une **NFS** ?", "a": "La **numération formule sanguine** : l'analyse qui compte les globules rouges, blancs, les plaquettes et dose l'hémoglobine." },
+    { "id": "f19", "q": "Définition de l'**anémie** ? Cause fréquente ?", "a": "Baisse de l'**hémoglobine** sous la normale. Cause fréquente : **carence en fer**." },
+    { "id": "f20", "q": "Taux normal de **plaquettes** (ordre de grandeur) ?", "a": "**150 000 à 400 000 /mm³**." },
+    { "id": "f21", "q": "Le sang est quel type de tissu ?", "a": "Un **tissu conjonctif** (cellules dans une matrice liquide, le plasma)." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Quelles affirmations sur la mitochondrie sont exactes ?", "options": ["Elle produit l'ATP", "Elle utilise l'oxygène", "Elle contient un peu d'ADN", "Elle fabrique les protéines à partir de l'ARN", "Elle rejette du CO₂"], "answer": [0, 1, 2, 4], "explication": "La fabrication des protéines (traduction) est le rôle des ribosomes." },
+    { "id": "q2", "q": "Un globule rouge est placé dans de l'eau pure (sans sel). Que se passe-t-il ?", "options": ["Il se ratatine", "Il gonfle et peut éclater", "Rien", "Il se divise"], "answer": [1], "explication": "L'intérieur du globule est plus concentré que l'eau pure : l'eau entre par osmose, le globule gonfle et éclate (hémolyse)." },
+    { "id": "q3", "q": "Concernant la pompe Na⁺/K⁺-ATPase :", "options": ["Elle consomme de l'ATP", "Elle fait sortir 3 Na⁺", "Elle fait entrer 2 K⁺", "C'est un transport passif", "Elle maintient beaucoup de K⁺ dans la cellule"], "answer": [0, 1, 2, 4], "explication": "Elle fonctionne contre les gradients : c'est un transport **actif**." },
+    { "id": "q4", "q": "Parmi ces tissus, lesquels sont des tissus **conjonctifs** ?", "options": ["L'os", "Le sang", "L'épiderme", "Le cartilage", "Le tissu adipeux (graisse)"], "answer": [0, 1, 3, 4], "explication": "L'épiderme est un épithélium." },
+    { "id": "q5", "q": "La thyroïde, qui libère ses hormones dans le sang, est une glande :", "options": ["Exocrine", "Endocrine", "Sudoripare", "Salivaire"], "answer": [1], "explication": "Endocrine = sécrétion dans le sang." },
+    { "id": "q6", "q": "Quelles cellules transportent l'oxygène ?", "options": ["Les leucocytes", "Les érythrocytes", "Les thrombocytes", "Les lymphocytes"], "answer": [1], "explication": "Les érythrocytes (globules rouges), grâce à l'hémoglobine." },
+    { "id": "q7", "q": "Pourquoi beaucoup de chimiothérapies font-elles perdre les cheveux ?", "options": ["Parce qu'elles bloquent la division cellulaire, y compris des cellules qui se renouvellent vite", "Parce qu'elles détruisent les mitochondries", "Parce qu'elles bloquent la pompe Na⁺/K⁺", "Parce qu'elles agissent uniquement sur la peau"], "answer": [0], "explication": "Les cellules des follicules pileux, du tube digestif et de la moelle osseuse se divisent vite : elles sont touchées comme les cellules cancéreuses." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Une fatigue qui traîne",
+      "contexte": "Une femme de 32 ans consulte pour une **fatigue** depuis 3 mois, un essoufflement en montant les escaliers et une pâleur. Elle a des règles abondantes. Le médecin prescrit une **NFS**.",
+      "etapes": [
+        { "q": "Que mesure la NFS ?", "options": ["Les globules rouges", "L'hémoglobine", "Les globules blancs", "Les plaquettes", "Le taux de sucre"], "answer": [0, 1, 2, 3], "explication": "La NFS compte les cellules du sang et dose l'hémoglobine. Le sucre (glycémie) n'en fait pas partie." },
+        { "contexte": "Résultat : **hémoglobine à 9 g/dL** (normale chez la femme ≥ 12), globules blancs et plaquettes normaux.", "q": "Comment s'appelle cette situation ?", "options": ["Une leucopénie", "Une anémie", "Une thrombopénie", "Une polyglobulie"], "answer": [1], "explication": "Une baisse de l'hémoglobine = anémie. Leucopénie = manque de globules blancs ; thrombopénie = manque de plaquettes." },
+        { "q": "Pourquoi cette anémie explique-t-elle l'essoufflement ?", "options": ["Le sang transporte moins d'oxygène vers les muscles", "Les poumons sont abîmés", "Le cœur bat moins vite", "Les plaquettes bouchent les vaisseaux"], "answer": [0], "explication": "Moins d'hémoglobine = moins d'O₂ transporté. Le corps compense en accélérant la respiration et le cœur." },
+        { "q": "Quelle est la cause la plus probable, et le traitement ?", "options": ["Carence en fer due aux règles abondantes, traitée par du fer", "Infection, traitée par antibiotique", "Cancer, traité par chimiothérapie", "Manque de potassium, traité par potassium"], "answer": [0], "explication": "Les pertes de sang répétées épuisent les réserves de fer, nécessaire à la fabrication de l'hémoglobine. On cherche aussi et traite la cause des saignements." }
+      ],
+      "conclusion": "Anémie = baisse de l'hémoglobine → moins d'O₂ transporté → fatigue, pâleur, essoufflement, tachycardie. La carence en fer (ou « carence martiale ») est la cause la plus fréquente."
+    }
+  ]
+}

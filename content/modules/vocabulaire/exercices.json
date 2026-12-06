@@ -1,0 +1,49 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Que signifie le suffixe **-ite** ?", "a": "Une **inflammation**. Ex. : appendicite, gastrite, arthrite." },
+    { "id": "f2", "q": "Que signifie le suffixe **-ose** ?", "a": "Une maladie **non inflammatoire**, souvent dégénérative. Ex. : arthrose, fibrose, ostéoporose." },
+    { "id": "f3", "q": "Que signifie le suffixe **-émie** ?", "a": "**Dans le sang**. Ex. : glycémie (sucre dans le sang), kaliémie (potassium dans le sang)." },
+    { "id": "f4", "q": "Que signifie **tachy-** et **brady-** ?", "a": "**Tachy-** = rapide, **brady-** = lent. Tachycardie = cœur trop rapide ; bradycardie = cœur trop lent." },
+    { "id": "f5", "q": "Quelle est la racine qui désigne le **rein** ?", "a": "**Néphr(o)-** (grec) ou **rén-** (latin). Ex. : néphrologie, artère rénale." },
+    { "id": "f6", "q": "Quelle est la racine qui désigne le **foie** ?", "a": "**Hépat(o)-**. Ex. : hépatite, hépatocyte (cellule du foie)." },
+    { "id": "f7", "q": "Que signifie **dyspnée** ?", "a": "Une **gêne respiratoire**, une difficulté à respirer (dys- = difficulté, -pnée = respiration)." },
+    { "id": "f8", "q": "Que signifie le suffixe **-ectomie** ?", "a": "**Ablation chirurgicale**. Ex. : appendicectomie = ablation de l'appendice." },
+    { "id": "f9", "q": "Différence entre **-scopie** et **-graphie** ?", "a": "**-scopie** = examen visuel direct (souvent par caméra : coloscopie). **-graphie** = enregistrement ou image (échographie, électrocardiographie)." },
+    { "id": "f10", "q": "Que signifie le suffixe **-algie** ?", "a": "**Douleur**. Ex. : lombalgie (douleur du bas du dos), myalgie (douleur musculaire)." },
+    { "id": "f11", "q": "Décris la **position anatomique de référence**.", "a": "Debout, face à l'observateur, regard droit devant, bras le long du corps, **paumes vers l'avant**, pieds joints." },
+    { "id": "f12", "q": "Quel plan sépare le corps en partie **droite et gauche** ?", "a": "Le **plan sagittal**." },
+    { "id": "f13", "q": "Quel plan sépare le corps en partie **avant et arrière** ?", "a": "Le **plan frontal** (ou coronal)." },
+    { "id": "f14", "q": "Quel plan correspond aux coupes de **scanner** classiques (haut / bas) ?", "a": "Le **plan transversal** (ou axial, horizontal)." },
+    { "id": "f15", "q": "**Proximal** vs **distal** ?", "a": "Pour un membre : **proximal** = plus près de la racine du membre ; **distal** = plus loin. La main est distale par rapport au coude." },
+    { "id": "f16", "q": "**Médial** vs **latéral** ?", "a": "**Médial** = plus près de la ligne médiane du corps ; **latéral** = plus éloigné." },
+    { "id": "f17", "q": "Différence entre **symptôme** et **signe clinique** ?", "a": "Le **symptôme** est ressenti et rapporté par le patient (subjectif). Le **signe** est constaté par le médecin à l'examen (objectif)." },
+    { "id": "f18", "q": "Que signifie **iatrogène** ?", "a": "**Provoqué par un soin médical** (médicament, acte). Ex. : une hypokaliémie iatrogène due à un diurétique." },
+    { "id": "f19", "q": "Que signifie **étiologie** ?", "a": "La **cause** d'une maladie." },
+    { "id": "f20", "q": "Que signifient **leuco-** et **érythro-** ?", "a": "**Leuco-** = blanc (leucocyte = globule blanc) ; **érythro-** = rouge (érythrocyte = globule rouge)." },
+    { "id": "f21", "q": "Que signifie **-urie** ? Donne deux exemples.", "a": "**Dans les urines** / relatif aux urines. Ex. : hématurie (sang dans les urines), polyurie (urines abondantes), anurie (absence d'urine)." },
+    { "id": "f22", "q": "**Controlatéral** signifie… ?", "a": "**Du côté opposé**. (Contraire : homolatéral ou ipsilatéral.)" }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Une **hypokaliémie** désigne :", "options": ["Un excès de potassium dans le sang", "Un manque de potassium dans le sang", "Un manque de potassium dans les urines", "Un manque de sodium dans le sang", "Une inflammation du rein"], "answer": [1], "explication": "hypo- = en dessous, kali- = potassium (du latin *kalium*), -émie = dans le sang." },
+    { "id": "q2", "q": "Parmi ces termes, lesquels désignent une **inflammation** ?", "options": ["Hépatite", "Arthrose", "Bronchite", "Lipome", "Colite"], "answer": [0, 2, 4], "explication": "Le suffixe **-ite** désigne une inflammation. L'arthrose (-ose) est une usure ; le lipome (-ome) est une tumeur bénigne de graisse." },
+    { "id": "q3", "q": "En position anatomique, la **main** est, par rapport au **coude** :", "options": ["Proximale", "Distale", "Médiale", "Crâniale", "Postérieure"], "answer": [1], "explication": "La main est plus éloignée de la racine du membre supérieur (l'épaule) : elle est distale." },
+    { "id": "q4", "q": "Le plan qui sépare le corps en une moitié droite et une moitié gauche est :", "options": ["Le plan frontal", "Le plan transversal", "Le plan sagittal", "Le plan coronal", "Le plan axial"], "answer": [2], "explication": "Le plan **sagittal** (de *sagitta*, la flèche, qui traverse le corps d'avant en arrière). Frontal et coronal sont synonymes, comme transversal et axial." },
+    { "id": "q5", "q": "Que signifie **bradycardie** ?", "options": ["Cœur trop rapide", "Cœur trop lent", "Douleur cardiaque", "Inflammation du cœur", "Cœur trop gros"], "answer": [1], "explication": "brady- = lent, card- = cœur. Chez l'adulte, on parle en général de bradycardie en dessous de 60 battements/min au repos." },
+    { "id": "q6", "q": "Quels termes désignent un **acte ou un examen** (et non une maladie) ?", "options": ["Coloscopie", "Néphropathie", "Appendicectomie", "Échographie", "Myalgie"], "answer": [0, 2, 3], "explication": "-scopie, -ectomie et -graphie désignent des actes ou examens. -pathie = maladie, -algie = douleur." },
+    { "id": "q7", "q": "Un patient décrit une douleur thoracique. Le médecin mesure une fièvre à 39 °C. Quelles affirmations sont justes ?", "options": ["La douleur est un symptôme", "La fièvre mesurée est un signe clinique", "La douleur est un signe clinique", "La fièvre mesurée est un symptôme", "La cause de la maladie s'appelle l'étiologie"], "answer": [0, 1, 4], "explication": "Le symptôme est rapporté par le patient ; le signe est constaté par le médecin. La cause s'appelle l'étiologie." },
+    { "id": "q8", "q": "**Polyurie** signifie :", "options": ["Absence d'urines", "Urines peu abondantes", "Urines abondantes", "Sang dans les urines", "Douleur en urinant"], "answer": [2], "explication": "poly- = beaucoup. Absence d'urines = anurie ; urines peu abondantes = oligurie ; sang = hématurie." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Décrypter un compte rendu médical",
+      "contexte": "Tu lis le compte rendu d'hospitalisation d'un proche : « Patiente de 72 ans, admise pour **dyspnée** et **œdèmes des membres inférieurs**. **Tachycardie** à 115/min. Antécédent d'**hypertension artérielle**. **Hyponatrémie** à 128 mmol/L. »",
+      "etapes": [
+        { "q": "Que signifie « dyspnée » ?", "options": ["Une toux", "Une gêne respiratoire", "Une douleur thoracique", "Une absence de respiration"], "answer": [1], "explication": "dys- (difficulté) + -pnée (respiration). L'absence de respiration serait une apnée." },
+        { "q": "La tachycardie à 115/min signifie que :", "options": ["Le cœur bat trop lentement", "Le cœur bat trop vite", "La tension est trop élevée", "Le rythme est normal"], "answer": [1], "explication": "Chez l'adulte au repos, la fréquence cardiaque normale est d'environ 60 à 100/min. Au-delà de 100, on parle de tachycardie." },
+        { "q": "« Hyponatrémie » veut dire :", "options": ["Trop de sodium dans le sang", "Pas assez de sodium dans le sang", "Pas assez de potassium dans le sang", "Pas assez de sodium dans les urines"], "answer": [1], "explication": "hypo- (en dessous) + natr- (sodium, du latin *natrium*) + -émie (dans le sang). La normale est d'environ 135 à 145 mmol/L." }
+      ],
+      "conclusion": "Découpe toujours un mot inconnu en partant de la fin : suffixe (ce qui se passe), racine (où), préfixe (précision). Ces symptômes (essoufflement, jambes gonflées, cœur rapide) évoquent une **insuffisance cardiaque**, que tu verras dans le module cardiovasculaire."
+    }
+  ]
+}

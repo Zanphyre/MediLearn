@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" font-family="system-ui, sans-serif" font-size="14">
+  <defs>
+    <style>.b{fill:#cbd5e1;stroke:#64748b;stroke-width:2}.t{fill:currentColor;font-weight:700}.s{fill:currentColor;font-size:12px;opacity:.75}</style>
+    <g id="front" class="b">
+      <circle cx="0" cy="40" r="24"/>
+      <path d="M-30 72 h60 q18 0 19 18 l9 100 h-18 l-8-80 v200 h-24 v-120 h-16 v120 h-24 v-200 l-8 80 h-18 l9-100 q1-18 19-18z"/>
+    </g>
+    <g id="side" class="b">
+      <ellipse cx="0" cy="40" rx="22" ry="24"/><path d="M20 38 l8 6 -8 4z"/>
+      <path d="M-18 72 h34 q10 0 10 14 v114 h-6 v110 h-26 v-110 h-6 v-114 q-6-14 0-14z"/>
+    </g>
+  </defs>
+  <!-- Sagittal -->
+  <g data-title="Plan sagittal" data-info="Plan vertical qui sépare le corps en une partie **droite** et une partie **gauche**. Le plan sagittal **médian** passe exactement au milieu (par le nez et le nombril). Vu de face, il apparaît comme une ligne verticale.">
+    <use href="#front" x="110" y="20"/>
+    <rect x="107" y="10" width="6" height="340" fill="#ef4444"/>
+    <text x="70" y="370" class="t" fill="#ef4444">Sagittal</text>
+    <text x="40" y="390" class="s">droite | gauche</text>
+  </g>
+  <!-- Frontal -->
+  <g data-title="Plan frontal (coronal)" data-info="Plan vertical, parallèle au front, qui sépare le corps en une partie **antérieure** (avant, ventrale) et une partie **postérieure** (arrière, dorsale). Vu de profil, il apparaît comme une ligne verticale.">
+    <use href="#side" x="330" y="20"/>
+    <rect x="328" y="10" width="6" height="340" fill="#3b82f6"/>
+    <text x="290" y="370" class="t" fill="#3b82f6">Frontal</text>
+    <text x="262" y="390" class="s">arrière | avant</text>
+  </g>
+  <!-- Transversal -->
+  <g data-title="Plan transversal (axial)" data-info="Plan horizontal qui sépare le corps en une partie **supérieure** (crâniale) et une partie **inférieure** (caudale). C'est le plan des coupes de **scanner** et d'IRM les plus courantes.">
+    <use href="#front" x="550" y="20"/>
+    <rect x="480" y="168" width="140" height="6" fill="#16a34a"/>
+    <text x="500" y="370" class="t" fill="#16a34a">Transversal</text>
+    <text x="490" y="390" class="s">haut / bas</text>
+  </g>
+</svg>

@@ -23,7 +23,11 @@ export async function getModule(id) {
 
 export async function getAllModules() {
   const idx = await getIndex();
-  return Promise.all(idx.modules.map((m) => getModule(m.id)));
+  // Un module manquant ou mal formé ne doit pas bloquer toute l'app.
+  return Promise.all(idx.modules.map((m) => getModule(m.id).catch((e) => {
+    console.warn(e);
+    return { ...m, lesson: '*Contenu à venir.*', flashcards: [], qcm: [], cases: [] };
+  })));
 }
 
 export async function getSchema(file) { return fetchText(`assets/schemas/${file}`); }

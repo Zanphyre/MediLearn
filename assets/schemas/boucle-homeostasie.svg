@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 380" font-family="system-ui, sans-serif" font-size="14">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+  <g fill="none" stroke="#64748b" stroke-width="3" marker-end="url(#a)">
+    <path d="M200 90 H400"/><path d="M500 130 V230"/><path d="M400 290 H220"/><path d="M110 250 V140"/>
+  </g>
+  <g data-title="Variable régulée" data-info="Le paramètre à maintenir stable, ici la **température** (consigne : environ 37 °C). Une perturbation (chaleur, effort) l'écarte de sa consigne.">
+    <rect x="20" y="60" width="180" height="70" rx="14" fill="#f59e0b"/><text x="110" y="90" text-anchor="middle" fill="#fff" font-weight="700">Variable</text><text x="110" y="112" text-anchor="middle" fill="#fff">Température ↑</text>
+  </g>
+  <g data-title="Capteur (récepteur)" data-info="Il **mesure** la variable : ici, les thermorécepteurs de la peau et des neurones sensibles à la température du sang. Il envoie l'information par les nerfs.">
+    <rect x="400" y="60" width="200" height="70" rx="14" fill="#3b82f6"/><text x="500" y="90" text-anchor="middle" fill="#fff" font-weight="700">Capteur</text><text x="500" y="112" text-anchor="middle" fill="#fff">Thermorécepteurs</text>
+  </g>
+  <g data-title="Centre intégrateur" data-info="Il **compare** la valeur mesurée à la **consigne** et décide de la réponse. Pour la température, c'est l'**hypothalamus**, à la base du cerveau. Lors de la fièvre, c'est la consigne elle-même qui est relevée.">
+    <rect x="400" y="230" width="200" height="80" rx="14" fill="#8b5cf6"/><text x="500" y="262" text-anchor="middle" fill="#fff" font-weight="700">Centre intégrateur</text><text x="500" y="285" text-anchor="middle" fill="#fff">Hypothalamus</text>
+  </g>
+  <g data-title="Effecteurs" data-info="Ils **corrigent** l'écart : **glandes sudoripares** (transpiration, qui refroidit en s'évaporant) et **vaisseaux de la peau** qui se dilatent pour évacuer la chaleur.">
+    <rect x="20" y="250" width="200" height="80" rx="14" fill="#22c55e"/><text x="120" y="282" text-anchor="middle" fill="#fff" font-weight="700">Effecteurs</text><text x="120" y="305" text-anchor="middle" fill="#fff">Sueur, vasodilatation</text>
+  </g>
+  <g data-title="Rétrocontrôle négatif" data-info="La réponse **ramène** la température vers 37 °C, ce qui **éteint** le signal : la boucle se referme. La réponse s'oppose à la variation, d'où le terme « négatif ».">
+    <rect x="235" y="165" width="150" height="50" rx="25" fill="#ef4444"/><text x="310" y="195" text-anchor="middle" fill="#fff" font-weight="700">Rétrocontrôle −</text>
+  </g>
+  <text x="300" y="80" text-anchor="middle" fill="#64748b" font-size="12">mesure</text>
+  <text x="510" y="185" fill="#64748b" font-size="12">signal nerveux</text>
+  <text x="310" y="282" text-anchor="middle" fill="#64748b" font-size="12">ordre</text>
+  <text x="120" y="200" text-anchor="end" fill="#64748b" font-size="12">correction</text>
+</svg>
