@@ -1,0 +1,66 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Combien de cavités compte le cœur ? Lesquelles ?", "a": "**4** : 2 **oreillettes** (en haut, reçoivent le sang) et 2 **ventricules** (en bas, éjectent le sang)." },
+    { "id": "f2", "q": "Dans quelle région du thorax se trouve le cœur ?", "a": "Le **médiastin**, entre les deux poumons." },
+    { "id": "f3", "q": "Quelle valve sépare l'oreillette gauche du ventricule gauche ?", "a": "La valve **mitrale**." },
+    { "id": "f4", "q": "Quelle valve sépare l'oreillette droite du ventricule droit ?", "a": "La valve **tricuspide**." },
+    { "id": "f5", "q": "Trajet de la **petite circulation** ?", "a": "Ventricule droit → **artère pulmonaire** → poumons → **veines pulmonaires** → oreillette gauche." },
+    { "id": "f6", "q": "Trajet de la **grande circulation** ?", "a": "Ventricule gauche → **aorte** → artères → organes → veines → **veines caves** → oreillette droite." },
+    { "id": "f7", "q": "Définition d'une **artère** ?", "a": "Un vaisseau qui **part du cœur** (quel que soit son taux d'oxygène)." },
+    { "id": "f8", "q": "Que transporte l'**artère pulmonaire** ?", "a": "Du sang **pauvre en oxygène**, du ventricule droit vers les poumons." },
+    { "id": "f9", "q": "Où se font les échanges entre le sang et les tissus ?", "a": "Dans les **capillaires**." },
+    { "id": "f10", "q": "Quelles artères nourrissent le muscle cardiaque ?", "a": "Les **artères coronaires**, qui naissent de la base de l'aorte." },
+    { "id": "f11", "q": "Où naît l'influx électrique du cœur ?", "a": "Dans le **nœud sinusal**, dans l'oreillette droite (« pacemaker » naturel)." },
+    { "id": "f12", "q": "Ordre du tissu de conduction ?", "a": "Nœud **sinusal** → oreillettes → nœud **auriculo-ventriculaire** → **faisceau de His** → réseau de **Purkinje** → ventricules." },
+    { "id": "f13", "q": "Sur l'ECG, que représentent l'onde P, le QRS et l'onde T ?", "a": "**P** : activation des oreillettes. **QRS** : activation des ventricules. **T** : repolarisation des ventricules." },
+    { "id": "f14", "q": "**Systole** vs **diastole** ?", "a": "**Systole** : contraction, éjection. **Diastole** : relâchement, remplissage." },
+    { "id": "f15", "q": "Formule du **débit cardiaque** ? Valeur au repos ?", "a": "**Fréquence cardiaque × volume d'éjection systolique** ≈ 70 × 70 mL ≈ **5 L/min**." },
+    { "id": "f16", "q": "Effet du sympathique et du parasympathique sur le cœur ?", "a": "**Sympathique** (adrénaline) : accélère et renforce. **Parasympathique** (nerf vague) : ralentit." },
+    { "id": "f17", "q": "Seuil de l'**HTA** en consultation ?", "a": "**≥ 140/90 mmHg**, de façon répétée et confirmée." },
+    { "id": "f18", "q": "Qu'est-ce que l'**athérosclérose** ?", "a": "Dépôt de **plaques graisseuses** dans la paroi des artères, qui les rétrécit." },
+    { "id": "f19", "q": "Mécanisme de l'**infarctus du myocarde** ?", "a": "**Obstruction brutale d'une coronaire** (caillot sur une plaque) → mort d'une partie du myocarde. Urgence : appeler le 15." },
+    { "id": "f20", "q": "Qu'est-ce que l'**insuffisance cardiaque** ? Signes ?", "a": "Le cœur ne pompe plus assez. Signes : **essoufflement**, **œdèmes** des jambes, fatigue." },
+    { "id": "f21", "q": "Mécanisme des **bêtabloquants** ? Un exemple ?", "a": "Bloquent les récepteurs β de l'adrénaline → **ralentissent le cœur**, baissent la PA. Ex. : **bisoprolol**." },
+    { "id": "f22", "q": "Effet indésirable typique des **IEC** ?", "a": "Une **toux sèche** (et l'hyperkaliémie)." },
+    { "id": "f23", "q": "Effet indésirable typique de l'**amlodipine** ?", "a": "**Œdèmes des chevilles** (inhibiteur calcique)." },
+    { "id": "f24", "q": "Antiagrégant vs anticoagulant ?", "a": "**Antiagrégant** (aspirine, clopidogrel) : empêche les **plaquettes** de s'agréger. **Anticoagulant** (héparine, AVK, AOD) : bloque la **coagulation**. Risque commun : saignements." },
+    { "id": "f25", "q": "Rôle des **statines** ?", "a": "Bloquer la fabrication du **cholestérol** par le foie, pour prévenir l'athérosclérose." },
+    { "id": "f26", "q": "Qu'est-ce que la **fibrillation atriale** ? Risque principal ?", "a": "Activité électrique anarchique des oreillettes. Risque de **caillot** et d'**AVC** → anticoagulant." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Quels vaisseaux transportent du sang **riche en oxygène** ?", "options": ["L'aorte", "L'artère pulmonaire", "Les veines pulmonaires", "La veine cave inférieure", "Les artères coronaires"], "answer": [0, 2, 4], "explication": "L'artère pulmonaire transporte du sang pauvre en O₂ vers les poumons ; les veines pulmonaires ramènent du sang oxygéné. Les veines caves ramènent du sang pauvre en O₂." },
+    { "id": "q2", "q": "La paroi la plus épaisse du cœur est celle :", "options": ["De l'oreillette droite", "Du ventricule droit", "De l'oreillette gauche", "Du ventricule gauche"], "answer": [3], "explication": "Le ventricule gauche doit propulser le sang dans toute la grande circulation, à haute pression." },
+    { "id": "q3", "q": "Concernant l'automatisme cardiaque :", "options": ["Le cœur bat sans ordre du cerveau", "Le pacemaker naturel est le nœud sinusal", "Le nœud auriculo-ventriculaire accélère l'influx", "Le système sympathique accélère le cœur", "Le nerf vague accélère le cœur"], "answer": [0, 1, 3], "explication": "Le nœud AV **ralentit** l'influx (pour laisser les ventricules se remplir) ; le nerf vague (parasympathique) **ralentit** le cœur." },
+    { "id": "q4", "q": "Une PA notée 150/95 mmHg (confirmée à plusieurs reprises) correspond à :", "options": ["Une pression normale", "Une hypertension artérielle", "Une hypotension", "Systolique 150, diastolique 95"], "answer": [1, 3], "explication": "Le seuil de l'HTA est 140/90. Le premier chiffre est la systolique, le second la diastolique." },
+    { "id": "q5", "q": "Quels sont des facteurs de risque d'athérosclérose ?", "options": ["Tabac", "Hypertension artérielle", "Diabète", "Excès de cholestérol", "Sédentarité"], "answer": [0, 1, 2, 3, 4], "explication": "Tous ! Ce sont les grands facteurs de risque cardiovasculaire, avec l'âge, le sexe masculin et l'hérédité." },
+    { "id": "q6", "q": "Un patient asthmatique a de l'hypertension. Quel médicament est à éviter ?", "options": ["Amlodipine", "Bisoprolol (bêtabloquant)", "Ramipril", "Hydrochlorothiazide"], "answer": [1], "explication": "Les bêtabloquants peuvent provoquer une contraction des bronches (récepteurs β2) : ils sont en principe contre-indiqués dans l'asthme." },
+    { "id": "q7", "q": "Un patient sous ramipril tousse sans arrêt. On peut le remplacer par :", "options": ["Un sartan (ex. losartan)", "Un autre IEC (ex. périndopril)", "Un sirop antitussif à vie", "Rien, la toux est sans rapport"], "answer": [0], "explication": "La toux est un effet de classe des IEC : changer d'IEC ne règle rien. Les sartans (ARA2) agissent sur le même système sans provoquer de toux." },
+    { "id": "q8", "q": "Quels médicaments exposent principalement à un risque de **saignement** ?", "options": ["Apixaban", "Aspirine à faible dose", "Clopidogrel", "Atorvastatine", "Héparine"], "answer": [0, 1, 2, 4], "explication": "Anticoagulants (apixaban, héparine) et antiagrégants (aspirine, clopidogrel). La statine n'agit pas sur la coagulation." },
+    { "id": "q9", "q": "Sur un ECG, le complexe QRS correspond à :", "options": ["L'activation des oreillettes", "L'activation des ventricules", "La repolarisation des ventricules", "La fermeture des valves"], "answer": [1], "explication": "P = oreillettes, QRS = ventricules, T = repolarisation ventriculaire." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Douleur thoracique au réveil",
+      "contexte": "M. D., 58 ans, fumeur, hypertendu, ressent depuis 30 minutes une **douleur thoracique** intense, « en étau », derrière le sternum, qui irradie dans le bras gauche et la mâchoire. Il est en sueur.",
+      "etapes": [
+        { "q": "Quel diagnostic faut-il évoquer en priorité ?", "options": ["Un infarctus du myocarde", "Une simple douleur musculaire", "Une crise d'angoisse", "Une indigestion"], "answer": [0], "explication": "Douleur thoracique constrictive, irradiant au bras gauche et à la mâchoire, chez un patient à risque : infarctus jusqu'à preuve du contraire." },
+        { "q": "Que faire immédiatement ?", "options": ["Appeler le 15 (SAMU)", "Attendre que ça passe", "Le conduire soi-même chez son médecin la semaine suivante", "Lui donner un anti-inflammatoire"], "answer": [0], "explication": "C'est une urgence vitale : chaque minute compte pour déboucher l'artère." },
+        { "contexte": "Le SAMU réalise un **ECG** qui confirme un infarctus. Le patient est emmené en salle de cathétérisme : on débouche la coronaire avec un ballonnet et on pose un **stent** (petit ressort métallique).", "q": "Quelle structure est bouchée dans un infarctus ?", "options": ["Une artère coronaire", "L'aorte", "Une veine pulmonaire", "Une valve cardiaque"], "answer": [0], "explication": "Les coronaires nourrissent le myocarde. Leur obstruction prive une partie du muscle d'oxygène." },
+        { "q": "À la sortie, quels médicaments s'attend-on à trouver sur son ordonnance ?", "options": ["Des antiagrégants plaquettaires (aspirine + un autre)", "Une statine", "Un bêtabloquant", "Un IEC", "Des antibiotiques"], "answer": [0, 1, 2, 3], "explication": "Après un infarctus : antiagrégants (éviter que le stent se bouche), statine (freiner l'athérosclérose), bêtabloquant et IEC (protéger le cœur). Et surtout : **arrêt du tabac**." }
+      ],
+      "conclusion": "Douleur thoracique constrictive irradiant au bras gauche = infarctus à évoquer, appeler le 15. Mécanisme : plaque d'athérome + caillot dans une coronaire. Traitement de fond : antiagrégants, statine, bêtabloquant, IEC, et contrôle des facteurs de risque."
+    },
+    {
+      "id": "c2",
+      "titre": "Des chevilles qui gonflent",
+      "contexte": "Mme L., 76 ans, se plaint d'être **essoufflée** en montant un étage, alors qu'elle ne l'était pas il y a 6 mois. Le soir, ses **chevilles sont gonflées**. Elle dort avec 3 oreillers car elle étouffe à plat.",
+      "etapes": [
+        { "q": "Quel diagnostic ces signes évoquent-ils ?", "options": ["Une insuffisance cardiaque", "Une crise d'asthme", "Une entorse", "Une anémie isolée"], "answer": [0], "explication": "Essoufflement d'effort, gêne en position allongée, œdèmes des chevilles : tableau typique d'insuffisance cardiaque." },
+        { "q": "Pourquoi les chevilles gonflent-elles ?", "options": ["Le cœur pompe mal, le sang stagne en amont dans les veines et le liquide sort vers les tissus", "Les os des chevilles grossissent", "C'est une infection", "Les artères des jambes sont bouchées"], "answer": [0], "explication": "Le sang « reflue » dans les veines : la pression augmente dans les capillaires et l'eau passe dans les tissus (œdème), surtout en bas à cause de la gravité." },
+        { "q": "Quel médicament soulage rapidement les œdèmes ?", "options": ["Un diurétique comme le furosémide", "Un antibiotique", "Du paracétamol", "Une statine"], "answer": [0], "explication": "Le diurétique fait éliminer du sel et de l'eau par le rein. Attention à la kaliémie et à la déshydratation." }
+      ],
+      "conclusion": "Insuffisance cardiaque : le cœur ne pompe plus assez → congestion en amont (poumons : essoufflement ; jambes : œdèmes). Traitements : diurétiques pour les œdèmes, IEC/sartans, bêtabloquants et d'autres classes pour protéger le cœur, et limitation du sel."
+    }
+  ]
+}

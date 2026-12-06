@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" font-family="system-ui, sans-serif" font-size="13">
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="22" markerHeight="22" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker>
+    <style>.t{fill:#fff;font-weight:700;text-anchor:middle}.l{fill:currentColor;font-size:12px}</style>
+  </defs>
+  <!-- Poumons -->
+  <g data-title="Poumons (capillaires pulmonaires)" data-info="Dans les capillaires autour des alvéoles, le sang **se charge en O₂** et **rejette le CO₂**. Il passe de bleu (pauvre en O₂) à rouge (riche en O₂).">
+    <rect x="180" y="20" width="240" height="70" rx="35" fill="#f9a8d4"/><text x="300" y="60" class="t" fill="#831843" style="fill:#831843">Poumons</text>
+  </g>
+  <!-- Artère pulmonaire -->
+  
+  <!-- Veines pulmonaires -->
+  <g data-title="Veines pulmonaires" data-info="Ramènent le sang **riche en oxygène** des poumons vers l'**oreillette gauche**. Ce sont des veines (elles reviennent au cœur) qui transportent du sang oxygéné.">
+    <path d="M380 95 C390 130 390 160 370 190" stroke="#dc2626" stroke-width="10" fill="none" marker-end="url(#r)"/>
+    <text x="400" y="150" class="l">Veines pulmonaires</text>
+  </g>
+  <!-- Coeur -->
+  <g data-title="Oreillette droite (OD)" data-info="Reçoit le sang pauvre en O₂ de tout le corps par les **veines caves** supérieure et inférieure. Contient le **nœud sinusal**.">
+    <rect x="200" y="195" width="95" height="60" rx="10" fill="#3b82f6"/><text x="247" y="230" class="t">OD</text>
+  </g>
+  <g data-title="Ventricule droit (VD)" data-info="Propulse le sang pauvre en O₂ dans l'**artère pulmonaire**, vers les poumons, à basse pression. Valve d'entrée : tricuspide.">
+    <rect x="200" y="260" width="95" height="75" rx="10" fill="#1d4ed8"/><text x="247" y="302" class="t">VD</text>
+  </g>
+  <g data-title="Oreillette gauche (OG)" data-info="Reçoit le sang oxygéné venant des poumons par les **veines pulmonaires**.">
+    <rect x="305" y="195" width="95" height="60" rx="10" fill="#ef4444"/><text x="352" y="230" class="t">OG</text>
+  </g>
+  <g data-title="Ventricule gauche (VG)" data-info="Propulse le sang oxygéné dans l'**aorte**, vers tout le corps, à haute pression : c'est la cavité la plus musclée. Valve d'entrée : mitrale ; valve de sortie : aortique.">
+    <rect x="305" y="260" width="95" height="75" rx="10" fill="#b91c1c"/><text x="352" y="302" class="t">VG</text>
+  </g>
+  <g id="ap" data-title="Artère pulmonaire" data-info="Part du **ventricule droit** vers les poumons. C'est une artère (elle part du cœur) mais elle transporte du sang **pauvre en oxygène**.">
+    <path d="M300 300 V98" stroke="#2563eb" stroke-width="10" fill="none" marker-end="url(#b)"/>
+    <text x="180" y="150" class="l">Artère pulmonaire →</text>
+  </g>
+  <!-- Aorte -->
+  <g data-title="Aorte" data-info="La plus grosse artère du corps. Elle part du **ventricule gauche**, forme une crosse, puis descend le long de la colonne et distribue le sang oxygéné à tous les organes.">
+    <path d="M400 300 C470 300 480 330 480 380" stroke="#dc2626" stroke-width="12" fill="none" marker-end="url(#r)"/>
+    <text x="440" y="285" class="l">Aorte</text>
+  </g>
+  <!-- Organes -->
+  <g data-title="Organes (capillaires systémiques)" data-info="Dans les capillaires des organes, le sang **cède l'O₂** et les nutriments aux cellules et récupère le **CO₂** et les déchets. Il devient pauvre en oxygène.">
+    <rect x="130" y="400" width="400" height="70" rx="35" fill="#fcd34d"/><text x="330" y="440" class="t" style="fill:#78350f">Organes : cerveau, muscles, reins…</text>
+  </g>
+  <!-- Veines caves -->
+  <g data-title="Veines caves" data-info="La veine cave **supérieure** (sang de la tête et des bras) et la veine cave **inférieure** (sang du reste du corps) ramènent le sang pauvre en O₂ dans l'**oreillette droite**.">
+    <path d="M170 410 C120 380 120 260 195 230" stroke="#2563eb" stroke-width="12" fill="none" marker-end="url(#b)"/>
+    <text x="40" y="330" class="l">Veines caves</text>
+  </g>
+  <text x="300" y="500" text-anchor="middle" class="l">Rouge : sang riche en O₂ · Bleu : sang pauvre en O₂ · En haut : petite circulation · En bas : grande circulation</text>
+</svg>

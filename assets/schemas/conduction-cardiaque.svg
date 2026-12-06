@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" font-family="system-ui, sans-serif" font-size="13">
+  <style>.l{fill:currentColor;font-size:13px;font-weight:600}</style>
+  <!-- silhouette du coeur -->
+  <path d="M170 90 Q150 40 210 40 L380 40 Q440 40 430 100 Q470 140 450 230 Q420 340 300 390 Q180 330 160 230 Q140 150 170 90z" fill="#fecaca" stroke="#f87171" stroke-width="3"/>
+  <line x1="300" y1="150" x2="300" y2="370" stroke="#f87171" stroke-width="4"/>
+  <line x1="165" y1="150" x2="440" y2="150" stroke="#f87171" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="200" y="110" fill="#7f1d1d" font-size="12">Oreillette droite</text><text x="330" y="110" fill="#7f1d1d" font-size="12">Oreillette gauche</text>
+  <text x="185" y="250" fill="#7f1d1d" font-size="12">Ventricule droit</text><text x="320" y="250" fill="#7f1d1d" font-size="12">Ventricule gauche</text>
+  <g data-title="Nœud sinusal" data-info="Le **pacemaker naturel**, dans la paroi de l'oreillette droite. Ses cellules se dépolarisent spontanément 60 à 100 fois par minute au repos. Sur l'ECG, l'activation des oreillettes qui suit donne l'**onde P**.">
+    <circle cx="205" cy="70" r="14" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+    <line x1="190" y1="62" x2="110" y2="40" stroke="currentColor"/><text x="20" y="38" class="l">Nœud sinusal</text>
+  </g>
+  <g data-title="Nœud auriculo-ventriculaire (AV)" data-info="Le seul passage électrique entre oreillettes et ventricules. Il **ralentit** l'influx (environ un dixième de seconde) pour laisser aux ventricules le temps de se remplir. Certains médicaments (bêtabloquants, digoxine) le ralentissent encore.">
+    <circle cx="290" cy="150" r="13" fill="#8b5cf6" stroke="#4c1d95" stroke-width="2"/>
+    <line x1="277" y1="150" x2="110" y2="150" stroke="currentColor"/><text x="20" y="145" class="l">Nœud AV</text>
+  </g>
+  <g data-title="Voies internodales" data-info="L'influx se propage du nœud sinusal à travers les oreillettes jusqu'au nœud AV : les oreillettes se contractent.">
+    <path d="M215 80 Q260 110 284 140" stroke="#f59e0b" stroke-width="4" fill="none" stroke-dasharray="4 4"/>
+  </g>
+  <g data-title="Faisceau de His et ses branches" data-info="Le faisceau de His descend dans le septum puis se divise en **branche droite** et **branche gauche**, une pour chaque ventricule. Un blocage d'une branche se voit sur l'ECG (« bloc de branche »).">
+    <path d="M296 160 L300 200" stroke="#2563eb" stroke-width="6"/>
+    <path d="M300 200 Q270 260 250 330" stroke="#2563eb" stroke-width="5" fill="none"/>
+    <path d="M300 200 Q330 260 350 330" stroke="#2563eb" stroke-width="5" fill="none"/>
+    <line x1="305" y1="200" x2="500" y2="190" stroke="currentColor"/><text x="505" y="195" class="l">Faisceau de His</text>
+  </g>
+  <g data-title="Réseau de Purkinje" data-info="Des fibres très rapides qui distribuent l'influx dans toute la paroi des ventricules : ils se contractent de la **pointe vers la base**, ce qui chasse le sang vers les artères. Sur l'ECG : le **complexe QRS**.">
+    <path d="M250 330 Q260 370 300 380 Q340 370 350 330" stroke="#16a34a" stroke-width="4" fill="none"/>
+    <path d="M250 330 Q200 300 190 240 M350 330 Q410 300 420 230 M262 345 Q230 330 215 300 M338 345 Q380 330 395 300" stroke="#16a34a" stroke-width="3" fill="none"/>
+    <line x1="420" y1="300" x2="500" y2="320" stroke="currentColor"/><text x="505" y="325" class="l">Réseau de Purkinje</text>
+  </g>
+</svg>

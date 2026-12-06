@@ -1,0 +1,51 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Quelle est la fonction principale de l'appareil respiratoire ?", "a": "Faire entrer l'**O₂** dans le sang et éliminer le **CO₂**." },
+    { "id": "f2", "q": "Fréquence respiratoire normale d'un adulte au repos ?", "a": "**12 à 20 cycles par minute**." },
+    { "id": "f3", "q": "Rôle de l'**épiglotte** ?", "a": "Fermer le **larynx** pendant la déglutition pour éviter les fausses routes." },
+    { "id": "f4", "q": "Où se trouvent les **cordes vocales** ?", "a": "Dans le **larynx**." },
+    { "id": "f5", "q": "Combien de lobes a chaque poumon ?", "a": "Poumon **droit : 3 lobes**, poumon **gauche : 2 lobes** (place du cœur)." },
+    { "id": "f6", "q": "Qu'est-ce que la **plèvre** ?", "a": "La double membrane qui enveloppe chaque poumon ; ses deux feuillets glissent grâce à un film de liquide." },
+    { "id": "f7", "q": "Qu'est-ce qu'un **pneumothorax** ?", "a": "De l'**air entre les deux feuillets de la plèvre** : le poumon se rétracte." },
+    { "id": "f8", "q": "Où se font les échanges gazeux ?", "a": "Dans les **alvéoles**, à travers leur paroi très fine et celle des capillaires." },
+    { "id": "f9", "q": "Par quel mécanisme les gaz traversent-ils la paroi alvéolaire ?", "a": "Par **diffusion**, du côté où leur pression partielle est la plus élevée vers le plus faible." },
+    { "id": "f10", "q": "Rôle du **surfactant** ?", "a": "Empêcher les alvéoles de **s'affaisser** à l'expiration." },
+    { "id": "f11", "q": "Principal muscle de l'inspiration ?", "a": "Le **diaphragme**, qui s'abaisse en se contractant." },
+    { "id": "f12", "q": "L'expiration au repos est-elle active ou passive ?", "a": "**Passive** : les muscles se relâchent et le poumon élastique revient à son volume." },
+    { "id": "f13", "q": "Qu'est-ce que le **volume courant** ?", "a": "Le volume d'air mobilisé à chaque respiration calme : environ **0,5 L**." },
+    { "id": "f14", "q": "Qu'est-ce que le **VEMS** ?", "a": "Le **volume expiré maximal en une seconde**, mesuré par spirométrie. Il diminue quand les bronches sont rétrécies." },
+    { "id": "f15", "q": "Comment l'O₂ est-il transporté dans le sang ?", "a": "À 98 % **fixé à l'hémoglobine** des globules rouges." },
+    { "id": "f16", "q": "SpO₂ normale ?", "a": "**95 à 100 %** (mesurée par oxymètre de pouls)." },
+    { "id": "f17", "q": "Principal stimulus de la respiration ?", "a": "L'**excès de CO₂** (et l'acidité), détecté par des capteurs reliés au **tronc cérébral**." },
+    { "id": "f18", "q": "Qu'est-ce que l'**asthme** ?", "a": "Une inflammation chronique des bronches avec des crises de **bronchospasme réversible** (sifflements, essoufflement)." },
+    { "id": "f19", "q": "Principale cause de la **BPCO** ?", "a": "Le **tabac**. L'obstruction bronchique y est **peu réversible**." },
+    { "id": "f20", "q": "Bactérie la plus fréquente des pneumonies ?", "a": "Le **pneumocoque** (*Streptococcus pneumoniae*)." },
+    { "id": "f21", "q": "Qu'est-ce que la **cyanose** ?", "a": "Une coloration **bleutée** de la peau et des lèvres due au manque d'oxygène." },
+    { "id": "f22", "q": "Mécanisme du **salbutamol** ? Usage ?", "a": "**Bêta-2 agoniste** de courte durée → relâche le muscle des bronches (bronchodilatation) en quelques minutes. Pour la **crise d'asthme**." },
+    { "id": "f23", "q": "Rôle des **corticoïdes inhalés** dans l'asthme ?", "a": "**Traitement de fond** : diminuer l'**inflammation** des bronches. Se rincer la bouche après (risque de mycose)." },
+    { "id": "f24", "q": "Qu'est-ce qu'une **embolie pulmonaire** ?", "a": "L'obstruction d'une artère pulmonaire par un **caillot**, venant le plus souvent d'une **phlébite** des jambes." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Dans quel ordre l'air traverse-t-il les voies aériennes ?", "options": ["Fosses nasales → pharynx → larynx → trachée → bronches → alvéoles", "Fosses nasales → larynx → pharynx → bronches → trachée → alvéoles", "Pharynx → fosses nasales → trachée → larynx → alvéoles", "Fosses nasales → trachée → pharynx → bronches → alvéoles"], "answer": [0], "explication": "Fosses nasales, pharynx (carrefour), larynx (cordes vocales), trachée, bronches, bronchioles, alvéoles." },
+    { "id": "q2", "q": "Concernant les échanges gazeux :", "options": ["L'O₂ passe de l'alvéole vers le sang", "Le CO₂ passe du sang vers l'alvéole", "Ils se font par transport actif consommant de l'ATP", "Ils se font par diffusion", "Ils ont lieu dans la trachée"], "answer": [0, 1, 3], "explication": "Diffusion passive selon les différences de pression partielle, au niveau des alvéoles." },
+    { "id": "q3", "q": "Lors de l'inspiration :", "options": ["Le diaphragme se contracte et s'abaisse", "Le volume du thorax augmente", "La pression dans les poumons augmente", "L'air entre"], "answer": [0, 1, 3], "explication": "Le volume augmente donc la pression baisse dans les poumons : l'air entre." },
+    { "id": "q4", "q": "Un patient a une SpO₂ à 84 % et des lèvres bleues. Quelles propositions sont justes ?", "options": ["Il est en hypoxémie (manque d'O₂ dans le sang)", "Il présente une cyanose", "C'est une valeur normale", "C'est une situation urgente"], "answer": [0, 1, 3], "explication": "Normale : 95 à 100 %. La cyanose traduit un manque d'oxygène important." },
+    { "id": "q5", "q": "Quels médicaments sont des **bronchodilatateurs** ?", "options": ["Salbutamol", "Formotérol", "Tiotropium", "Budésonide", "Amoxicilline"], "answer": [0, 1, 2], "explication": "Le budésonide est un corticoïde (anti-inflammatoire), l'amoxicilline un antibiotique." },
+    { "id": "q6", "q": "Différence entre asthme et BPCO :", "options": ["L'obstruction de l'asthme est réversible", "La BPCO est surtout due au tabac", "L'obstruction de la BPCO est peu réversible", "L'asthme ne touche que les fumeurs"], "answer": [0, 1, 2], "explication": "L'asthme touche souvent des personnes jeunes, allergiques, non-fumeuses." },
+    { "id": "q7", "q": "Pourquoi un patient asthmatique doit-il se rincer la bouche après son corticoïde inhalé ?", "options": ["Pour éviter une mycose de la bouche (candidose)", "Pour que le médicament agisse plus vite", "Pour éviter une toux", "Ce n'est pas nécessaire"], "answer": [0], "explication": "Le corticoïde déposé dans la bouche diminue les défenses locales et favorise les champignons (candidose)." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Une crise qui siffle",
+      "contexte": "Léa, 19 ans, allergique aux acariens, arrive aux urgences : elle est **essoufflée**, on entend des **sifflements** à l'expiration, elle a du mal à finir ses phrases. SpO₂ : 92 %. Elle a fait un footing dans le froid.",
+      "etapes": [
+        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une crise d'asthme", "Un infarctus", "Une BPCO", "Une pneumonie"], "answer": [0], "explication": "Jeune patiente allergique, sifflements expiratoires, déclenchement par l'effort et le froid : crise d'asthme." },
+        { "q": "Que se passe-t-il dans ses bronches ?", "options": ["Le muscle bronchique se contracte (bronchospasme)", "La paroi est inflammatoire et produit du mucus", "Les alvéoles sont remplies de pus", "Un caillot bouche une artère pulmonaire"], "answer": [0, 1], "explication": "Bronchospasme + inflammation + mucus : les bronches sont rétrécies, l'air sort difficilement (sifflements)." },
+        { "q": "Quel traitement d'urgence soulage rapidement ?", "options": ["Salbutamol inhalé (bêta-2 agoniste de courte durée)", "Un bêtabloquant", "Un antibiotique", "Un antitussif"], "answer": [0], "explication": "Le salbutamol relâche le muscle bronchique en quelques minutes. Selon la gravité on ajoute des corticoïdes et de l'oxygène. Les bêtabloquants aggraveraient le bronchospasme !" },
+        { "q": "Pour éviter les crises, quel traitement de fond est logique ?", "options": ["Un corticoïde inhalé (éventuellement associé au formotérol)", "Du salbutamol seulement, à chaque crise", "Un antibiotique au long cours", "Rien"], "answer": [0], "explication": "L'asthme est une maladie inflammatoire : le traitement de fond repose sur les corticoïdes inhalés." }
+      ],
+      "conclusion": "Asthme = inflammation chronique + bronchospasme réversible. Crise : bronchodilatateur rapide. Fond : corticoïde inhalé. Éviter les bêtabloquants."
+    }
+  ]
+}

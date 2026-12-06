@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" font-family="system-ui, sans-serif" font-size="14">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+  </defs>
+  <g data-title="Alvéole" data-info="Petit sac d'air au bout des bronchioles. L'air qu'il contient est **riche en O₂** (pression partielle élevée) et **pauvre en CO₂**. Sa paroi est faite d'une seule couche de cellules très fines, tapissée de surfactant.">
+    <circle cx="170" cy="180" r="140" fill="#bae6fd" stroke="#0284c7" stroke-width="4"/>
+    <text x="170" y="120" text-anchor="middle" fill="#075985" font-weight="700">Alvéole (air)</text>
+    <text x="170" y="145" text-anchor="middle" fill="#075985">O₂ élevé · CO₂ faible</text>
+  </g>
+  <g data-title="Membrane alvéolo-capillaire" data-info="La barrière entre l'air et le sang : paroi de l'alvéole + paroi du capillaire. Elle ne mesure qu'environ **0,5 micromètre**. Si elle s'épaissit (fibrose) ou se remplit de liquide (œdème pulmonaire), les échanges sont moins bons.">
+    <rect x="305" y="30" width="12" height="300" fill="#f472b6"/>
+  </g>
+  <g data-title="Capillaire pulmonaire" data-info="Le sang arrive **pauvre en O₂ et riche en CO₂** (bleu, venant du ventricule droit), et repart **riche en O₂** (rouge) vers l'oreillette gauche. Le passage dure moins d'une seconde.">
+    <rect x="317" y="30" width="200" height="300" rx="20" fill="url(#g)"/>
+    <defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#f87171"/></linearGradient></defs>
+    <text x="417" y="315" text-anchor="middle" fill="#fff" font-weight="700">sang pauvre en O₂ ↑</text>
+    <text x="417" y="55" text-anchor="middle" fill="#fff" font-weight="700">↑ sang riche en O₂</text>
+  </g>
+  <g data-title="Globule rouge" data-info="L'O₂ qui entre dans le sang se fixe à l'**hémoglobine** des globules rouges (98 % de l'O₂ transporté).">
+    <ellipse cx="450" cy="200" rx="34" ry="18" fill="#b91c1c"/><text x="450" y="205" text-anchor="middle" fill="#fff" font-size="12">Hb</text>
+  </g>
+  <g data-title="Diffusion de l'O₂" data-info="L'O₂ passe de l'alvéole (pression partielle d'O₂ ≈ 100 mmHg) vers le sang veineux (≈ 40 mmHg), **par diffusion**, sans dépense d'énergie.">
+    <line x1="230" y1="170" x2="410" y2="170" stroke="#dc2626" stroke-width="5" marker-end="url(#a)" color="#dc2626"/>
+    <text x="250" y="160" fill="#dc2626" font-weight="700">O₂</text>
+  </g>
+  <g data-title="Diffusion du CO₂" data-info="Le CO₂ passe du sang (pression partielle ≈ 46 mmHg) vers l'alvéole (≈ 40 mmHg), puis il est **expiré**. Il diffuse environ 20 fois plus facilement que l'O₂.">
+    <line x1="410" y1="245" x2="230" y2="245" stroke="#475569" stroke-width="5" marker-end="url(#a)" color="#475569"/>
+    <text x="250" y="235" fill="#475569" font-weight="700">CO₂</text>
+  </g>
+</svg>
