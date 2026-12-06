@@ -1,0 +1,29 @@
+{
+  "schemas": [
+    { "file": "plans-anatomiques.svg", "titre": "Les plans anatomiques", "module": "vocabulaire" },
+    { "file": "membrane.svg", "titre": "La membrane plasmique et ses transports", "module": "cellule" },
+    { "file": "boucle-homeostasie.svg", "titre": "La boucle de régulation", "module": "homeostasie" },
+    { "file": "adme.svg", "titre": "Le trajet d'un médicament (ADME)", "module": "homeostasie" },
+    { "file": "circulation.svg", "titre": "Grande et petite circulation", "module": "cardio" },
+    { "file": "conduction-cardiaque.svg", "titre": "Le tissu de conduction du cœur", "module": "cardio" },
+    { "file": "echanges-gazeux.svg", "titre": "Les échanges gazeux alvéolaires", "module": "respiratoire" },
+    { "file": "nephron.svg", "titre": "Le néphron et les diurétiques", "module": "renal" },
+    { "file": "potentiel-action.svg", "titre": "Le potentiel d'action", "module": "nerveux" },
+    { "file": "estomac-acide.svg", "titre": "La sécrétion acide de l'estomac", "module": "digestif" },
+    { "file": "axe-thyroidien.svg", "titre": "L'axe hypothalamus – hypophyse – thyroïde", "module": "endocrinien" },
+    { "file": "glycemie.svg", "titre": "La régulation de la glycémie", "module": "endocrinien" },
+    { "file": "contraction-musculaire.svg", "titre": "La contraction musculaire", "module": "locomoteur" }
+  ],
+  "flux": [
+    { "id": "petite-circulation", "module": "cardio", "titre": "Le trajet du sang dans la petite circulation", "etapes": ["Ventricule droit", "Valve pulmonaire", "Artère pulmonaire", "Capillaires des alvéoles (le sang se charge en O₂)", "Veines pulmonaires", "Oreillette gauche"] },
+    { "id": "grande-circulation", "module": "cardio", "titre": "Le trajet du sang dans la grande circulation", "etapes": ["Oreillette gauche", "Valve mitrale", "Ventricule gauche", "Valve aortique", "Aorte", "Artères puis artérioles", "Capillaires des organes", "Veines", "Veines caves", "Oreillette droite"] },
+    { "id": "conduction", "module": "cardio", "titre": "Le trajet de l'influx électrique dans le cœur", "etapes": ["Nœud sinusal", "Oreillettes (onde P)", "Nœud auriculo-ventriculaire", "Faisceau de His", "Branches droite et gauche", "Réseau de Purkinje", "Ventricules (complexe QRS)"] },
+    { "id": "air", "module": "respiratoire", "titre": "Le trajet de l'air inspiré", "etapes": ["Fosses nasales", "Pharynx", "Larynx", "Trachée", "Bronches souches", "Bronchioles", "Alvéoles"] },
+    { "id": "urine", "module": "renal", "titre": "Le trajet du filtrat puis de l'urine", "etapes": ["Glomérule (filtration)", "Tubule contourné proximal", "Anse de Henlé", "Tubule contourné distal", "Tube collecteur", "Bassinet", "Uretère", "Vessie", "Urètre"] },
+    { "id": "potentiel", "module": "nerveux", "titre": "Les phases du potentiel d'action", "etapes": ["Potentiel de repos (−70 mV)", "Stimulation jusqu'au seuil (−55 mV)", "Ouverture des canaux sodium : le Na⁺ entre (dépolarisation)", "Pic à environ +30 mV", "Ouverture des canaux potassium : le K⁺ sort (repolarisation)", "Hyperpolarisation brève", "Retour au repos"] },
+    { "id": "aliments", "module": "digestif", "titre": "Le trajet des aliments", "etapes": ["Bouche", "Pharynx", "Œsophage", "Estomac", "Duodénum", "Jéjunum", "Iléon", "Côlon", "Rectum", "Anus"] },
+    { "id": "thyroide", "module": "endocrinien", "titre": "La cascade de l'axe thyroïdien", "etapes": ["Hypothalamus", "TRH", "Hypophyse", "TSH", "Thyroïde", "T4 et T3", "Rétrocontrôle négatif sur l'hypothalamus et l'hypophyse"] },
+    { "id": "contraction", "module": "locomoteur", "titre": "De l'ordre nerveux à la contraction musculaire", "etapes": ["Le motoneurone conduit un potentiel d'action", "Libération d'acétylcholine à la jonction neuromusculaire", "Potentiel d'action sur la fibre musculaire", "Libération du calcium par le réticulum sarcoplasmique", "Accrochage de la myosine sur l'actine", "Glissement des filaments (consomme de l'ATP)", "Raccourcissement du muscle"] },
+    { "id": "medicament", "module": "homeostasie", "titre": "Le trajet d'un comprimé dans le corps", "etapes": ["Prise par la bouche", "Absorption intestinale", "Veine porte", "Foie (premier passage)", "Circulation générale (distribution)", "Action sur la cible", "Élimination rénale dans les urines"] }
+  ]
+}

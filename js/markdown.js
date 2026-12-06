@@ -55,7 +55,8 @@ export function render(md, headings = []) {
       const [file, caption = ''] = line.slice(8).split('|').map((x) => x.trim());
       html += `<figure class="figure schema" data-schema="${esc(file)}"><div class="schema-svg">Chargement du schéma…</div>` +
         `<div class="schema-info empty">Clique sur un élément du schéma pour afficher son explication.</div>` +
-        `<figcaption>${inline(caption)}<span class="credit">Schéma MediLearn</span></figcaption></figure>`;
+        `<figcaption>${inline(caption)}<span class="credit">Schéma MediLearn</span></figcaption>` +
+        `<div class="actions" style="justify-content:center;margin:10px 0 0"><a class="btn" href="#/schemas/${esc(file)}">✏️ Compléter ce schéma de mémoire</a></div></figure>`;
       i++; continue;
     }
 

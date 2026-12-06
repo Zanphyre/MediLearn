@@ -10,9 +10,10 @@ const DEFAULT = () => ({
   lessons: {},      // moduleId -> { readAt }
   qcm: {},          // moduleId -> { best, last, attempts }
   cases: {},        // caseId -> { best, last, attempts }
+  schemas: {},      // fichier.svg -> { best, last, attempts, lastDate }
   activity: {},     // "AAAA-MM-JJ" -> nombre de révisions/réponses
   newToday: { date: null, count: 0 },
-  settings: { newPerDay: 15 },
+  settings: { newPerDay: 15, retention: 0.9 },
   updatedAt: null,
 });
 

@@ -6,7 +6,7 @@
   </defs>
   <text x="10" y="40" fill="currentColor" font-weight="700">Extérieur (Na⁺ ++)</text>
   <text x="10" y="320" fill="currentColor" font-weight="700">Intérieur (K⁺ ++)</text>
-  <g data-title="Double couche de phospholipides" data-info="Les têtes (orange) aiment l'eau et sont tournées vers l'extérieur et l'intérieur ; les queues grasses se cachent au centre. Cette barrière grasse arrête les ions et les grosses molécules.">
+  <g data-anchor="240,170" data-title="Double couche de phospholipides" data-info="Les têtes (orange) aiment l'eau et sont tournées vers l'extérieur et l'intérieur ; les queues grasses se cachent au centre. Cette barrière grasse arrête les ions et les grosses molécules.">
     <g id="row1">
       <use href="#pl" x="20" y="130"/><use href="#pl" x="40" y="130"/><use href="#pl" x="60" y="130"/><use href="#pl" x="80" y="130"/><use href="#pl" x="100" y="130"/>
       <use href="#pl" x="220" y="130"/><use href="#pl" x="240" y="130"/><use href="#pl" x="260" y="130"/>
