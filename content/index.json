@@ -1,0 +1,29 @@
+{
+  "tagline": "Un tour complet du corps humain : anatomie, physiologie et médicaments, sur le modèle des études de médecine françaises.",
+  "disclaimer": "MediLearn sert à se construire une culture générale médicale. Le contenu peut contenir des erreurs et ne remplace ni un avis médical, ni les sources officielles (référentiels des collèges d'enseignants, HAS, ANSM, Vidal).",
+  "parcoursIntro": "Le parcours suit la logique des études de médecine : d'abord les fondamentaux (comme en PASS/LAS), puis un tour de chaque grand appareil, vu sous trois angles (anatomie, physiologie, médicaments), comme dans les unités d'enseignement intégrées du 1er cycle et les items du 2e cycle (R2C).",
+  "parts": [
+    {
+      "title": "Partie 1 · Les fondamentaux",
+      "description": "Le vocabulaire, la cellule et les grands principes. Indispensable avant d'attaquer les appareils.",
+      "modules": ["vocabulaire", "cellule", "homeostasie"]
+    },
+    {
+      "title": "Partie 2 · Tour des grands appareils",
+      "description": "Chaque module : anatomie, physiologie, puis les médicaments courants qui agissent sur cet appareil.",
+      "modules": ["cardio", "respiratoire", "renal", "nerveux", "digestif", "endocrinien", "locomoteur"]
+    }
+  ],
+  "modules": [
+    { "id": "vocabulaire", "emoji": "🔤", "title": "Le langage médical", "summary": "Racines grecques et latines, préfixes, suffixes, plans et positions anatomiques : la clé pour comprendre tout le reste.", "cursus": ["PASS/LAS · UE5 Anatomie", "Prérequis"] },
+    { "id": "cellule", "emoji": "🧫", "title": "Cellule et tissus", "summary": "La cellule, ses organites, la membrane, et les quatre grands types de tissus.", "cursus": ["PASS/LAS · UE2 Biologie cellulaire", "Histologie"] },
+    { "id": "homeostasie", "emoji": "⚖️", "title": "Homéostasie et bases du médicament", "summary": "Comment le corps maintient son équilibre, les compartiments liquidiens, et comment un médicament agit et circule dans le corps.", "cursus": ["PASS/LAS · UE3 Physiologie", "PASS/LAS · UE6 Médicament"] },
+    { "id": "cardio", "emoji": "❤️", "title": "Appareil cardiovasculaire", "summary": "Le cœur, les vaisseaux, la circulation, la pression artérielle et les médicaments cardiovasculaires.", "cursus": ["UE Cardiologie", "R2C · Cardiovasculaire"] },
+    { "id": "respiratoire", "emoji": "🫁", "title": "Appareil respiratoire", "summary": "Voies aériennes, poumons, ventilation, échanges gazeux et médicaments de l'asthme.", "cursus": ["UE Pneumologie", "R2C · Respiratoire"] },
+    { "id": "renal", "emoji": "🫘", "title": "Appareil urinaire et rein", "summary": "Le rein et le néphron, la formation de l'urine, l'équilibre de l'eau et du sel, les diurétiques.", "cursus": ["UE Néphrologie-Urologie", "R2C · Rein"] },
+    { "id": "nerveux", "emoji": "🧠", "title": "Système nerveux", "summary": "Neurone, potentiel d'action, synapse, organisation du système nerveux, et médicaments du système nerveux.", "cursus": ["UE Neurosciences", "R2C · Neurologie"] },
+    { "id": "digestif", "emoji": "🍽️", "title": "Appareil digestif", "summary": "Du tube digestif aux glandes annexes (foie, pancréas) : digestion, absorption et médicaments digestifs.", "cursus": ["UE Hépato-gastro-entérologie", "R2C · Digestif"] },
+    { "id": "endocrinien", "emoji": "🧪", "title": "Système endocrinien", "summary": "Les hormones et leurs glandes : axe hypothalamo-hypophysaire, thyroïde, surrénales, pancréas et glycémie.", "cursus": ["UE Endocrinologie", "R2C · Endocrinologie"] },
+    { "id": "locomoteur", "emoji": "🦴", "title": "Appareil locomoteur", "summary": "Os, articulations et muscles : structure, contraction musculaire, et médicaments de la douleur et de l'inflammation.", "cursus": ["UE Appareil locomoteur", "R2C · Rhumatologie / Orthopédie"] }
+  ]
+}

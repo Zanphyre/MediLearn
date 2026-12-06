@@ -1,0 +1,515 @@
+import * as store from './store.js';
+import * as srs from './srs.js';
+import { render, inline, extractTerms } from './markdown.js';
+import { getIndex, getModule, getAllModules, getSchema } from './content.js';
+
+const app = document.getElementById('app');
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const cardKey = (moduleId, cardId) => `${moduleId}:${cardId}`;
+let cleanup = null; // retire les écouteurs clavier de la vue précédente
+
+/* ---------------- Routeur ---------------- */
+const routes = [
+  [/^\/$/, viewHome, 'home'],
+  [/^\/parcours$/, viewParcours, 'parcours'],
+  [/^\/module\/([\w-]+)(?:\/(\w+))?$/, viewModule, 'parcours'],
+  [/^\/revision(?:\/([\w-]+))?$/, viewRevision, 'revision'],
+  [/^\/qcm(?:\/([\w-]+))?$/, viewQcmRoute, 'qcm'],
+  [/^\/cas(?:\/([\w-]+)\/([\w-]+))?$/, viewCasRoute, 'cas'],
+  [/^\/glossaire$/, viewGlossaire, 'glossaire'],
+  [/^\/methode$/, viewMethode, 'methode'],
+  [/^\/reglages$/, viewReglages, 'reglages'],
+];
+
+async function router() {
+  if (cleanup) { cleanup(); cleanup = null; }
+  const path = location.hash.replace(/^#/, '') || '/';
+  document.getElementById('sidebar').classList.remove('open');
+  for (const [re, view, nav] of routes) {
+    const m = path.match(re);
+    if (m) {
+      document.querySelectorAll('.nav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === nav));
+      try { await view(...m.slice(1)); } catch (e) { console.error(e); app.innerHTML = `<h1>Oups</h1><p>Impossible de charger cette page : ${esc(e.message)}</p>`; }
+      window.scrollTo(0, 0);
+      return;
+    }
+  }
+  app.innerHTML = '<h1>Page introuvable</h1><p><a href="#/">Retour au tableau de bord</a></p>';
+}
+window.addEventListener('hashchange', router);
+document.getElementById('menuToggle').addEventListener('click', () => document.getElementById('sidebar').classList.toggle('open'));
+
+/* ---------------- Helpers de progression ---------------- */
+function moduleStats(mod) {
+  const d = store.get();
+  const states = mod.flashcards.map((c) => d.cards[cardKey(mod.id, c.id)]);
+  const learned = states.filter(srs.isLearned).length;
+  const due = states.filter(srs.isDue).length;
+  const mature = states.filter(srs.isMature).length;
+  const read = !!d.lessons[mod.id];
+  const qcm = d.qcm[mod.id];
+  const total = mod.flashcards.length || 1;
+  // Score global : 20 % leçon lue, 50 % cartes apprises, 30 % meilleur score QCM
+  const pct = Math.round((read ? 20 : 0) + 50 * (learned / total) + 30 * ((qcm?.best || 0) / 100));
+  return { learned, due, mature, read, qcm, pct, total: mod.flashcards.length };
+}
+
+function progressBar(pct) { return `<div class="progress"><span style="width:${Math.min(100, pct)}%"></span></div>`; }
+
+/* ---------------- Tableau de bord ---------------- */
+async function viewHome() {
+  const [idx, mods] = [await getIndex(), await getAllModules()];
+  const d = store.get();
+  const stats = mods.map((m) => ({ m, s: moduleStats(m) }));
+  const due = stats.reduce((n, x) => n + x.s.due, 0);
+  const learned = stats.reduce((n, x) => n + x.s.learned, 0);
+  const totalCards = stats.reduce((n, x) => n + x.s.total, 0);
+  const next = stats.find((x) => x.s.pct < 60) || stats[0];
+  const newLeft = Math.max(0, d.settings.newPerDay - (d.newToday.date === store.today() ? d.newToday.count : 0));
+
+  app.innerHTML = `
+    <h1>Bonjour 👋</h1>
+    <p class="subtitle">${idx.tagline}</p>
+    <div class="grid">
+      <div class="card stat"><div class="value">${due}</div><div class="label">cartes à réviser aujourd'hui</div></div>
+      <div class="card stat"><div class="value">${newLeft}</div><div class="label">nouvelles cartes disponibles aujourd'hui</div></div>
+      <div class="card stat"><div class="value">${learned}<span style="font-size:1rem;color:var(--muted)"> / ${totalCards}</span></div><div class="label">cartes apprises</div></div>
+      <div class="card stat"><div class="value">${store.streak()} 🔥</div><div class="label">jours d'affilée</div></div>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="#/revision">🃏 Lancer ma session de révision</a>
+      <a class="btn" href="#/module/${next.m.id}">${next.m.emoji} Continuer : ${esc(next.m.title)}</a>
+    </div>
+    <h2>Activité sur 30 jours</h2>
+    <div class="card">${activityChart(d.activity)}</div>
+    <h2>Progression par module</h2>
+    <div class="grid wide">
+      ${stats.map(({ m, s }) => `
+        <a class="card module-card" href="#/module/${m.id}">
+          <h3>${m.emoji} ${esc(m.title)}</h3>
+          ${progressBar(s.pct)}
+          <div class="meta">${s.pct} % · ${s.read ? 'leçon lue ✓' : 'leçon à lire'} · ${s.learned}/${s.total} cartes${s.qcm ? ` · QCM ${s.qcm.best} %` : ''}${s.due ? ` · <strong>${s.due} à réviser</strong>` : ''}</div>
+        </a>`).join('')}
+    </div>
+    <p class="disclaimer">⚠️ ${idx.disclaimer}</p>`;
+}
+
+function activityChart(activity) {
+  const days = [];
+  for (let i = 29; i >= 0; i--) { const dt = new Date(); dt.setDate(dt.getDate() - i); days.push(dt); }
+  const key = (x) => `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`;
+  const vals = days.map((x) => activity[key(x)] || 0);
+  const max = Math.max(10, ...vals);
+  const w = 600; const h = 120; const bw = w / 30;
+  const bars = vals.map((v, i) => {
+    const bh = (v / max) * (h - 20);
+    return `<rect x="${i * bw + 2}" y="${h - 16 - bh}" width="${bw - 4}" height="${Math.max(bh, v ? 2 : 0)}" rx="2"><title>${days[i].toLocaleDateString('fr-FR')} : ${v}</title></rect>`;
+  }).join('');
+  const labels = [0, 10, 20, 29].map((i) => `<text x="${i * bw + bw / 2}" y="${h - 2}" text-anchor="middle">${days[i].toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}</text>`).join('');
+  const total = vals.reduce((a, b) => a + b, 0);
+  return `<svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Activité">${bars}${labels}</svg>
+    <p style="margin:6px 0 0;color:var(--muted);font-size:.85rem">${total} révisions et réponses sur les 30 derniers jours.</p>`;
+}
+
+/* ---------------- Parcours ---------------- */
+async function viewParcours() {
+  const idx = await getIndex();
+  const mods = await getAllModules();
+  const byId = Object.fromEntries(mods.map((m) => [m.id, m]));
+  app.innerHTML = `
+    <h1>Parcours</h1>
+    <p class="subtitle">${esc(idx.parcoursIntro)}</p>
+    ${idx.parts.map((p) => `
+      <h2>${esc(p.title)}</h2>
+      <p class="subtitle">${esc(p.description)}</p>
+      <div class="grid wide">
+        ${p.modules.map((id) => { const m = byId[id]; const s = moduleStats(m); return `
+          <a class="card module-card" href="#/module/${m.id}">
+            <div class="emoji">${m.emoji}</div>
+            <h3>${esc(m.title)}</h3>
+            <p>${esc(m.summary)}</p>
+            ${progressBar(s.pct)}
+            <div class="meta">${m.cursus.map((c) => `<span class="pill">${esc(c)}</span>`).join('')}</div>
+          </a>`; }).join('')}
+      </div>`).join('')}`;
+}
+
+/* ---------------- Module ---------------- */
+async function viewModule(id, tab = 'lecon') {
+  const mod = await getModule(id);
+  const s = moduleStats(mod);
+  const tabs = [['lecon', '📘 Leçon'], ['cartes', `🃏 Flashcards (${mod.flashcards.length})`], ['qcm', `✅ QCM (${mod.qcm.length})`], ['cas', `🩺 Cas cliniques (${mod.cases.length})`]];
+  app.innerHTML = `
+    <div class="breadcrumb"><a href="#/parcours">Parcours</a> › ${esc(mod.title)}</div>
+    <h1>${mod.emoji} ${esc(mod.title)}</h1>
+    <p class="subtitle">${esc(mod.summary)}</p>
+    <div>${mod.cursus.map((c) => `<span class="pill a">${esc(c)}</span>`).join('')}</div>
+    <nav class="tabs">${tabs.map(([k, l]) => `<a href="#/module/${id}/${k}" class="${k === tab ? 'active' : ''}">${l}</a>`).join('')}</nav>
+    <div id="tab"></div>`;
+  const el = document.getElementById('tab');
+  if (tab === 'lecon') return renderLesson(el, mod, s);
+  if (tab === 'cartes') return renderCardList(el, mod);
+  if (tab === 'qcm') return runQcm(el, mod.qcm.map((q) => ({ ...q, moduleId: mod.id })), mod.id);
+  if (tab === 'cas') return renderCaseList(el, [mod]);
+}
+
+function renderLesson(el, mod, s) {
+  const headings = [];
+  const body = render(mod.lesson, headings);
+  el.innerHTML = `
+    ${headings.length > 2 ? `<div class="toc"><strong>Sommaire</strong><ol>${headings.map((h) => `<li><a href="#" data-goto="${h.id}">${inline(h.text)}</a></li>`).join('')}</ol></div>` : ''}
+    <article class="lesson">${body}</article>
+    <div class="actions">
+      <button class="btn ${s.read ? '' : 'primary'}" id="markRead">${s.read ? '✓ Leçon lue' : '✓ Marquer la leçon comme lue'}</button>
+      <a class="btn primary" href="#/revision/${mod.id}">🃏 Réviser les flashcards</a>
+      <a class="btn" href="#/module/${mod.id}/qcm">✅ Faire le QCM</a>
+    </div>`;
+  el.querySelectorAll('[data-goto]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); document.getElementById(a.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); }));
+  el.querySelector('#markRead').addEventListener('click', (e) => {
+    store.update((d) => { d.lessons[mod.id] = { readAt: new Date().toISOString() }; });
+    store.logActivity(1);
+    e.target.textContent = '✓ Leçon lue'; e.target.classList.remove('primary');
+  });
+  enhance(el);
+}
+
+function renderCardList(el, mod) {
+  const d = store.get();
+  el.innerHTML = `
+    <div class="actions"><a class="btn primary" href="#/revision/${mod.id}">🃏 Réviser ce module</a></div>
+    <p class="subtitle">Aperçu de toutes les cartes du module. Pour les apprendre efficacement, utilise la révision : l'app te les représente au bon moment.</p>
+    ${mod.flashcards.map((c) => { const st = d.cards[cardKey(mod.id, c.id)]; return `
+      <div class="question">
+        <div class="q">${inline(c.q)}</div>
+        <div class="explanation">${render(c.a)}</div>
+        <div style="margin-top:8px">${st ? `<span class="pill a">prochaine révision : ${st.due.split('-').reverse().join('/')}</span>` : '<span class="pill">nouvelle</span>'}</div>
+      </div>`; }).join('')}`;
+  enhance(el);
+}
+
+/* ---------------- Améliorations : termes, schémas, zoom ---------------- */
+const tooltip = document.getElementById('tooltip');
+function enhance(root) {
+  root.querySelectorAll('.term').forEach((t) => {
+    t.tabIndex = 0;
+    const show = () => {
+      tooltip.textContent = t.dataset.def; tooltip.hidden = false;
+      const r = t.getBoundingClientRect();
+      tooltip.style.left = `${Math.min(r.left, window.innerWidth - 340)}px`;
+      tooltip.style.top = `${r.bottom + 6}px`;
+    };
+    t.addEventListener('mouseenter', show); t.addEventListener('focus', show);
+    t.addEventListener('click', show);
+    t.addEventListener('mouseleave', () => { tooltip.hidden = true; });
+    t.addEventListener('blur', () => { tooltip.hidden = true; });
+  });
+  root.querySelectorAll('.figure:not(.schema) img').forEach((img) => img.addEventListener('click', () => {
+    const lb = document.createElement('div'); lb.className = 'lightbox';
+    lb.innerHTML = `<img src="${img.src}" alt="${esc(img.alt)}">`;
+    lb.addEventListener('click', () => lb.remove());
+    document.body.appendChild(lb);
+  }));
+  root.querySelectorAll('.figure.schema').forEach(async (fig) => {
+    try {
+      fig.querySelector('.schema-svg').innerHTML = await getSchema(fig.dataset.schema);
+      const info = fig.querySelector('.schema-info');
+      fig.querySelectorAll('[data-info]').forEach((elx) => elx.addEventListener('click', () => {
+        info.classList.remove('empty');
+        const title = elx.getAttribute('data-title');
+        info.innerHTML = `${title ? `<strong>${esc(title)}</strong> — ` : ''}${inline(elx.getAttribute('data-info'))}`;
+      }));
+    } catch { fig.querySelector('.schema-svg').textContent = 'Schéma indisponible.'; }
+  });
+}
+
+/* ---------------- Révision (flashcards) ---------------- */
+async function viewRevision(moduleId) {
+  const idx = await getIndex();
+  const mods = moduleId ? [await getModule(moduleId)] : await getAllModules();
+  const d = store.get();
+  if (d.newToday.date !== store.today()) store.update((x) => { x.newToday = { date: store.today(), count: 0 }; });
+  const newLeft = Math.max(0, d.settings.newPerDay - d.newToday.count);
+
+  const due = []; const fresh = [];
+  for (const m of mods) {
+    for (const c of m.flashcards) {
+      const st = d.cards[cardKey(m.id, c.id)];
+      const item = { ...c, moduleId: m.id, moduleTitle: m.title, emoji: m.emoji };
+      if (!st) fresh.push(item); else if (srs.isDue(st)) due.push(item);
+    }
+  }
+  // Les nouvelles cartes suivent l'ordre du parcours ; les révisions sont mélangées (entrelacement).
+  const queue = [...shuffle(due), ...fresh.slice(0, newLeft)];
+  const title = moduleId ? `Réviser : ${mods[0].title}` : 'Session de révision';
+
+  if (!queue.length) {
+    app.innerHTML = `<h1>${esc(title)}</h1><div class="card empty-state"><p style="font-size:2rem">🎉</p>
+      <p>Rien à réviser pour l'instant. ${fresh.length ? `Tu as atteint ta limite de ${d.settings.newPerDay} nouvelles cartes aujourd'hui (modifiable dans les réglages).` : 'Toutes les cartes sont à jour.'}</p>
+      <p><a href="#/parcours">Lire une leçon</a> ou <a href="#/qcm">faire un QCM</a>.</p></div>`;
+    return;
+  }
+
+  let i = 0; let revealed = false; let done = 0;
+  const total = queue.length;
+  const show = () => {
+    if (i >= queue.length) {
+      app.innerHTML = `<h1>${esc(title)}</h1><div class="card empty-state"><p style="font-size:2rem">✅</p><p>Session terminée : ${done} révisions.</p>
+        <p><a class="btn primary" href="#/">Tableau de bord</a></p></div>`;
+      return;
+    }
+    const c = queue[i];
+    const st = store.get().cards[cardKey(c.moduleId, c.id)];
+    app.innerHTML = `
+      <h1>${esc(title)}</h1>
+      <p class="subtitle">${Math.min(done, total)} / ${total} · ${st ? 'révision' : 'nouvelle carte'}</p>
+      ${progressBar((done / total) * 100)}
+      <div class="flashcard">
+        <div class="fc-module">${c.emoji} ${esc(c.moduleTitle)}</div>
+        <div class="fc-q">${inline(c.q)}</div>
+        ${revealed ? `<div class="fc-a">${render(c.a)}</div>` : ''}
+      </div>
+      ${revealed ? `<div class="grade">${srs.GRADES.map((g, gi) => `<button class="btn ${g.key}" data-g="${gi}">${g.label}<small>${srs.previewLabel(st, gi)}</small></button>`).join('')}</div>
+        <p class="kbd-hint">Raccourcis : 1 2 3 4</p>`
+        : `<div class="actions" style="justify-content:center"><button class="btn primary" id="reveal">Afficher la réponse</button></div><p class="kbd-hint">Essaie de répondre de tête avant de retourner la carte. Raccourci : espace</p>`}
+      <p class="kbd-hint"><a href="#/module/${c.moduleId}">Revoir la leçon</a></p>`;
+    enhance(app);
+    app.querySelector('#reveal')?.addEventListener('click', () => { revealed = true; show(); });
+    app.querySelectorAll('[data-g]').forEach((b) => b.addEventListener('click', () => grade(+b.dataset.g)));
+  };
+  const grade = (g) => {
+    const c = queue[i];
+    const k = cardKey(c.moduleId, c.id);
+    const wasNew = !store.get().cards[k];
+    store.update((x) => {
+      x.cards[k] = srs.schedule(x.cards[k], g);
+      if (wasNew) x.newToday.count += 1;
+    });
+    store.logActivity(1);
+    if (g === 0) queue.push(c); else done++;
+    i++; revealed = false; show();
+  };
+  const onKey = (e) => {
+    if (e.target.tagName === 'INPUT') return;
+    if (!revealed && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); revealed = true; show(); }
+    else if (revealed && ['1', '2', '3', '4'].includes(e.key)) grade(+e.key - 1);
+  };
+  document.addEventListener('keydown', onKey);
+  cleanup = () => document.removeEventListener('keydown', onKey);
+  show();
+}
+
+/* ---------------- QCM ---------------- */
+async function viewQcmRoute(moduleId) {
+  const idx = await getIndex();
+  const mods = await getAllModules();
+  if (moduleId === 'melange') {
+    const pool = shuffle(mods.flatMap((m) => m.qcm.map((q) => ({ ...q, moduleId: m.id, moduleTitle: m.title })))).slice(0, 15);
+    app.innerHTML = '<h1>QCM : mélange de tous les modules</h1><div id="tab"></div>';
+    return runQcm(document.getElementById('tab'), pool, null);
+  }
+  if (moduleId) { location.hash = `#/module/${moduleId}/qcm`; return; }
+  const d = store.get();
+  app.innerHTML = `
+    <h1>QCM</h1>
+    <p class="subtitle">Format inspiré des EDN : une ou plusieurs réponses justes par question. Se tester est plus efficace que relire (effet de test).</p>
+    <div class="actions"><a class="btn primary" href="#/qcm/melange">🔀 15 questions mélangées (tous modules)</a></div>
+    <div class="grid wide">${mods.map((m) => `
+      <a class="card module-card" href="#/module/${m.id}/qcm"><h3>${m.emoji} ${esc(m.title)}</h3>
+      <p>${m.qcm.length} questions${d.qcm[m.id] ? ` · meilleur score ${d.qcm[m.id].best} %` : ''}</p></a>`).join('')}</div>`;
+}
+
+function runQcm(el, questions, moduleId) {
+  const qs = shuffle(questions);
+  const answered = new Map();
+  el.innerHTML = qs.map((q, qi) => {
+    const multi = q.answer.length > 1;
+    return `<div class="question" data-qi="${qi}">
+      ${q.moduleTitle ? `<div class="hint">${esc(q.moduleTitle)}</div>` : ''}
+      <div class="q">${qi + 1}. ${inline(q.q)}</div>
+      <div class="hint">${multi ? 'Plusieurs réponses possibles' : 'Une ou plusieurs réponses possibles'}</div>
+      ${q.options.map((o, oi) => `<label class="option"><input type="checkbox" value="${oi}"> <span>${String.fromCharCode(65 + oi)}. ${inline(o)}</span></label>`).join('')}
+      <div class="actions"><button class="btn primary" data-check="${qi}">Valider</button></div>
+      <div class="fb"></div>
+    </div>`;
+  }).join('') + '<div id="qcmResult"></div>';
+
+  el.querySelectorAll('[data-check]').forEach((btn) => btn.addEventListener('click', () => {
+    const qi = +btn.dataset.check; const q = qs[qi];
+    const box = el.querySelector(`[data-qi="${qi}"]`);
+    const chosen = [...box.querySelectorAll('input:checked')].map((x) => +x.value);
+    if (!chosen.length) return;
+    const ok = chosen.length === q.answer.length && chosen.every((c) => q.answer.includes(c));
+    box.querySelectorAll('.option').forEach((opt, oi) => {
+      opt.querySelector('input').disabled = true;
+      const isAns = q.answer.includes(oi); const picked = chosen.includes(oi);
+      if (isAns && picked) opt.classList.add('correct');
+      else if (!isAns && picked) opt.classList.add('wrong');
+      else if (isAns) opt.classList.add('missed');
+    });
+    btn.remove();
+    box.querySelector('.fb').innerHTML = `<div class="explanation"><strong>${ok ? '✅ Juste' : '❌ Pas tout à fait'}</strong> — réponse : ${q.answer.map((a) => String.fromCharCode(65 + a)).join(', ')}<br>${inline(q.explication || '')}</div>`;
+    answered.set(qi, ok);
+    store.logActivity(1);
+    if (answered.size === qs.length) {
+      const score = Math.round(([...answered.values()].filter(Boolean).length / qs.length) * 100);
+      if (moduleId) store.update((d) => { const p = d.qcm[moduleId] || { best: 0, attempts: 0 }; d.qcm[moduleId] = { best: Math.max(p.best, score), last: score, attempts: p.attempts + 1 }; });
+      const cls = score >= 80 ? 'good' : score >= 50 ? 'mid' : 'bad';
+      el.querySelector('#qcmResult').innerHTML = `<div class="result-banner ${cls}">Score : ${score} % (${[...answered.values()].filter(Boolean).length}/${qs.length})${score < 80 ? ' — relis les explications, puis refais le QCM dans quelques jours.' : ' — bravo !'}</div>
+        <div class="actions"><button class="btn" id="again">🔁 Recommencer</button></div>`;
+      el.querySelector('#again').addEventListener('click', () => runQcm(el, questions, moduleId));
+      el.querySelector('#qcmResult').scrollIntoView({ behavior: 'smooth' });
+    }
+  }));
+}
+
+/* ---------------- Cas cliniques (dossiers progressifs) ---------------- */
+async function viewCasRoute(moduleId, caseId) {
+  if (moduleId && caseId) {
+    const mod = await getModule(moduleId);
+    const cas = mod.cases.find((c) => c.id === caseId);
+    return runCase(mod, cas);
+  }
+  const mods = await getAllModules();
+  app.innerHTML = `<h1>Cas cliniques</h1>
+    <p class="subtitle">Des « dossiers progressifs » simplifiés, comme aux EDN : une histoire de patient qui se dévoile étape par étape. Ils relient l'anatomie, la physiologie et les médicaments.</p><div id="tab"></div>`;
+  renderCaseList(document.getElementById('tab'), mods);
+}
+
+function renderCaseList(el, mods) {
+  const d = store.get();
+  const items = mods.flatMap((m) => m.cases.map((c) => ({ m, c })));
+  if (!items.length) { el.innerHTML = '<p class="empty-state">Pas encore de cas pour ce module.</p>'; return; }
+  el.innerHTML = `<div class="grid wide">${items.map(({ m, c }) => { const st = d.cases[c.id]; return `
+    <a class="card module-card" href="#/cas/${m.id}/${c.id}"><div class="emoji">🩺</div><h3>${esc(c.titre)}</h3>
+    <p>${m.emoji} ${esc(m.title)} · ${c.etapes.length} étapes</p>
+    <div class="meta">${st ? `meilleur score : ${st.best} %` : 'pas encore fait'}</div></a>`; }).join('')}</div>`;
+}
+
+function runCase(mod, cas) {
+  let step = 0; let good = 0;
+  const show = () => {
+    const done = step >= cas.etapes.length;
+    const e = cas.etapes[step];
+    app.innerHTML = `
+      <div class="breadcrumb"><a href="#/cas">Cas cliniques</a> › ${esc(cas.titre)}</div>
+      <h1>🩺 ${esc(cas.titre)}</h1>
+      <p class="subtitle">${mod.emoji} ${esc(mod.title)} · ${done ? 'terminé' : `étape ${step + 1} / ${cas.etapes.length}`}</p>
+      <div class="case-context lesson">${render(cas.contexte)}</div>
+      <div id="steps"></div>`;
+    const steps = document.getElementById('steps');
+    cas.etapes.slice(0, step).forEach((p) => { steps.innerHTML += `<div class="question">${p.contexte ? `<div class="lesson">${render(p.contexte)}</div>` : ''}<div class="q">${inline(p.q)}</div><div class="explanation">${p.answer.map((a) => `✔︎ ${inline(p.options[a])}`).join('<br>')}<br><br>${inline(p.explication)}</div></div>`; });
+    if (done) {
+      const score = Math.round((good / cas.etapes.length) * 100);
+      store.update((d) => { const p = d.cases[cas.id] || { best: 0, attempts: 0 }; d.cases[cas.id] = { best: Math.max(p.best, score), last: score, attempts: p.attempts + 1 }; });
+      steps.innerHTML += `<div class="result-banner ${score >= 80 ? 'good' : score >= 50 ? 'mid' : 'bad'}">Cas terminé : ${good}/${cas.etapes.length} étapes réussies (${score} %).</div>
+        ${cas.conclusion ? `<div class="callout retenir"><span class="callout-title">À retenir</span>${render(cas.conclusion)}</div>` : ''}
+        <div class="actions"><a class="btn" href="#/cas">Autres cas</a><a class="btn" href="#/module/${mod.id}">Revoir la leçon</a></div>`;
+      enhance(app);
+      return;
+    }
+    const div = document.createElement('div');
+    div.className = 'question';
+    div.innerHTML = `${e.contexte ? `<div class="lesson">${render(e.contexte)}</div>` : ''}<div class="q">${inline(e.q)}</div><div class="hint">Une ou plusieurs réponses possibles</div>
+      ${e.options.map((o, oi) => `<label class="option"><input type="checkbox" value="${oi}"> <span>${String.fromCharCode(65 + oi)}. ${inline(o)}</span></label>`).join('')}
+      <div class="actions"><button class="btn primary" id="check">Valider</button></div><div class="fb"></div>`;
+    steps.appendChild(div);
+    enhance(app);
+    div.querySelector('#check').addEventListener('click', (ev) => {
+      const chosen = [...div.querySelectorAll('input:checked')].map((x) => +x.value);
+      if (!chosen.length) return;
+      const ok = chosen.length === e.answer.length && chosen.every((c) => e.answer.includes(c));
+      if (ok) good++;
+      div.querySelectorAll('.option').forEach((opt, oi) => {
+        opt.querySelector('input').disabled = true;
+        const isAns = e.answer.includes(oi); const picked = chosen.includes(oi);
+        opt.classList.add(isAns && picked ? 'correct' : !isAns && picked ? 'wrong' : isAns ? 'missed' : 'x');
+      });
+      store.logActivity(1);
+      div.querySelector('.fb').innerHTML = `<div class="explanation"><strong>${ok ? '✅ Juste' : '❌ Pas tout à fait'}</strong><br>${inline(e.explication)}</div>
+        <div class="actions"><button class="btn primary" id="next">${step + 1 < cas.etapes.length ? 'Étape suivante →' : 'Voir le bilan'}</button></div>`;
+      ev.target.remove();
+      div.querySelector('#next').addEventListener('click', () => { step++; show(); window.scrollTo(0, document.body.scrollHeight); });
+    });
+  };
+  show();
+}
+
+/* ---------------- Glossaire ---------------- */
+async function viewGlossaire() {
+  const mods = await getAllModules();
+  const map = new Map();
+  for (const m of mods) for (const t of extractTerms(m.lesson)) {
+    const k = t.term.toLowerCase();
+    if (!map.has(k)) map.set(k, { ...t, mod: m });
+  }
+  const all = [...map.values()].sort((a, b) => a.term.localeCompare(b.term, 'fr'));
+  app.innerHTML = `<h1>Glossaire</h1><p class="subtitle">${all.length} termes médicaux rencontrés dans les leçons.</p>
+    <input type="search" id="q" placeholder="Rechercher un terme…" autofocus><dl class="glossary-list" id="list"></dl>`;
+  const list = document.getElementById('list');
+  const draw = (f = '') => {
+    const n = f.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    list.innerHTML = all.filter((t) => (t.term + ' ' + t.def).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(n))
+      .map((t) => `<dt>${esc(t.term)}</dt><dd>${esc(t.def)} <a class="src" href="#/module/${t.mod.id}">${t.mod.emoji} ${esc(t.mod.title)}</a></dd>`).join('') || '<p class="empty-state">Aucun terme trouvé.</p>';
+  };
+  document.getElementById('q').addEventListener('input', (e) => draw(e.target.value));
+  draw();
+}
+
+/* ---------------- Méthode ---------------- */
+async function viewMethode() {
+  const md = await fetch('content/methode.md').then((r) => r.text());
+  app.innerHTML = `<article class="lesson">${render(md)}</article>`;
+  enhance(app);
+}
+
+/* ---------------- Réglages ---------------- */
+function viewReglages() {
+  const d = store.get();
+  app.innerHTML = `
+    <h1>Réglages</h1>
+    <div class="card">
+      <h3>Nouvelles cartes par jour</h3>
+      <p>Commence doucement (10 à 20 par jour) : chaque nouvelle carte génère des révisions les jours suivants.</p>
+      <div class="actions"><input type="number" id="npd" min="0" max="100" value="${d.settings.newPerDay}"><button class="btn primary" id="saveNpd">Enregistrer</button></div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>Sauvegarde de la progression</h3>
+      <p>Ta progression est enregistrée dans ce navigateur. Exporte-la de temps en temps (ou pour la transférer sur un autre appareil, en attendant la synchronisation).</p>
+      <div class="actions">
+        <button class="btn" id="export">⬇️ Exporter (JSON)</button>
+        <label class="btn">⬆️ Importer<input type="file" id="import" accept="application/json" hidden></label>
+        <button class="btn" id="reset" style="border-color:var(--red);color:var(--red)">Tout réinitialiser</button>
+      </div>
+      <p id="msg"></p>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>Installer l'app</h3>
+      <p>Sur Mac avec Safari : menu <strong>Fichier › Ajouter au Dock</strong>. Avec Chrome : icône d'installation dans la barre d'adresse. Sur iPhone : bouton Partager › <strong>Sur l'écran d'accueil</strong>. L'app fonctionne ensuite hors ligne.</p>
+    </div>`;
+  const msg = document.getElementById('msg');
+  document.getElementById('saveNpd').addEventListener('click', () => {
+    const v = Math.max(0, Math.min(100, +document.getElementById('npd').value || 0));
+    store.update((x) => { x.settings.newPerDay = v; });
+    msg.textContent = '';
+    document.getElementById('saveNpd').textContent = 'Enregistré ✓';
+  });
+  document.getElementById('export').addEventListener('click', () => {
+    const blob = new Blob([store.exportJSON()], { type: 'application/json' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `medilearn-progression-${store.today()}.json`; a.click();
+  });
+  document.getElementById('import').addEventListener('change', async (e) => {
+    try { store.importJSON(await e.target.files[0].text()); msg.textContent = 'Progression importée ✓'; } catch (err) { msg.textContent = `Erreur : ${err.message}`; }
+  });
+  document.getElementById('reset').addEventListener('click', () => {
+    const b = document.getElementById('reset');
+    if (b.dataset.confirm) { store.reset(); msg.textContent = 'Progression réinitialisée.'; delete b.dataset.confirm; b.textContent = 'Tout réinitialiser'; }
+    else { b.dataset.confirm = '1'; b.textContent = 'Clique encore pour confirmer'; }
+  });
+}
+
+/* ---------------- Démarrage ---------------- */
+router();
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
