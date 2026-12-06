@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" font-family="system-ui, sans-serif" font-size="14">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16a34a"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker>
+    <style>.t{fill:#fff;font-weight:700;text-anchor:middle}.l{font-size:13px;font-weight:700}</style>
+  </defs>
+  <g data-title="Hypothalamus" data-info="À la base du cerveau. Il sécrète la **TRH** (thyrolibérine), qui stimule l'hypophyse. Il intègre des informations sur le froid, le stress, l'état nutritionnel.">
+    <rect x="200" y="20" width="220" height="60" rx="14" fill="#7c3aed"/><text x="310" y="57" class="t">Hypothalamus</text>
+  </g>
+  <g data-title="TRH" data-info="Thyrolibérine : hormone de l'hypothalamus qui stimule la sécrétion de TSH par l'hypophyse.">
+    <line x1="310" y1="82" x2="310" y2="130" stroke="#16a34a" stroke-width="4" marker-end="url(#g)"/><text x="320" y="112" class="l" fill="#16a34a">TRH (+)</text>
+  </g>
+  <g data-title="Hypophyse" data-info="Petite glande sous le cerveau. Elle sécrète la **TSH**. C'est le dosage de la TSH, très sensible, qui sert d'examen de base pour explorer la thyroïde.">
+    <rect x="200" y="135" width="220" height="60" rx="14" fill="#2563eb"/><text x="310" y="172" class="t">Hypophyse</text>
+  </g>
+  <g data-title="TSH" data-info="Thyréostimuline : stimule la thyroïde (production d'hormones et croissance de la glande). Elle varie **en sens inverse** de la fonction thyroïdienne : haute dans l'hypothyroïdie, effondrée dans l'hyperthyroïdie.">
+    <line x1="310" y1="197" x2="310" y2="245" stroke="#16a34a" stroke-width="4" marker-end="url(#g)"/><text x="320" y="227" class="l" fill="#16a34a">TSH (+)</text>
+  </g>
+  <g data-title="Thyroïde" data-info="Glande en forme de papillon, devant la trachée. Avec l'**iode** de l'alimentation, elle fabrique la **T4** (thyroxine, la plus abondante) et la **T3** (la forme la plus active).">
+    <path d="M250 255 q-40 0 -40 45 q0 45 45 45 q35 0 55 -25 q20 25 55 25 q45 0 45 -45 q0 -45 -40 -45 q-35 0 -60 25 q-25 -25 -60 -25z" fill="#db2777"/>
+    <text x="310" y="305" class="t">Thyroïde</text>
+  </g>
+  <g data-title="T4 et T3" data-info="Les hormones thyroïdiennes agissent sur presque toutes les cellules du corps et augmentent leur **métabolisme** : chaleur, consommation d'énergie, rythme cardiaque, transit.">
+    <line x1="310" y1="350" x2="310" y2="400" stroke="#db2777" stroke-width="4"/>
+    <text x="310" y="425" text-anchor="middle" class="l" fill="#db2777">T4, T3 → tous les tissus (métabolisme)</text>
+  </g>
+  <g data-title="Rétrocontrôle négatif" data-info="T3 et T4 **freinent** l'hypothalamus et l'hypophyse. S'il y a assez d'hormones, la TSH baisse ; s'il en manque, le frein se relâche et la TSH monte. C'est ce qui maintient un taux stable.">
+    <path d="M420 300 C540 300 540 165 425 165" stroke="#dc2626" stroke-width="3" fill="none" stroke-dasharray="7 5" marker-end="url(#r)"/>
+    <path d="M440 300 C580 300 580 50 425 50" stroke="#dc2626" stroke-width="3" fill="none" stroke-dasharray="7 5" marker-end="url(#r)"/>
+    <text x="425" y="235" class="l" fill="#dc2626">freinage (−)</text>
+  </g>
+</svg>

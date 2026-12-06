@@ -1,0 +1,50 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Les segments du tube digestif, dans l'ordre ?", "a": "Bouche → pharynx → **œsophage** → **estomac** → **intestin grêle** (duodénum, jéjunum, iléon) → **côlon** → rectum → anus." },
+    { "id": "f2", "q": "Quelles sont les glandes annexes du tube digestif ?", "a": "Les **glandes salivaires**, le **foie** (avec la vésicule biliaire) et le **pancréas**." },
+    { "id": "f3", "q": "Qu'est-ce que le **péristaltisme** ?", "a": "Les contractions en vagues du muscle lisse digestif qui **font avancer** le contenu." },
+    { "id": "f4", "q": "Rôles de l'acide gastrique ?", "a": "**Tuer les microbes** et activer la digestion des **protéines** (pepsine). pH de 1 à 2." },
+    { "id": "f5", "q": "Où se fait l'essentiel de l'**absorption** des nutriments ?", "a": "Dans l'**intestin grêle**, grâce à ses villosités." },
+    { "id": "f6", "q": "Rôle principal du **côlon** ?", "a": "**Réabsorber l'eau** et former les selles ; il abrite le **microbiote**." },
+    { "id": "f7", "q": "Qu'arrive-t-il dans le **duodénum** ?", "a": "La **bile** (foie) et le **suc pancréatique** s'y déversent pour finir la digestion." },
+    { "id": "f8", "q": "Glucides, protéines, lipides : en quoi sont-ils digérés ?", "a": "Glucides → **glucose** ; protéines → **acides aminés** ; lipides → **acides gras**." },
+    { "id": "f9", "q": "Qu'est-ce que la **veine porte** ?", "a": "La veine qui apporte au **foie** le sang venant de l'intestin, chargé des nutriments (et des médicaments)." },
+    { "id": "f10", "q": "Citez 4 fonctions du **foie**.", "a": "Stocker le glucose (glycogène) ; fabriquer albumine et **facteurs de coagulation** ; produire la **bile** ; **détoxifier** (médicaments, alcool, ammoniac → urée)." },
+    { "id": "f11", "q": "Qu'est-ce que l'**ictère** ?", "a": "La coloration **jaune** de la peau et des yeux due à l'accumulation de **bilirubine** (jaunisse)." },
+    { "id": "f12", "q": "Rôle de la **bile** ? Où est-elle stockée ?", "a": "**Digérer les graisses** (les émulsionner). Stockée dans la **vésicule biliaire**." },
+    { "id": "f13", "q": "Les deux fonctions du **pancréas** ?", "a": "**Exocrine** : suc pancréatique (enzymes, bicarbonates). **Endocrine** : **insuline** et **glucagon** (îlots de Langerhans)." },
+    { "id": "f14", "q": "Quelle protéine fabrique l'acide dans l'estomac ?", "a": "La **pompe à protons** (H⁺/K⁺-ATPase) des cellules pariétales." },
+    { "id": "f15", "q": "Mécanisme des **IPP** ? Un exemple ?", "a": "Ils **bloquent la pompe à protons** → moins d'acide. Ex. : **oméprazole**." },
+    { "id": "f16", "q": "Pourquoi les **AINS** peuvent-ils provoquer un ulcère ?", "a": "Ils bloquent les **prostaglandines** qui **protègent** la muqueuse de l'estomac." },
+    { "id": "f17", "q": "Bactérie responsable de la plupart des **ulcères** ?", "a": "*Helicobacter pylori*." },
+    { "id": "f18", "q": "Principal danger d'une **gastro-entérite** ?", "a": "La **déshydratation** (nourrisson, personne âgée). Traitement clé : réhydratation." },
+    { "id": "f19", "q": "Signes typiques de l'**appendicite** ?", "a": "Douleur en **bas à droite** du ventre, fièvre, nausées." },
+    { "id": "f20", "q": "Principales causes de **cirrhose** ?", "a": "**Alcool**, hépatites virales **B et C**, stéatose (foie gras) liée au surpoids et au diabète." },
+    { "id": "f21", "q": "Dépistage du **cancer colorectal** en France ?", "a": "Test de recherche de sang dans les selles **tous les 2 ans entre 50 et 74 ans**." },
+    { "id": "f22", "q": "Quel est le danger d'un **surdosage en paracétamol** ?", "a": "Une **hépatite** (atteinte du foie) grave, parfois mortelle." },
+    { "id": "f23", "q": "Qu'est-ce que le **microbiote** intestinal ? Un rôle ?", "a": "Les bactéries qui vivent dans l'intestin. Rôles : digestion des fibres, vitamine K, immunité, protection contre les pathogènes." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Quelles propositions sur l'intestin grêle sont justes ?", "options": ["Il comprend duodénum, jéjunum et iléon", "Il mesure 5 à 7 mètres", "C'est le lieu principal de l'absorption", "Il fabrique la bile", "Il contient des villosités"], "answer": [0, 1, 2, 4], "explication": "La bile est fabriquée par le foie." },
+    { "id": "q2", "q": "Un patient a la peau et les yeux jaunes. Quel organe faut-il explorer en priorité ?", "options": ["Le foie et les voies biliaires", "Les reins", "Les poumons", "L'œsophage"], "answer": [0], "explication": "L'ictère traduit une accumulation de bilirubine : maladie du foie, obstruction des voies biliaires (calcul, tumeur), ou destruction excessive des globules rouges." },
+    { "id": "q3", "q": "Le pancréas produit :", "options": ["De l'insuline", "Du glucagon", "Des enzymes digestives", "De la bile", "Des bicarbonates"], "answer": [0, 1, 2, 4], "explication": "La bile vient du foie." },
+    { "id": "q4", "q": "Associe : quel médicament est un **IPP** ?", "options": ["Oméprazole", "Lopéramide", "Macrogol", "Métoclopramide"], "answer": [0], "explication": "-prazole = IPP. Lopéramide = antidiarrhéique, macrogol = laxatif, métoclopramide = antiémétique." },
+    { "id": "q5", "q": "Un patient sous morphine depuis 1 semaine est constipé. Quelles propositions sont justes ?", "options": ["La constipation est un effet indésirable très fréquent des opioïdes", "Un laxatif comme le macrogol est indiqué", "Il faut donner du lopéramide", "La morphine accélère le transit"], "answer": [0, 1], "explication": "Les opioïdes ralentissent le transit. Le lopéramide (lui-même un opioïde à action intestinale) aggraverait la constipation." },
+    { "id": "q6", "q": "Après absorption intestinale, le glucose rejoint d'abord :", "options": ["Le foie, par la veine porte", "Le cœur, directement", "Les reins", "Les poumons"], "answer": [0], "explication": "Tout le sang de l'intestin passe d'abord par le foie (c'est aussi l'origine de l'effet de premier passage hépatique des médicaments)." },
+    { "id": "q7", "q": "Parmi ces facteurs, lesquels favorisent un ulcère gastroduodénal ?", "options": ["Helicobacter pylori", "Anti-inflammatoires (AINS)", "Aspirine", "Paracétamol aux doses normales"], "answer": [0, 1, 2], "explication": "Le paracétamol n'est pas un anti-inflammatoire et ne touche pas l'estomac." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Des brûlures qui remontent",
+      "contexte": "Thomas, 45 ans, en surpoids, se plaint de **brûlures derrière le sternum** qui remontent vers la gorge, surtout après les repas copieux et quand il se penche ou s'allonge. Il prend de l'**ibuprofène** pour son dos depuis 3 semaines.",
+      "etapes": [
+        { "q": "Quel diagnostic évoquer ?", "options": ["Un reflux gastro-œsophagien", "Un infarctus du myocarde", "Une appendicite", "Une colique néphrétique"], "answer": [0], "explication": "Brûlures rétrosternales ascendantes, favorisées par les repas, la position penchée ou allongée : typique du RGO. Chez un patient à risque, une douleur thoracique doit tout de même faire éliminer une cause cardiaque." },
+        { "q": "Quels facteurs aggravent ses symptômes ?", "options": ["Le surpoids", "Les repas copieux", "L'ibuprofène (AINS)", "S'allonger juste après le repas"], "answer": [0, 1, 2, 3], "explication": "Le surpoids augmente la pression dans l'abdomen ; les AINS fragilisent la muqueuse ; la position allongée favorise la remontée d'acide." },
+        { "q": "Quel médicament diminue la production d'acide ?", "options": ["Un IPP comme l'oméprazole", "Un laxatif", "Un antibiotique seul", "Un opioïde"], "answer": [0], "explication": "Les IPP bloquent la pompe à protons des cellules pariétales." },
+        { "q": "Quels conseils lui donner ?", "options": ["Éviter les repas copieux et tardifs", "Surélever la tête du lit", "Perdre du poids", "Réévaluer avec son médecin la prise d'ibuprofène"], "answer": [0, 1, 2, 3], "explication": "Ces mesures hygiéno-diététiques sont la base du traitement du RGO." }
+      ],
+      "conclusion": "RGO : l'acide gastrique remonte dans l'œsophage. Traitement : mesures hygiéno-diététiques et IPP. Les AINS fragilisent la muqueuse digestive : prudence."
+    }
+  ]
+}

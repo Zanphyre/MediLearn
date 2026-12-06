@@ -1,0 +1,51 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Qu'est-ce qu'une **hormone** ?", "a": "Un messager chimique sécrété **dans le sang** par une glande endocrine, qui agit à distance sur des cellules possédant le **récepteur** adapté." },
+    { "id": "f2", "q": "Quelle glande est le « chef d'orchestre » des autres glandes ?", "a": "L'**hypophyse**, elle-même pilotée par l'**hypothalamus**." },
+    { "id": "f3", "q": "Les étapes de l'**axe thyroïdien** ?", "a": "Hypothalamus (**TRH**) → hypophyse (**TSH**) → thyroïde (**T4, T3**), qui freinent en retour hypothalamus et hypophyse." },
+    { "id": "f4", "q": "Dans une **hypothyroïdie** d'origine thyroïdienne, la TSH est… ?", "a": "**Élevée** (le frein des hormones thyroïdiennes a disparu)." },
+    { "id": "f5", "q": "Signes d'**hypothyroïdie** ?", "a": "Fatigue, **frilosité**, prise de poids, constipation, cœur lent, peau sèche." },
+    { "id": "f6", "q": "Signes d'**hyperthyroïdie** ?", "a": "Nervosité, sensation de chaleur, **perte de poids**, diarrhée, **tachycardie**, tremblements." },
+    { "id": "f7", "q": "Traitement de l'hypothyroïdie ?", "a": "La **lévothyroxine** (T4 de synthèse), prise à jeun, dose ajustée sur la TSH." },
+    { "id": "f8", "q": "De quel élément la thyroïde a-t-elle besoin pour fabriquer ses hormones ?", "a": "L'**iode**." },
+    { "id": "f9", "q": "Hormone des **parathyroïdes** et son effet ?", "a": "La **PTH** (parathormone), qui **augmente le calcium** sanguin." },
+    { "id": "f10", "q": "Hormones des **surrénales** ?", "a": "Cortex : **cortisol** et **aldostérone**. Médullaire : **adrénaline**." },
+    { "id": "f11", "q": "Effets du **cortisol** ?", "a": "Augmente la **glycémie**, freine l'**inflammation** et l'**immunité**. Sécrété surtout le matin et lors des stress." },
+    { "id": "f12", "q": "Pourquoi ne faut-il pas arrêter brutalement une corticothérapie prolongée ?", "a": "Les **surrénales**, mises au repos par le rétrocontrôle, ne produisent plus assez de cortisol : risque d'**insuffisance surrénalienne aiguë**." },
+    { "id": "f13", "q": "Seule hormone qui **fait baisser** la glycémie ?", "a": "L'**insuline** (cellules bêta du pancréas)." },
+    { "id": "f14", "q": "Rôle du **glucagon** ?", "a": "**Augmenter** la glycémie en faisant libérer le glucose stocké dans le **foie** (cellules alpha du pancréas)." },
+    { "id": "f15", "q": "Critère diagnostique du **diabète** ?", "a": "Glycémie à jeun **≥ 1,26 g/L à deux reprises** (ou ≥ 2 g/L à tout moment avec des symptômes)." },
+    { "id": "f16", "q": "Mécanisme du **diabète de type 1** ?", "a": "Destruction **auto-immune** des cellules bêta : **plus d'insuline**. Traitement : insuline à vie." },
+    { "id": "f17", "q": "Mécanisme du **diabète de type 2** ?", "a": "**Résistance à l'insuline**, puis épuisement du pancréas. Lié au **surpoids** et à la sédentarité." },
+    { "id": "f18", "q": "Que reflète l'**HbA1c** ?", "a": "La glycémie moyenne des **3 derniers mois**. Objectif habituel : environ **7 %**." },
+    { "id": "f19", "q": "Complications du diabète sur les petits vaisseaux ?", "a": "**Rétinopathie** (yeux), **néphropathie** (reins), **neuropathie** (nerfs)." },
+    { "id": "f20", "q": "Signes d'**hypoglycémie** ? Geste immédiat (personne consciente) ?", "a": "Sueurs, tremblements, faim, palpitations, puis confusion. Donner **du sucre** (morceaux de sucre, jus de fruit)." },
+    { "id": "f21", "q": "Médicament de **1er choix** du diabète de type 2 ?", "a": "La **metformine** (biguanide). Ne provoque pas d'hypoglycémie seule." },
+    { "id": "f22", "q": "Mécanisme des **agonistes du GLP-1** (ex. sémaglutide) ?", "a": "Ils imitent une hormone intestinale : **plus d'insuline après les repas** et **moins d'appétit**. Utilisés dans le diabète de type 2 et l'obésité." },
+    { "id": "f23", "q": "Quels antidiabétiques exposent à l'hypoglycémie ?", "a": "L'**insuline** et les **sulfamides hypoglycémiants** (gliclazide)." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Une patiente a une TSH très élevée. Quelles propositions sont justes (en supposant une cause thyroïdienne) ?", "options": ["Elle est probablement en hypothyroïdie", "Elle est probablement en hyperthyroïdie", "Elle peut se plaindre de frilosité et de fatigue", "Le traitement est la lévothyroxine"], "answer": [0, 2, 3], "explication": "TSH élevée = thyroïde paresseuse : l'hypophyse stimule plus fort." },
+    { "id": "q2", "q": "Quelles hormones **augmentent** la glycémie ?", "options": ["Glucagon", "Insuline", "Cortisol", "Adrénaline", "Hormone de croissance"], "answer": [0, 2, 3, 4], "explication": "L'insuline est la seule hormone hypoglycémiante." },
+    { "id": "q3", "q": "Concernant le diabète de type 1 :", "options": ["Il est dû à une destruction auto-immune des cellules bêta", "Il est principalement lié au surpoids", "Il nécessite de l'insuline", "Il débute souvent brutalement chez l'enfant ou l'adulte jeune", "La metformine suffit à le traiter"], "answer": [0, 2, 3], "explication": "Sans insuline produite, seule l'insuline injectée peut le traiter." },
+    { "id": "q4", "q": "Un patient diabétique sous insuline est en sueurs, tremblant, confus mais conscient. Que faire en premier ?", "options": ["Lui donner du sucre par la bouche", "Lui faire une injection d'insuline", "Le laisser se reposer", "Lui donner un verre d'eau"], "answer": [0], "explication": "C'est probablement une hypoglycémie : le sucre est le traitement immédiat. Donner de l'insuline serait dangereux." },
+    { "id": "q5", "q": "Effets indésirables attendus d'une corticothérapie prolongée :", "options": ["Prise de poids", "Hyperglycémie, voire diabète", "Ostéoporose", "Fragilité aux infections", "Hypoglycémie"], "answer": [0, 1, 2, 3], "explication": "Le cortisol augmente la glycémie (pas d'hypoglycémie) et freine l'immunité." },
+    { "id": "q6", "q": "Associe : quel médicament est le traitement de 1re intention du diabète de type 2 ?", "options": ["Metformine", "Lévothyroxine", "Prednisone", "Insuline rapide"], "answer": [0], "explication": "La metformine, associée aux mesures d'hygiène de vie." },
+    { "id": "q7", "q": "L'HbA1c d'un patient diabétique est de 9,5 %. Cela signifie :", "options": ["Que son diabète est mal équilibré depuis plusieurs semaines à mois", "Qu'il est en hypoglycémie", "Que sa glycémie de ce matin était élevée", "Qu'il faut renforcer son traitement"], "answer": [0, 3], "explication": "L'HbA1c reflète les 3 derniers mois ; une seule glycémie ne peut pas l'expliquer." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Soif, fatigue et prise de poids",
+      "contexte": "M. K., 54 ans, sédentaire, en surpoids (IMC 32), consulte pour une fatigue. Son père était diabétique. Sa prise de sang montre une **glycémie à jeun à 1,45 g/L**, confirmée une seconde fois à 1,40 g/L.",
+      "etapes": [
+        { "q": "Quel diagnostic retenir ?", "options": ["Un diabète", "Une glycémie normale", "Une hypoglycémie", "Une hypothyroïdie"], "answer": [0], "explication": "Deux glycémies à jeun ≥ 1,26 g/L : diabète." },
+        { "q": "De quel type de diabète s'agit-il très probablement ?", "options": ["Type 2", "Type 1"], "answer": [0], "explication": "Adulte de plus de 40 ans, surpoids, sédentarité, hérédité, découverte sur une prise de sang : profil typique du type 2." },
+        { "q": "Quel est le mécanisme principal ?", "options": ["Une résistance des cellules à l'insuline", "L'absence totale d'insuline", "Un excès de glucagon isolé", "Une infection du pancréas"], "answer": [0], "explication": "L'insuline est produite, mais agit mal ; le pancréas finit par s'épuiser au fil des années." },
+        { "q": "Quelle prise en charge initiale ?", "options": ["Activité physique et alimentation équilibrée", "Perte de poids", "Metformine", "Insuline d'emblée dans tous les cas"], "answer": [0, 1, 2], "explication": "Hygiène de vie + metformine en première intention. L'insuline n'est utilisée qu'en cas de déséquilibre important ou plus tard dans l'évolution." },
+        { "q": "Quel suivi est nécessaire ?", "options": ["HbA1c régulière", "Examen des yeux (fond d'œil ou rétinographie)", "Fonction rénale et recherche d'albumine dans les urines", "Examen des pieds", "Aucun suivi"], "answer": [0, 1, 2, 3], "explication": "On surveille l'équilibre (HbA1c) et on dépiste les complications : yeux, reins, nerfs et pieds, cœur et vaisseaux." }
+      ],
+      "conclusion": "Diabète de type 2 : résistance à l'insuline sur terrain de surpoids. Traitement : hygiène de vie + metformine, puis d'autres classes (GLP-1, gliflozines…). Suivi de l'HbA1c et dépistage des complications."
+    }
+  ]
+}

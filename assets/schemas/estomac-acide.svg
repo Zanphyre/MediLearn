@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="system-ui, sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+  <style>.l{fill:currentColor;font-weight:600}.d{font-size:12px;font-weight:700;fill:#be185d}</style>
+  <g data-title="Lumière de l'estomac" data-info="L'intérieur de l'estomac, où l'acide chlorhydrique (HCl) maintient un **pH de 1 à 2**. Il tue la plupart des microbes avalés et active la pepsine, qui digère les protéines.">
+    <rect x="20" y="20" width="600" height="90" rx="12" fill="#fde047" opacity=".45"/>
+    <text x="320" y="55" text-anchor="middle" class="l">Lumière de l'estomac : acide (pH 1–2)</text>
+    <text x="320" y="78" text-anchor="middle" fill="currentColor">H⁺ + Cl⁻ = acide chlorhydrique</text>
+  </g>
+  <g data-title="Mucus et bicarbonates" data-info="Une couche de **mucus** riche en **bicarbonates** recouvre la muqueuse et la protège de son propre acide. Sa production est entretenue par les **prostaglandines** : en les bloquant, les AINS fragilisent cette barrière (risque d'ulcère).">
+    <rect x="20" y="110" width="600" height="22" fill="#a5f3fc"/>
+    <text x="460" y="126" fill="#155e75" font-size="12" font-weight="700">mucus + bicarbonates</text>
+  </g>
+  <g data-title="Cellule pariétale" data-info="Cellule de la paroi de l'estomac qui fabrique l'acide. Elle est stimulée par l'**histamine**, la **gastrine** et l'**acétylcholine** (nerf vague), notamment au moment des repas.">
+    <rect x="160" y="140" width="320" height="200" rx="30" fill="#fecdd3" stroke="#e11d48" stroke-width="3"/>
+    <text x="320" y="325" text-anchor="middle" fill="#9f1239" font-weight="700">Cellule pariétale</text>
+  </g>
+  <g data-title="Pompe à protons (H⁺/K⁺-ATPase)" data-info="L'étape finale de la fabrication de l'acide : elle expulse des ions **H⁺** dans l'estomac en échange de K⁺, en consommant de l'ATP. C'est la cible des **IPP** (oméprazole, ésoméprazole, pantoprazole), qui la bloquent de façon prolongée.">
+    <rect x="290" y="135" width="60" height="50" rx="12" fill="#e11d48"/>
+    <text x="320" y="165" text-anchor="middle" fill="#fff" font-weight="700">H⁺</text>
+    <line x1="320" y1="140" x2="320" y2="95" stroke="currentColor" stroke-width="3" marker-end="url(#a)"/>
+    <text x="365" y="165" class="d">← bloquée par les IPP</text>
+  </g>
+  <g data-title="Récepteur H2 de l'histamine" data-info="L'**histamine** stimule fortement la sécrétion d'acide via ce récepteur. Les **anti-H2** (famotidine), plus anciens que les IPP, le bloquent. (Les antihistaminiques de l'allergie bloquent un autre récepteur, le H1.)">
+    <rect x="160" y="210" width="34" height="50" rx="8" fill="#7c3aed"/>
+    <circle cx="130" cy="235" r="14" fill="#a78bfa"/><text x="130" y="240" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">H</text>
+    <text x="30" y="280" class="l">Histamine</text>
+    <text x="30" y="298" class="d">anti-H2</text>
+  </g>
+  <g data-title="Acétylcholine et gastrine" data-info="Le **nerf vague** (parasympathique) libère de l'acétylcholine, et l'estomac produit une hormone, la **gastrine**, à la vue et à l'arrivée des aliments : les deux stimulent aussi la cellule pariétale.">
+    <rect x="446" y="210" width="34" height="50" rx="8" fill="#0891b2"/>
+    <circle cx="515" cy="235" r="14" fill="#67e8f9"/>
+    <text x="500" y="280" class="l">Acétylcholine,</text><text x="500" y="298" class="l">gastrine</text>
+  </g>
+  <g data-title="Sang" data-info="La cellule pariétale puise dans le sang le CO₂ et l'eau pour fabriquer les H⁺, et renvoie des bicarbonates dans le sang (la « marée alcaline » après les repas).">
+    <rect x="20" y="350" width="600" height="40" rx="10" fill="#ef4444" opacity=".25"/>
+    <text x="320" y="375" text-anchor="middle" class="l">Capillaire sanguin</text>
+  </g>
+</svg>
