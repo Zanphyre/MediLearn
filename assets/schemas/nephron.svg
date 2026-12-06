@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="system-ui, sans-serif" font-size="13">
+  <style>.l{fill:currentColor;font-weight:600}.d{fill:#be185d;font-size:12px;font-weight:700}</style>
+  <rect x="0" y="0" width="640" height="190" fill="#fde68a" opacity=".25"/>
+  <rect x="0" y="190" width="640" height="270" fill="#fca5a5" opacity=".18"/>
+  <text x="625" y="20" text-anchor="end" class="l" opacity=".7">Cortex</text>
+  <text x="625" y="210" text-anchor="end" class="l" opacity=".7">Médullaire</text>
+  <g data-title="Glomérule et capsule de Bowman" data-info="**Filtration** : la pression du sang pousse l'eau, les ions, le glucose, l'urée et la créatinine dans la capsule. Les cellules et les grosses protéines restent dans le sang. Environ **120 mL/min** de filtrat (le DFG).">
+    <circle cx="90" cy="90" r="42" fill="none" stroke="#0369a1" stroke-width="5"/>
+    <circle cx="90" cy="90" r="26" fill="#dc2626"/>
+    <path d="M30 60 L68 78" stroke="#dc2626" stroke-width="6"/><path d="M68 102 L30 120" stroke="#dc2626" stroke-width="6"/>
+    <text x="40" y="160" class="l">Glomérule</text>
+  </g>
+  <g data-title="Tubule contourné proximal" data-info="Réabsorbe environ **2/3 de l'eau et du sodium**, **100 % du glucose** et des acides aminés, et les bicarbonates. Sécrète de nombreux médicaments. Site d'action des **gliflozines** (qui bloquent la réabsorption du glucose).">
+    <path d="M132 90 C170 40 200 140 240 80 C270 40 280 120 300 150" stroke="#0ea5e9" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <text x="170" y="30" class="l">Tubule proximal</text>
+    <text x="170" y="48" class="d">gliflozines</text>
+  </g>
+  <g data-title="Anse de Henlé" data-info="Plonge dans la médullaire puis remonte. Sa **branche ascendante** réabsorbe beaucoup de sel **sans eau**, ce qui crée une médullaire très concentrée et permet au rein de fabriquer une urine concentrée. Site d'action des **diurétiques de l'anse** (furosémide), les plus puissants.">
+    <path d="M300 150 L300 400 Q320 440 340 400 L340 170" stroke="#14b8a6" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <text x="210" y="300" class="l">Anse de Henlé</text>
+    <text x="350" y="300" class="d">furosémide</text>
+  </g>
+  <g data-title="Tubule contourné distal" data-info="Réabsorption fine du **sodium** et régulation du **calcium**. Site d'action des **diurétiques thiazidiques** (hydrochlorothiazide, indapamide), très utilisés dans l'HTA.">
+    <path d="M340 170 C360 110 400 150 420 100 C435 60 460 90 470 110" stroke="#6366f1" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <text x="360" y="60" class="l">Tubule distal</text>
+    <text x="360" y="78" class="d">thiazidiques</text>
+  </g>
+  <g data-title="Tube collecteur" data-info="Réglage final de l'urine : l'**aldostérone** y fait réabsorber du sodium et éliminer du potassium ; l'**ADH** y fait réabsorber de l'eau. Site d'action de la **spironolactone** (anti-aldostérone, épargneur de potassium).">
+    <path d="M470 110 L520 110 L520 440" stroke="#8b5cf6" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <text x="530" y="150" class="l">Tube collecteur</text>
+    <text x="530" y="168" class="d">spironolactone</text>
+    <text x="530" y="186" fill="currentColor" font-size="12">ADH, aldostérone</text>
+    <text x="530" y="430" fill="currentColor" font-size="12">→ urine (bassinet)</text>
+  </g>
+  <text x="20" y="450" fill="currentColor" font-size="11" opacity=".7">En rose : où agissent les diurétiques et les gliflozines.</text>
+</svg>

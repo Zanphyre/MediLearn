@@ -1,0 +1,49 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Citez 4 fonctions du rein.", "a": "**Épurer** les déchets (urée, créatinine, médicaments) ; régler l'**eau et le sel** (donc la **pression artérielle**) ; équilibrer le **potassium** et le **pH** ; produire des **hormones** (rénine, EPO, vitamine D active)." },
+    { "id": "f2", "q": "Volume filtré par jour vs volume d'urine ?", "a": "Environ **180 L** filtrés, pour **1,5 L** d'urine : 99 % de l'eau est réabsorbée." },
+    { "id": "f3", "q": "Les organes de l'appareil urinaire, dans l'ordre ?", "a": "**Reins** → **uretères** → **vessie** → **urètre**." },
+    { "id": "f4", "q": "Pourquoi les infections urinaires sont-elles plus fréquentes chez la femme ?", "a": "Parce que son **urètre est beaucoup plus court** : les bactéries remontent plus facilement." },
+    { "id": "f5", "q": "Qu'est-ce qu'un **néphron** ? Combien par rein ?", "a": "L'unité fonctionnelle du rein, qui fabrique l'urine. Environ **un million** par rein." },
+    { "id": "f6", "q": "Les 3 étapes de la formation de l'urine ?", "a": "**Filtration** (glomérule) → **réabsorption** (tubule) → **sécrétion** (tubule)." },
+    { "id": "f7", "q": "Qu'est-ce qui ne passe PAS le filtre glomérulaire normal ?", "a": "Les **cellules du sang** et les **grosses protéines** (albumine)." },
+    { "id": "f8", "q": "Qu'est-ce que le **DFG** ? Valeur normale ?", "a": "Le **débit de filtration glomérulaire**, environ **120 mL/min** chez l'adulte jeune. Meilleur indicateur de la fonction rénale." },
+    { "id": "f9", "q": "Quel dosage sanguin permet d'estimer le DFG ?", "a": "La **créatinine** : plus elle est élevée, plus le DFG est bas." },
+    { "id": "f10", "q": "Rôle de l'**anse de Henlé** ?", "a": "Réabsorber du sel sans eau dans sa branche ascendante, ce qui permet de **concentrer** l'urine. Site d'action du **furosémide**." },
+    { "id": "f11", "q": "Rôle de l'**ADH** ?", "a": "Faire **réabsorber de l'eau** au niveau du tube collecteur : urine concentrée. L'alcool la bloque." },
+    { "id": "f12", "q": "Que fait l'**aldostérone** sur le rein ?", "a": "Fait **réabsorber du sodium** (et de l'eau) et **éliminer du potassium**, au niveau du tube collecteur." },
+    { "id": "f13", "q": "Décris le **SRAA** en une phrase.", "a": "Pression basse → **rénine** (rein) → **angiotensine II** (vasoconstriction) → **aldostérone** (rétention de sel et d'eau) → la pression remonte." },
+    { "id": "f14", "q": "Qu'est-ce que l'**EPO** ?", "a": "L'**érythropoïétine**, hormone produite par le rein qui stimule la fabrication des **globules rouges**." },
+    { "id": "f15", "q": "Pourquoi un diabétique déséquilibré urine-t-il beaucoup ?", "a": "Au-delà d'environ 1,8 g/L de glycémie, le glucose passe dans les urines (**glycosurie**) et entraîne de l'eau (**polyurie**)." },
+    { "id": "f16", "q": "Deux principales causes d'insuffisance rénale chronique ?", "a": "Le **diabète** et l'**hypertension artérielle**." },
+    { "id": "f17", "q": "Cystite vs pyélonéphrite ?", "a": "**Cystite** : infection de la **vessie** (brûlures, envies fréquentes, pas de fièvre). **Pyélonéphrite** : infection du **rein** (fièvre, douleur lombaire), plus grave." },
+    { "id": "f18", "q": "Bactérie la plus fréquente des infections urinaires ?", "a": "*Escherichia coli* (E. coli)." },
+    { "id": "f19", "q": "Qu'est-ce qu'une **colique néphrétique** ?", "a": "Une douleur lombaire très intense due à un **calcul** qui bloque l'uretère." },
+    { "id": "f20", "q": "**Furosémide** : classe et principal effet indésirable ?", "a": "**Diurétique de l'anse**. Risque d'**hypokaliémie** et de déshydratation." },
+    { "id": "f21", "q": "**Spironolactone** : classe et risque ?", "a": "**Diurétique épargneur de potassium** (anti-aldostérone). Risque d'**hyperkaliémie**." },
+    { "id": "f22", "q": "Pourquoi les anti-inflammatoires (AINS) sont-ils dangereux pour le rein ?", "a": "Ils **diminuent le débit sanguin rénal** et peuvent provoquer une insuffisance rénale aiguë (surtout chez le sujet âgé, déshydraté, ou sous diurétique + IEC)." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Où se trouvent les reins ?", "options": ["En arrière de l'abdomen, de part et d'autre de la colonne", "Dans le petit bassin, derrière la vessie", "Juste sous le nombril, en avant", "Dans le thorax"], "answer": [0], "explication": "Ils sont rétropéritonéaux, à hauteur des dernières côtes." },
+    { "id": "q2", "q": "Parmi ces substances, lesquelles se retrouvent normalement dans l'urine primitive (après filtration) ?", "options": ["Eau", "Glucose", "Globules rouges", "Urée", "Albumine en grande quantité"], "answer": [0, 1, 3], "explication": "Les cellules et les grosses protéines ne passent pas. Le glucose est filtré, puis entièrement réabsorbé en temps normal." },
+    { "id": "q3", "q": "Une créatinine sanguine élevée signifie en général :", "options": ["Que les reins filtrent moins bien", "Que le DFG est augmenté", "Que le DFG est diminué", "Que la personne a bu beaucoup d'eau"], "answer": [0, 2], "explication": "La créatinine s'accumule quand les reins filtrent moins : le DFG est bas." },
+    { "id": "q4", "q": "Quand on manque d'eau :", "options": ["L'hypophyse libère plus d'ADH", "Le rein réabsorbe plus d'eau", "L'urine devient plus concentrée et foncée", "On urine davantage"], "answer": [0, 1, 2], "explication": "L'ADH fait économiser l'eau : moins d'urine, plus concentrée." },
+    { "id": "q5", "q": "Associe : quel diurétique expose à une **hyperkaliémie** ?", "options": ["Furosémide", "Hydrochlorothiazide", "Spironolactone", "Indapamide"], "answer": [2], "explication": "La spironolactone bloque l'aldostérone, qui normalement fait éliminer le potassium : le potassium s'accumule. Les autres font perdre du potassium." },
+    { "id": "q6", "q": "Une jeune femme a des brûlures en urinant et des envies fréquentes, sans fièvre. Il s'agit probablement :", "options": ["D'une cystite", "D'une pyélonéphrite", "D'une colique néphrétique", "D'une insuffisance rénale"], "answer": [0], "explication": "Cystite simple. La fièvre et la douleur lombaire feraient évoquer une pyélonéphrite." },
+    { "id": "q7", "q": "Conséquences fréquentes d'une insuffisance rénale chronique avancée :", "options": ["Hyperkaliémie", "Anémie (moins d'EPO)", "Accumulation des médicaments éliminés par le rein", "Hypertension artérielle"], "answer": [0, 1, 2, 3], "explication": "Le rein n'élimine plus le potassium ni les médicaments, produit moins d'EPO et règle mal le sel et l'eau." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Une lombalgie fébrile",
+      "contexte": "Mme B., 35 ans, a depuis 2 jours des **brûlures en urinant**. Ce matin, elle a **39 °C de fièvre**, des frissons, et une **douleur dans le bas du dos à droite**.",
+      "etapes": [
+        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une pyélonéphrite (infection du rein)", "Une cystite simple", "Une colique néphrétique sans infection", "Une lombalgie musculaire"], "answer": [0], "explication": "Signes urinaires + fièvre + douleur lombaire = l'infection est remontée jusqu'au rein." },
+        { "q": "Par quel chemin l'infection est-elle très probablement arrivée ?", "options": ["Les bactéries sont remontées de l'urètre à la vessie, puis par l'uretère jusqu'au rein", "Par le sang depuis les poumons", "Par la peau du dos", "Par l'intestin directement"], "answer": [0], "explication": "C'est la voie « ascendante », la plus fréquente. La bactérie en cause est le plus souvent *E. coli*, venue de la flore digestive." },
+        { "q": "Quels examens sont utiles ?", "options": ["Bandelette urinaire", "Examen cytobactériologique des urines (ECBU) pour identifier la bactérie", "Créatinine sanguine", "Échographie des reins et des voies urinaires", "Électrocardiogramme"], "answer": [0, 1, 2, 3], "explication": "L'ECBU identifie la bactérie et teste les antibiotiques efficaces (antibiogramme). L'échographie recherche un obstacle (calcul). La créatinine évalue la fonction rénale." },
+        { "q": "La patiente prend de l'ibuprofène pour la douleur. Est-ce une bonne idée ?", "options": ["Non, les AINS peuvent abîmer le rein, surtout en cas d'infection et de fièvre (déshydratation)", "Oui, c'est le meilleur antalgique ici", "Oui, cela guérit l'infection"], "answer": [0], "explication": "On préfère le **paracétamol**. Le traitement de l'infection repose sur un antibiotique adapté." }
+      ],
+      "conclusion": "Infection urinaire ascendante : cystite (vessie) puis pyélonéphrite (rein) si elle remonte. ECBU pour adapter l'antibiotique, et éviter les AINS qui menacent le rein."
+    }
+  ]
+}

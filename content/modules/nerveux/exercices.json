@@ -1,0 +1,51 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Que contient le **système nerveux central** ?", "a": "L'**encéphale** (cerveau, cervelet, tronc cérébral) et la **moelle épinière**." },
+    { "id": "f2", "q": "Les deux branches du système nerveux autonome ?", "a": "**Sympathique** (« combat ou fuite ») et **parasympathique** (« repos et digestion »)." },
+    { "id": "f3", "q": "Effets du **sympathique** sur le cœur, les bronches, les pupilles ?", "a": "Cœur **accéléré**, bronches **dilatées**, pupilles **dilatées** (mydriase)." },
+    { "id": "f4", "q": "Neurotransmetteur du **parasympathique** ?", "a": "L'**acétylcholine**." },
+    { "id": "f5", "q": "Les parties d'un neurone ?", "a": "**Dendrites** (reçoivent), **corps cellulaire** (intègre), **axone** (conduit), **terminaisons** (transmettent)." },
+    { "id": "f6", "q": "Rôle de la **myéline** ? Maladie liée ?", "a": "Isoler l'axone et **accélérer la conduction**. Détruite dans la **sclérose en plaques**." },
+    { "id": "f7", "q": "Potentiel de repos d'un neurone ?", "a": "Environ **−70 mV** (intérieur négatif)." },
+    { "id": "f8", "q": "Quel ion entre pendant la **dépolarisation** ?", "a": "Le **sodium (Na⁺)**, par les canaux sodium voltage-dépendants." },
+    { "id": "f9", "q": "Quel ion sort pendant la **repolarisation** ?", "a": "Le **potassium (K⁺)**." },
+    { "id": "f10", "q": "Que signifie « **tout ou rien** » pour le potentiel d'action ?", "a": "Si le **seuil** est atteint, le potentiel d'action est complet ; sinon rien. L'intensité est codée par la **fréquence**." },
+    { "id": "f11", "q": "Mécanisme de la **lidocaïne** ?", "a": "Elle **bloque les canaux sodium** des nerfs : l'influx de douleur ne se propage plus." },
+    { "id": "f12", "q": "Qu'est-ce qu'une **synapse** ?", "a": "La zone de communication entre un neurone et une autre cellule, le plus souvent par un **neurotransmetteur**." },
+    { "id": "f13", "q": "Principal neurotransmetteur **inhibiteur** du cerveau ? Médicaments qui le renforcent ?", "a": "Le **GABA**. Les **benzodiazépines** renforcent son effet." },
+    { "id": "f14", "q": "Quel neurotransmetteur manque dans la **maladie de Parkinson** ?", "a": "La **dopamine**." },
+    { "id": "f15", "q": "Mécanisme des antidépresseurs **ISRS** ? Délai d'action ?", "a": "Inhibiteurs de la **recapture de la sérotonine**. Effet après **2 à 4 semaines**." },
+    { "id": "f16", "q": "Fonctions du **lobe frontal** ?", "a": "Mouvement volontaire, planification, comportement, langage parlé (aire de **Broca**)." },
+    { "id": "f17", "q": "Fonction du **lobe occipital** ?", "a": "La **vision**." },
+    { "id": "f18", "q": "Rôle du **cervelet** ?", "a": "Coordination des mouvements et **équilibre**." },
+    { "id": "f19", "q": "Rôle du **tronc cérébral** ?", "a": "Centres **vitaux** (respiration, rythme cardiaque, vigilance), origine des nerfs crâniens, relais cerveau-moelle." },
+    { "id": "f20", "q": "Un AVC de l'hémisphère **gauche** paralyse quel côté ?", "a": "Le côté **droit** (les voies nerveuses se croisent)." },
+    { "id": "f21", "q": "Que sont les **méninges** ?", "a": "Les trois membranes qui enveloppent l'encéphale et la moelle. Leur infection = **méningite**." },
+    { "id": "f22", "q": "Signes d'alerte d'un **AVC** ?", "a": "Brutalement : **bouche déformée**, **faiblesse d'un bras**, **trouble de la parole**. Appeler le **15**." },
+    { "id": "f23", "q": "Principaux risques des **opioïdes** ? Antidote ?", "a": "Constipation, somnolence, **dépression respiratoire**, dépendance. Antidote : **naloxone**." },
+    { "id": "f24", "q": "Pourquoi le **valproate** est-il particulièrement surveillé ?", "a": "Il est **dangereux pendant la grossesse** (malformations, troubles du développement de l'enfant)." },
+    { "id": "f25", "q": "Comment fonctionne le **réflexe rotulien** ?", "a": "Étirement du muscle → message à la **moelle** → ordre direct de contraction, **sans passer par le cerveau**." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Quels effets sont dus au système **parasympathique** ?", "options": ["Ralentissement du cœur", "Dilatation des bronches", "Stimulation de la digestion", "Contraction de la pupille (myosis)", "Dilatation de la pupille"], "answer": [0, 2, 3], "explication": "La dilatation des bronches et des pupilles est un effet sympathique." },
+    { "id": "q2", "q": "Concernant le potentiel d'action :", "options": ["Il débute quand le seuil est atteint", "La dépolarisation est due à l'entrée de sodium", "La repolarisation est due à la sortie de potassium", "Son amplitude augmente avec l'intensité du stimulus", "Il se propage plus vite sur un axone myélinisé"], "answer": [0, 1, 2, 4], "explication": "C'est une réponse en tout ou rien : l'amplitude est constante, c'est la fréquence qui code l'intensité." },
+    { "id": "q3", "q": "Un patient présente brutalement une paralysie du bras et de la jambe **droits** et ne trouve plus ses mots. Quelles propositions sont justes ?", "options": ["Il faut évoquer un AVC", "La lésion est probablement dans l'hémisphère gauche", "Il faut appeler le 15 immédiatement", "Il peut attendre le lendemain pour consulter"], "answer": [0, 1, 2], "explication": "Paralysie droite = hémisphère gauche, où se trouvent aussi le plus souvent les aires du langage. Le traitement (déboucher l'artère) doit se faire en quelques heures." },
+    { "id": "q4", "q": "Associe : quel médicament renforce l'effet du GABA ?", "options": ["Sertraline", "Diazépam", "Lévodopa", "Morphine"], "answer": [1], "explication": "Le diazépam est une benzodiazépine. Sertraline = ISRS, lévodopa = précurseur de dopamine, morphine = opioïde." },
+    { "id": "q5", "q": "Quelles associations augmentent le risque de dépression respiratoire ?", "options": ["Morphine + alcool", "Benzodiazépine + opioïde", "Paracétamol + eau", "Somnifère + alcool"], "answer": [0, 1, 3], "explication": "Tous ces produits dépriment le système nerveux central : leurs effets s'additionnent." },
+    { "id": "q6", "q": "Quel lobe du cerveau traite principalement la **vision** ?", "options": ["Frontal", "Pariétal", "Temporal", "Occipital"], "answer": [3], "explication": "Le lobe occipital, à l'arrière du crâne." },
+    { "id": "q7", "q": "Un patient commence un antidépresseur ISRS. Que lui dire ?", "options": ["L'effet sur l'humeur n'apparaît qu'après 2 à 4 semaines", "Des nausées peuvent survenir au début", "Il peut l'arrêter brutalement dès qu'il va mieux", "Il ne faut pas se décourager si rien ne change la première semaine"], "answer": [0, 1, 3], "explication": "L'arrêt doit être progressif et décidé avec le médecin." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Une main qui tremble au repos",
+      "contexte": "M. R., 67 ans, consulte car sa **main droite tremble quand elle est au repos** (le tremblement disparaît quand il attrape un objet). Sa femme trouve qu'il est devenu **lent**, qu'il marche à petits pas, et son écriture rapetisse.",
+      "etapes": [
+        { "q": "Quelle maladie évoquer ?", "options": ["La maladie de Parkinson", "La maladie d'Alzheimer", "La sclérose en plaques", "Une méningite"], "answer": [0], "explication": "Tremblement de repos + lenteur (akinésie) + raideur : triade de la maladie de Parkinson." },
+        { "q": "Quel est le mécanisme de la maladie ?", "options": ["Perte des neurones produisant la dopamine", "Excès de dopamine", "Destruction de la myéline", "Infection des méninges"], "answer": [0], "explication": "Les neurones dopaminergiques d'une petite région du tronc cérébral (la substance noire) dégénèrent." },
+        { "q": "Quel médicament est logique ?", "options": ["La lévodopa (précurseur de la dopamine)", "Un antipsychotique qui bloque la dopamine", "Une benzodiazépine", "Un antibiotique"], "answer": [0], "explication": "La L-dopa est transformée en dopamine dans le cerveau. Les antipsychotiques, qui bloquent la dopamine, aggraveraient les symptômes : ils peuvent même provoquer un « syndrome parkinsonien »." }
+      ],
+      "conclusion": "Parkinson = déficit en dopamine → tremblement de repos, lenteur, raideur. Traitement : apporter de la dopamine (lévodopa) ou des molécules qui l'imitent."
+    }
+  ]
+}
