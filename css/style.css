@@ -72,7 +72,7 @@ h3 { font-size: 1.1rem; margin-top: 1.6rem; }
 }
 
 .subtitle { color: var(--muted); margin: 0 0 1.5rem; }
-.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
 .grid.wide { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
 .card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
 .card h3 { margin: 0 0 6px; }

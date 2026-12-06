@@ -1,0 +1,51 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Combien d'os compte le squelette adulte ?", "a": "Environ **206**." },
+    { "id": "f2", "q": "Nombre de vertèbres cervicales, thoraciques, lombaires ?", "a": "**7 cervicales, 12 thoraciques, 5 lombaires** (puis sacrum et coccyx)." },
+    { "id": "f3", "q": "Os du bras ? De l'avant-bras ?", "a": "Bras : **humérus**. Avant-bras : **radius** et **ulna** (anciennement cubitus)." },
+    { "id": "f4", "q": "Os de la cuisse ? De la jambe ?", "a": "Cuisse : **fémur** (l'os le plus long). Jambe : **tibia** et **fibula** (anciennement péroné)." },
+    { "id": "f5", "q": "Citez 4 rôles de l'os.", "a": "**Soutien/protection**, **mouvement** (leviers), **réserve de calcium**, **fabrication des cellules du sang** (moelle osseuse)." },
+    { "id": "f6", "q": "**Ostéoblastes** vs **ostéoclastes** ?", "a": "**Ostéoblastes** : fabriquent l'os. **Ostéoclastes** : le détruisent (résorption)." },
+    { "id": "f7", "q": "Diaphyse vs épiphyse ?", "a": "**Diaphyse** : partie centrale d'un os long. **Épiphyses** : ses extrémités." },
+    { "id": "f8", "q": "Qu'est-ce que l'**ostéoporose** ? Qui touche-t-elle surtout ?", "a": "Une **fragilisation** de l'os (densité diminuée) → fractures. Surtout les **femmes après la ménopause** et les personnes âgées." },
+    { "id": "f9", "q": "Fractures typiques de l'ostéoporose ?", "a": "**Poignet**, **vertèbres**, **col du fémur**." },
+    { "id": "f10", "q": "Qu'est-ce qui permet le glissement des os dans une articulation mobile ?", "a": "Le **cartilage** qui recouvre les extrémités osseuses et le **liquide synovial**." },
+    { "id": "f11", "q": "**Arthrose** vs **arthrite** ?", "a": "**Arthrose** : usure du cartilage, douleur mécanique (à l'effort). **Arthrite** : inflammation, douleur inflammatoire (la nuit, raideur matinale)." },
+    { "id": "f12", "q": "Tendon vs ligament ?", "a": "**Tendon** : relie un **muscle à un os**. **Ligament** : relie **deux os**." },
+    { "id": "f13", "q": "Qu'est-ce qu'une **entorse** ? Une **luxation** ?", "a": "**Entorse** : lésion d'un **ligament**. **Luxation** : déboîtement d'une articulation." },
+    { "id": "f14", "q": "Que signifie « muscles antagonistes » ? Exemple ?", "a": "Muscles aux actions **opposées** sur une articulation : **biceps** (fléchit le coude) / **triceps** (l'étend)." },
+    { "id": "f15", "q": "Neurotransmetteur de la **jonction neuromusculaire** ?", "a": "L'**acétylcholine**." },
+    { "id": "f16", "q": "Quel ion déclenche la contraction dans la fibre musculaire ?", "a": "Le **calcium**, libéré par le réticulum sarcoplasmique." },
+    { "id": "f17", "q": "Quels filaments glissent lors de la contraction ?", "a": "L'**actine** et la **myosine** (glissement qui consomme de l'**ATP**)." },
+    { "id": "f18", "q": "Mécanisme des **AINS** ?", "a": "Bloquent les enzymes **COX** → moins de **prostaglandines** (douleur, fièvre, inflammation)." },
+    { "id": "f19", "q": "Le **paracétamol** est-il anti-inflammatoire ?", "a": "**Non** : il est antalgique et antipyrétique, mais pas anti-inflammatoire." },
+    { "id": "f20", "q": "Les 3 paliers de l'OMS pour la douleur ?", "a": "**1** : paracétamol, AINS. **2** : opioïdes faibles (tramadol, codéine). **3** : opioïdes forts (morphine, oxycodone)." },
+    { "id": "f21", "q": "Principaux effets indésirables des **AINS** ?", "a": "**Estomac** (ulcère, hémorragie), **rein** (insuffisance rénale), **saignements**. Contre-indiqués à partir du 6e mois de grossesse." },
+    { "id": "f22", "q": "Traitement de fond de l'**ostéoporose** ?", "a": "Les **bisphosphonates** (alendronate…), avec **vitamine D** et **calcium** si besoin, et l'activité physique." },
+    { "id": "f23", "q": "Particularité de prise du **méthotrexate** dans la polyarthrite ?", "a": "**Une fois par semaine**, jamais tous les jours (erreur potentiellement mortelle)." },
+    { "id": "f24", "q": "Médicament de la **crise de goutte** ? Et pour la prévenir au long cours ?", "a": "Crise : **colchicine** (ou AINS). Au long cours : **allopurinol** (baisse l'acide urique)." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Quelles propositions sur l'os sont justes ?", "options": ["C'est un tissu vivant en renouvellement permanent", "Il contient 99 % du calcium du corps", "Sa moelle fabrique les cellules du sang", "Les ostéoclastes le fabriquent", "La vitamine D est nécessaire à sa minéralisation"], "answer": [0, 1, 2, 4], "explication": "Les ostéoclastes détruisent l'os ; ce sont les ostéoblastes qui le fabriquent." },
+    { "id": "q2", "q": "Une douleur du genou qui réveille la nuit avec une raideur matinale de plus d'une heure évoque plutôt :", "options": ["Une arthrite (atteinte inflammatoire)", "Une arthrose (atteinte mécanique)", "Une entorse", "Une fracture"], "answer": [0], "explication": "Horaire inflammatoire (nuit, réveil, raideur matinale prolongée). L'arthrose fait mal à l'effort et se calme au repos." },
+    { "id": "q3", "q": "Quels médicaments sont des **AINS** ?", "options": ["Ibuprofène", "Kétoprofène", "Paracétamol", "Naproxène", "Tramadol"], "answer": [0, 1, 3], "explication": "Le paracétamol n'est pas un anti-inflammatoire ; le tramadol est un opioïde faible." },
+    { "id": "q4", "q": "Lors d'une contraction musculaire :", "options": ["Le motoneurone libère de l'acétylcholine", "Le calcium est libéré dans la fibre musculaire", "L'actine et la myosine glissent les unes sur les autres", "Le muscle pousse l'os", "De l'ATP est consommé"], "answer": [0, 1, 2, 4], "explication": "Un muscle ne peut que tirer." },
+    { "id": "q5", "q": "Une femme de 70 ans se fracture le col du fémur après une simple chute de sa hauteur. Quelles propositions sont justes ?", "options": ["Il faut évoquer une ostéoporose", "L'ostéodensitométrie permet de mesurer la densité osseuse", "Un traitement par bisphosphonate peut être discuté", "La ménopause est un facteur de risque"], "answer": [0, 1, 2, 3], "explication": "Une fracture pour un traumatisme minime chez une femme âgée est typique de l'ostéoporose." },
+    { "id": "q6", "q": "Un patient de 80 ans, sous IEC et diurétique, prend de l'ibuprofène pour une arthrose douloureuse. Quel est le risque principal ?", "options": ["Une insuffisance rénale aiguë", "Une hypoglycémie", "Un excès de globules rouges", "Une hyperthyroïdie"], "answer": [0], "explication": "C'est la « triple association » à éviter : AINS + IEC + diurétique. On préfère le paracétamol." },
+    { "id": "q7", "q": "Le paracétamol :", "options": ["Fait baisser la fièvre", "Soulage la douleur légère à modérée", "Est un anti-inflammatoire", "Est toxique pour le foie en surdosage", "Est présent dans de nombreux médicaments associés"], "answer": [0, 1, 3, 4], "explication": "Il n'a pas d'effet anti-inflammatoire notable." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "titre": "Une cheville qui a tourné",
+      "contexte": "Lucas, 24 ans, s'est tordu la cheville en jouant au football (le pied est parti vers l'intérieur). La cheville est gonflée et douloureuse, mais il peut faire quelques pas.",
+      "etapes": [
+        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une entorse de la cheville (lésion d'un ligament)", "Une luxation de l'épaule", "Une arthrose", "Une tendinite d'Achille"], "answer": [0], "explication": "Torsion en varus (pied vers l'intérieur) = mécanisme typique de l'entorse du ligament latéral de la cheville." },
+        { "q": "Quelle structure est lésée dans une entorse ?", "options": ["Un ligament", "Un tendon", "Un muscle", "Le cartilage"], "answer": [0], "explication": "Le ligament relie deux os ; il est étiré ou partiellement rompu." },
+        { "q": "Une radiographie est-elle toujours nécessaire ?", "options": ["Non : on la fait seulement s'il y a des signes de fracture possibles (douleur osseuse précise, impossibilité de marcher)", "Oui, toujours", "Non, jamais"], "answer": [0], "explication": "Des règles cliniques (règles d'Ottawa) permettent d'éviter des radiographies inutiles." },
+        { "q": "Quel traitement antalgique proposer en premier ?", "options": ["Paracétamol", "Glace, repos relatif, surélévation, contention", "Morphine", "Antibiotiques"], "answer": [0, 1], "explication": "Paracétamol et mesures physiques. Un AINS de courte durée peut se discuter. La rééducation et la reprise progressive de l'appui sont importantes." }
+      ],
+      "conclusion": "Entorse = lésion ligamentaire. Antalgiques de palier 1, glace, contention, puis rééducation. La radiographie n'est utile qu'en cas de suspicion de fracture."
+    }
+  ]
+}
