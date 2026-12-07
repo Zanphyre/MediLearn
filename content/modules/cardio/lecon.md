@@ -63,10 +63,14 @@ Le cœur bat tout seul, sans ordre du cerveau : c'est l'**automatisme cardiaque*
 
 L'**{{ECG::Électrocardiogramme : enregistrement de l'activité électrique du cœur grâce à des électrodes posées sur la peau.}}** (électrocardiogramme) enregistre cette activité électrique : l'**onde P** correspond à l'activation des oreillettes, le **complexe QRS** à celle des ventricules, l'**onde T** à leur repolarisation (retour au repos).
 
+@animation: conduction-ecg | L'influx électrique parcourt le cœur, et l'ECG l'enregistre. Lance l'animation étape par étape.
+
 > [!clinique] Troubles du rythme
 > Quand cette électricité se dérègle, on parle d'**arythmie**. La plus fréquente est la **{{fibrillation atriale::Trouble du rythme fréquent où les oreillettes ont une activité électrique anarchique et ne se contractent plus efficacement. Elle expose au risque de caillot et d'AVC.}}** (ou fibrillation auriculaire) : les oreillettes « tremblent » au lieu de se contracter, le sang y stagne et peut former des caillots qui risquent de migrer vers le cerveau (AVC). D'où un traitement anticoagulant.
 
 ## Le cycle cardiaque et le débit
+
+@animation: cycle-cardiaque | Un battement au ralenti : valves, pressions, volume du ventricule et ECG, synchronisés.
 
 - La **{{systole::Phase de contraction du cœur, pendant laquelle les ventricules éjectent le sang.}}** est la phase de contraction (éjection) ; la **{{diastole::Phase de relâchement du cœur, pendant laquelle les ventricules se remplissent.}}** est la phase de relâchement (remplissage).
 - Le **débit cardiaque** = fréquence cardiaque × volume d'éjection systolique. Au repos : environ 70 battements/min × 70 mL ≈ **5 L/min**. À l'effort, il peut être multiplié par 4 ou 5.
@@ -104,6 +108,8 @@ Elle dépend du **débit cardiaque** et de la **résistance des artérioles** (l
 | **Antiagrégants plaquettaires** | aspirine (faible dose), clopidogrel | Empêchent les plaquettes de s'agréger | Après infarctus ou AVC, stent | **Saignements** |
 | **Anticoagulants** | héparines, warfarine (AVK), apixaban, rivaroxaban (AOD) | Bloquent la coagulation | Fibrillation atriale, phlébite, embolie pulmonaire | **Saignements** |
 | **Dérivés nitrés** | trinitrine (spray sublingual) | Dilatent les veines et les coronaires | Crise d'angor | Maux de tête, hypotension |
+
+@animation: hemostase | Comment un saignement s'arrête, et où agissent les antiagrégants et les anticoagulants.
 
 > [!attention] Anticoagulants et antiagrégants
 > Ce sont des médicaments très utiles mais à risque de **saignements**. On évite d'y associer sans avis médical des anti-inflammatoires comme l'ibuprofène, qui augmentent ce risque.

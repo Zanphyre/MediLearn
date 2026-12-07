@@ -47,7 +47,11 @@ Au repos, l'intérieur du neurone est **négatif** (environ **−70 mV**) par ra
 3. **Repolarisation** : les canaux à sodium se ferment, les canaux à **potassium** s'ouvrent, le K⁺ sort, la membrane redevient négative.
 4. **Hyperpolarisation** brève, puis retour au repos.
 
+@animation: potentiel-action | Les canaux s'ouvrent, les ions bougent, le potentiel s'inverse. Compare avec la lidocaïne.
+
 C'est une réponse en **« tout ou rien »** : soit le seuil est atteint et le potentiel d'action est complet, soit rien ne se passe. L'intensité d'un stimulus est codée par la **fréquence** des potentiels d'action, pas par leur taille.
+
+@animation: propagation | La course entre une fibre sans myéline et une fibre myélinisée, puis l'effet d'une plaque de sclérose en plaques.
 
 > [!clinique] Les anesthésiques locaux
 > La **lidocaïne** (chez le dentiste, pour une suture) bloque les canaux à sodium des nerfs : le potentiel d'action ne peut plus naître ni se propager, le message de douleur n'arrive pas au cerveau.
@@ -57,6 +61,8 @@ C'est une réponse en **« tout ou rien »** : soit le seuil est atteint et le p
 @figure: https://commons.wikimedia.org/wiki/Special:FilePath/Synapse_Illustration2_tweaked.svg | Une synapse chimique : le neurotransmetteur est libéré dans la fente synaptique et se fixe sur les récepteurs de la cellule suivante (légendes en anglais). | Nrets, CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Synapse_Illustration2_tweaked.svg
 
 À la **{{synapse::Zone de communication entre un neurone et une autre cellule (neurone, muscle, glande), le plus souvent par l'intermédiaire d'un messager chimique.}}**, le signal électrique devient chimique : le potentiel d'action provoque la libération d'un **{{neurotransmetteur::Messager chimique libéré par un neurone au niveau de la synapse, qui agit sur les récepteurs de la cellule suivante.}}** dans la fente synaptique. Il se fixe sur les **récepteurs** de la cellule suivante, puis il est dégradé ou recapturé. La synapse est la **cible de très nombreux médicaments** (et drogues).
+
+@animation: synapse | Du signal électrique au signal chimique, et ce que change un antidépresseur ISRS.
 
 | Neurotransmetteur | Rôles principaux | Lien avec les médicaments ou maladies |
 |---|---|---|

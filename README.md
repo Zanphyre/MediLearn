@@ -12,6 +12,7 @@ Application web (PWA) pour se construire une culture générale médicale solide
 - **Physiopathologie** pour chaque appareil (HTA, asthme, insuffisance rénale, AVC, diabète, arthrose…), avec ses propres cartes, QCM et cas.
 - **Flashcards en répétition espacée avec FSRS** (l'algorithme récent d'Anki), rétention cible réglable (85/90/95 %), progression SM-2 migrée automatiquement.
 - **Révisions mélangées** : cartes de plusieurs modules entrelacées (jamais deux du même module d'affilée), modules au choix, ou révision bloc par bloc.
+- **16 animations pédagogiques** (cycle cardiaque, ECG, hémostase, ventilation, échanges gazeux, asthme, néphron, potentiel d'action, myéline, synapse, péristaltisme, glycémie, thermorégulation, pharmacocinétique, pompe Na⁺/K⁺, sarcomère) : lecture étape par étape, curseur, vitesse, comparaison normal / maladie / médicament, et deux questions de vérification à la fin. Elles respectent le réglage « réduire les animations » du système.
 - **Schémas à compléter** (légendes masquées, en liste ou de mémoire) et **flux à remettre dans l'ordre** (circulation, trajet de l'urine, potentiel d'action…).
 - **QCM** au format EDN (plusieurs réponses justes possibles) et **cas cliniques** en dossiers progressifs.
 - **Tableau de bord** : cartes à réviser, série de jours, activité sur 30 jours, progression par module.
@@ -35,7 +36,8 @@ Chaque module est un dossier `content/modules/<id>/` avec deux fichiers :
   - `{{terme::définition}}` : terme survolable, ajouté au glossaire ;
   - `> [!retenir] Titre` (ou `clinique`, `attention`, `etymo`, `note`) : encadré ;
   - `@figure: URL | légende | crédit (auteur, licence) | lien source` : image ;
-  - `@schema: fichier.svg | légende` : schéma interactif de `assets/schemas/` (les éléments portant `data-title` et `data-info` sont cliquables).
+  - `@schema: fichier.svg | légende` : schéma interactif de `assets/schemas/` (les éléments portant `data-title` et `data-info` sont cliquables) ;
+  - `@animation: id | légende` : animation de `js/anim/defs/<id>.js`.
 - `exercices.json` : `flashcards` (`id`, `q`, `a`), `qcm` (`id`, `q`, `options`, `answer` = indices des bonnes réponses, `explication`) et `cas` (`id`, `titre`, `contexte`, `etapes`, `conclusion`).
 
 Deux fichiers optionnels ajoutent l'onglet physiopathologie : `physiopathologie.md` (même syntaxe) et `physiopathologie.json` (même format qu'`exercices.json`, ids distincts : `p1`, `pq1`, `pc1`…).
@@ -46,6 +48,10 @@ Les exercices de schémas et de flux sont déclarés dans `content/schemas.json`
 
 > Ne pas changer l'`id` d'une carte existante : la progression y est rattachée.
 
+### Ajouter une animation
+
+Créer `js/anim/defs/<id>.js` qui exporte une définition (titre, `viewBox`, `steps` avec leur instant de début, `duree`, `build(svg, ctx)` qui dessine et renvoie une fonction `update(t)`, `quiz`, et éventuellement des `variants`). `update(t)` doit dépendre uniquement du temps `t`, pour que le curseur, le retour en arrière et le mode « mouvement réduit » fonctionnent. Puis l'ajouter à `js/anim/registry.js` et à la liste `CORE` de `sw.js` (hors ligne).
+
 ## Architecture
 
 ```
@@ -55,6 +61,7 @@ js/store.js     stockage de la progression (adapter local, prêt pour une synchr
 js/srs.js       algorithme de répétition espacée (FSRS-4.5)
 js/markdown.js  rendu Markdown + extensions
 js/content.js   chargement du contenu
+js/anim/        animations : engine.js (lecteur, outils de dessin), registry.js (liste), defs/ (une animation par fichier)
 content/        leçons et exercices
 assets/schemas/ schémas SVG interactifs
 ```

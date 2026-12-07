@@ -63,6 +63,8 @@ Le glucose est le carburant principal des cellules, et le **seul** que le cervea
 - Le **{{glucagon::Hormone produite par les cellules alpha du pancréas quand la glycémie baisse. Elle fait libérer par le foie le glucose stocké.}}**, produit par les cellules **alpha** quand la glycémie baisse (entre les repas, à jeun), fait libérer le glucose stocké dans le **foie**.
 - D'autres hormones **augmentent** aussi la glycémie : adrénaline, cortisol, hormone de croissance.
 
+@animation: glycemie | La glycémie autour d'un repas, avec l'insuline et le glucagon. Compare avec un diabète de type 1 ou de type 2.
+
 ## Le diabète
 
 Le **{{diabète::Maladie caractérisée par une glycémie trop élevée de façon chronique (≥ 1,26 g/L à jeun à deux reprises), due à un manque d'insuline ou à une mauvaise action de l'insuline.}}** est défini par une glycémie à jeun **≥ 1,26 g/L** à deux reprises (ou ≥ 2 g/L à n'importe quel moment avec des symptômes). Il concerne environ 4 millions de personnes en France.

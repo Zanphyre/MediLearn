@@ -72,6 +72,8 @@ Quelques muscles à connaître : **deltoïde** (épaule), **pectoraux**, **bicep
 3. il déclenche la libération de **calcium** stocké dans la cellule (réticulum sarcoplasmique) ;
 4. le calcium permet aux filaments d'**actine** et de **myosine** de s'accrocher et de glisser les uns sur les autres : le muscle **se raccourcit**. Ce glissement consomme de l'**ATP**.
 
+@animation: sarcomere | Le glissement des filaments d'actine et de myosine, cycle après cycle.
+
 > [!clinique] La myasthénie et le curare
 > Dans la **myasthénie**, une maladie auto-immune, des anticorps bloquent les récepteurs de l'acétylcholine du muscle : faiblesse musculaire qui s'aggrave à l'effort. Le **curare** des flèches amazoniennes bloque ces mêmes récepteurs. Des dérivés du curare sont utilisés en **anesthésie** pour relâcher les muscles pendant une opération.
 

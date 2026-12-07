@@ -39,6 +39,8 @@ Les gaz passent par **diffusion** : du côté où ils sont le plus concentrés (
 - L'**O₂** passe de l'alvéole (riche en O₂) vers le sang (pauvre en O₂).
 - Le **CO₂** passe du sang (riche en CO₂) vers l'alvéole, puis il est expiré.
 
+@animation: echanges-gazeux | La diffusion de l'O₂ et du CO₂ le long d'un capillaire, au repos, à l'effort, et quand la membrane est épaissie.
+
 Les alvéoles sont tapissées d'une substance, le **{{surfactant::Substance produite par certaines cellules des alvéoles qui diminue la tension de surface et empêche les alvéoles de s'affaisser à l'expiration.}}**, qui les empêche de s'affaisser. Les grands prématurés en manquent, d'où leurs difficultés respiratoires.
 
 ## La mécanique ventilatoire
@@ -47,6 +49,8 @@ L'air entre et sort grâce à des variations de volume du thorax :
 
 - **Inspiration (active)** : le **{{diaphragme::Muscle en forme de dôme qui sépare le thorax de l'abdomen. C'est le principal muscle de l'inspiration : il s'abaisse en se contractant.}}** se contracte et s'abaisse, les muscles intercostaux soulèvent les côtes. Le thorax s'agrandit, la pression dans les poumons baisse, l'air entre.
 - **Expiration (passive au repos)** : les muscles se relâchent, les poumons, élastiques, reviennent à leur volume : l'air sort.
+
+@animation: ventilation | Le diaphragme, la pression dans les alvéoles et le volume d'air, en respiration calme puis forcée.
 
 Volumes utiles : à chaque respiration calme, on mobilise environ **0,5 L** (le **volume courant**). La **capacité vitale** (le maximum qu'on peut expirer après une inspiration maximale) est de 4 à 5 L chez l'adulte. On les mesure par la **spirométrie** (EFR, explorations fonctionnelles respiratoires), qui mesure aussi le **VEMS** (volume expiré maximal en une seconde), effondré quand les bronches sont rétrécies.
 

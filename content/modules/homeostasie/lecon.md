@@ -18,6 +18,8 @@ Toutes les régulations suivent le même schéma, comme un thermostat :
 
 Exemple : quand il fait chaud, des capteurs de la peau et du sang signalent la hausse de température à l'hypothalamus, qui déclenche la transpiration et la dilatation des vaisseaux de la peau. Quand la température redescend, ces réponses s'arrêtent.
 
+@animation: thermoregulation | La boucle de régulation de la température en action, au chaud, au froid, et pendant une fièvre.
+
 Il existe aussi quelques **rétrocontrôles positifs** (la réponse amplifie la variation), réservés à des événements qui doivent aller jusqu'au bout : les contractions de l'accouchement, la coagulation.
 
 ## Les compartiments liquidiens
@@ -79,6 +81,8 @@ On résume le trajet d'un médicament dans le corps par l'acronyme **ADME** :
 
 - La **{{biodisponibilité::Fraction de la dose d'un médicament qui atteint la circulation générale sous forme active. Elle vaut 100 % par voie intraveineuse.}}** est la fraction de la dose qui atteint la circulation générale (100 % en intraveineuse).
 - La **{{demi-vie::Temps nécessaire pour que la concentration d'un médicament dans le sang diminue de moitié. Elle détermine le rythme des prises.}}** est le temps nécessaire pour que la concentration dans le sang diminue de moitié. Elle détermine le nombre de prises par jour. On considère qu'un médicament est quasiment éliminé après environ 5 demi-vies.
+
+@animation: pharmacocinetique | La concentration d'un médicament dans le sang : un comprimé, une injection, des prises répétées.
 
 > [!clinique] Pourquoi adapter les doses ?
 > Si le **rein** fonctionne mal (insuffisance rénale, sujet âgé), les médicaments éliminés par le rein s'accumulent : il faut réduire la dose. De même pour le **foie**. Et certains médicaments accélèrent ou ralentissent les enzymes du foie, ce qui modifie l'effet des autres : ce sont les **interactions médicamenteuses**.

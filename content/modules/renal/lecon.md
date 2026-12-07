@@ -23,6 +23,8 @@ Chaque rein contient environ **un million de {{néphrons::Unités fonctionnelles
 
 @schema: nephron.svg | Le néphron simplifié : où agit chaque segment, et chaque diurétique. Clique sur chaque segment.
 
+@animation: nephron | Suis l'eau, le sel, le glucose et les déchets le long du néphron (et compare avec un diabète ou un diurétique).
+
 ### 1. La filtration glomérulaire
 
 Le sang arrive dans le **{{glomérule::Pelote de capillaires à l'entrée du néphron, où le plasma est filtré.}}**, une pelote de capillaires entourée d'une capsule (de Bowman). La pression pousse l'eau et les petites molécules (sel, glucose, urée, créatinine) à travers le filtre. Les **cellules du sang** et les **grosses protéines** (albumine) restent dans le sang. Le liquide filtré s'appelle l'**urine primitive**.

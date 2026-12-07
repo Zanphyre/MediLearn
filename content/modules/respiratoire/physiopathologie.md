@@ -25,6 +25,8 @@ Le diamètre des bronches diminue : l'air sort difficilement, d'où les **siffle
 > - L'**inflammation** est traitée par les **corticoïdes inhalés** : c'est elle qui entretient la maladie, d'où l'importance du traitement de fond.
 > - Dans les asthmes sévères, des **biothérapies** (anticorps) ciblent précisément certaines molécules de l'inflammation allergique.
 
+@animation: asthme | Une bronche pendant une crise d'asthme, puis sous salbutamol et sous corticoïde inhalé.
+
 ## La BPCO
 
 La **fumée de tabac** (dans plus de 80 % des cas en France) provoque une inflammation chronique et durable de tout l'appareil respiratoire :
