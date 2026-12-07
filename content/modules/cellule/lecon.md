@@ -40,6 +40,8 @@ La membrane est **semi-perméable** : elle laisse passer certaines substances et
 > [!retenir] Le sodium dehors, le potassium dedans
 > Grâce à la pompe Na⁺/K⁺, il y a beaucoup de **sodium (Na⁺) à l'extérieur** des cellules et beaucoup de **potassium (K⁺) à l'intérieur**. Cette différence est à la base de l'activité électrique des nerfs et du cœur. Tu la retrouveras partout.
 
+@animation: pompe-na-k | Un cycle de la pompe sodium-potassium, ion par ion.
+
 L'**{{osmose::Passage de l'eau à travers une membrane semi-perméable, du milieu le moins concentré vers le milieu le plus concentré en particules.}}** est le passage de l'eau à travers la membrane, vers le côté le plus concentré en particules. Un globule rouge plongé dans de l'eau pure gonfle et éclate ; dans de l'eau très salée, il se ratatine. D'où l'usage en perfusion de **sérum physiologique** (NaCl à 0,9 %), qui a la même concentration que le plasma.
 
 ## La division cellulaire

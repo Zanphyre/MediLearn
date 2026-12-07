@@ -191,3 +191,44 @@ a.card:hover { transform: translateY(-2px); border-color: var(--accent); }
 input[type="search"], input[type="number"] { font: inherit; padding: 8px 12px; border: 1px solid var(--border); border-radius: 9px; background: var(--panel); color: var(--text); }
 input[type="search"] { width: 100%; max-width: 420px; }
 .empty-state { text-align: center; color: var(--muted); padding: 40px 20px; }
+
+/* Animations pédagogiques */
+.figure.anim-figure { text-align: left; }
+.anim { outline: none; }
+.anim:focus-visible { box-shadow: 0 0 0 3px var(--accent-soft); border-radius: var(--radius); }
+.anim-variants { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 10px; }
+.anim-stage { background: var(--bg); border-radius: 10px; padding: 6px; }
+.anim-stage svg { display: block; width: 100%; height: auto; max-height: 520px; }
+.anim-caption { margin-top: 10px; padding: 10px 14px; background: var(--bg); border-radius: 8px; min-height: 5.2em; font-size: .94rem; }
+.anim-step { margin-bottom: 3px; }
+.anim-step .pill { margin-right: 6px; }
+.anim-text { color: var(--text); }
+.anim-controls { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+.anim-btn { border: 1px solid var(--border); background: var(--panel); color: var(--text); border-radius: 9px; min-width: 40px; height: 38px; font-size: 1rem; cursor: pointer; font-family: inherit; }
+.anim-btn:hover { border-color: var(--accent); }
+.anim-btn.play { background: var(--accent); border-color: var(--accent); color: #fff; min-width: 52px; }
+@media (prefers-color-scheme: dark) { .anim-btn.play { color: #062420; } }
+.anim-btn.speed { font-size: .85rem; min-width: 48px; }
+.anim-track { position: relative; flex: 1; height: 38px; display: flex; align-items: center; }
+.anim-track input[type=range] { width: 100%; accent-color: var(--accent); margin: 0; position: relative; z-index: 1; }
+.anim-ticks { position: absolute; left: 8px; right: 8px; top: 0; bottom: 0; pointer-events: none; }
+.anim-tick { position: absolute; top: 2px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; border: 2px solid var(--muted); background: var(--panel); padding: 0; cursor: pointer; pointer-events: auto; z-index: 2; }
+.anim-tick.done { background: var(--accent); border-color: var(--accent); }
+.anim-options { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 10px; font-size: .85rem; color: var(--muted); }
+.anim-options label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.anim-options .anim-quiz-btn { margin-left: auto; font-size: .9rem; padding: 7px 14px; }
+.anim-reduced { font-style: italic; }
+.anim-quiz .question { margin: 14px 0 0; box-shadow: none; }
+.anim-svg-ink, .anim svg .ink { fill: var(--text); }
+.anim svg .muted { fill: var(--muted); }
+.anim svg .s-ink { stroke: var(--text); }
+.anim svg .s-muted { stroke: var(--muted); }
+.anim svg .panel { fill: var(--panel); }
+.anim svg .soft { fill: var(--bg); }
+.anim svg .s-border { stroke: var(--border); }
+.anim svg .s-panel { stroke: var(--panel); }
+.anim svg text { paint-order: stroke; }
+@media (max-width: 600px) {
+  .anim-btn { min-width: 34px; height: 34px; }
+  .anim-options .anim-quiz-btn { margin-left: 0; }
+}

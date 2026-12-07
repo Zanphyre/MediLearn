@@ -28,6 +28,8 @@ Dans une session de révision, les cartes des différents modules sont **mélang
 
 Une notion retenue à la fois sous forme verbale et visuelle est mieux mémorisée. D'où les nombreux schémas : **clique sur les éléments des schémas MediLearn** pour afficher leur explication, et clique sur les images pour les agrandir.
 
+Les mécanismes qui se déroulent dans le temps (un battement de cœur, un influx nerveux, la formation de l'urine…) sont aussi présentés en **animations** : avance étape par étape, prédis ce qui va se passer avant de lancer l'étape suivante, puis réponds aux deux questions de vérification à la fin.
+
 ## 5. Comprendre avant de mémoriser (élaboration)
 
 Pour chaque fait, demande-toi « **pourquoi ?** » et « **à quoi c'est relié ?** ». Par exemple : pourquoi un diurétique fait-il baisser la tension ? Les leçons relient toujours anatomie → physiologie → médicament, et les cas cliniques mettent tout ensemble.

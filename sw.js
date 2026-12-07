@@ -1,8 +1,10 @@
 // Service worker : l'app et le contenu restent disponibles hors ligne.
 // Stratégie « réseau d'abord » : on récupère toujours la dernière version du contenu,
 // et on retombe sur le cache sans connexion.
-const CACHE = 'medilearn-v2';
+const CACHE = 'medilearn-v3';
 const CORE = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/store.js', 'js/srs.js', 'js/markdown.js', 'js/content.js',
+  'js/anim/engine.js', 'js/anim/registry.js',
+  'js/anim/defs/asthme.js', 'js/anim/defs/conduction-ecg.js', 'js/anim/defs/cycle-cardiaque.js', 'js/anim/defs/echanges-gazeux.js', 'js/anim/defs/glycemie.js', 'js/anim/defs/hemostase.js', 'js/anim/defs/nephron.js', 'js/anim/defs/peristaltisme.js', 'js/anim/defs/pharmacocinetique.js', 'js/anim/defs/pompe-na-k.js', 'js/anim/defs/potentiel-action.js', 'js/anim/defs/propagation.js', 'js/anim/defs/sarcomere.js', 'js/anim/defs/synapse.js', 'js/anim/defs/thermoregulation.js', 'js/anim/defs/ventilation.js',
   'content/index.json', 'content/methode.md', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {

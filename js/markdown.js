@@ -3,6 +3,7 @@
 //   > [!retenir] Titre  /  [!clinique]  /  [!attention]  /  [!etymo]  /  [!note]
 //   @figure: url | légende | crédit (auteur, licence) | lien source
 //   @schema: fichier.svg | légende            -> schéma SVG interactif (assets/schemas)
+//   @animation: id | légende                  -> animation pédagogique (js/anim/defs/id.js)
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -60,6 +61,13 @@ export function render(md, headings = []) {
       i++; continue;
     }
 
+    if (line.startsWith('@animation:')) {
+      const [id, caption = ''] = line.slice(11).split('|').map((x) => x.trim());
+      html += `<figure class="figure anim-figure" data-anim="${esc(id)}"><div class="anim-mount">Chargement de l'animation…</div>` +
+        `<figcaption>🎬 ${inline(caption)}<span class="credit">Animation MediLearn</span></figcaption></figure>`;
+      i++; continue;
+    }
+
     if (line.startsWith('>')) {
       const block = [];
       while (i < lines.length && lines[i].startsWith('>')) { block.push(lines[i].replace(/^>\s?/, '')); i++; }
@@ -97,7 +105,7 @@ export function render(md, headings = []) {
     }
 
     const para = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|>|\||@figure:|@schema:|\s*([-*]|\d+\.)\s+)/.test(lines[i])) { para.push(lines[i]); i++; }
+    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|>|\||@figure:|@schema:|@animation:|\s*([-*]|\d+\.)\s+)/.test(lines[i])) { para.push(lines[i]); i++; }
     html += `<p>${inline(para.join(' '))}</p>`;
   }
   return html;

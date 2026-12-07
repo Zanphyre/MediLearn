@@ -21,6 +21,8 @@ L'appareil digestif transforme les aliments en petites molécules que le sang pe
 
 Le **{{duodénum::Première partie de l'intestin grêle (environ 25 cm), juste après l'estomac, où arrivent la bile et le suc pancréatique.}}**, première partie de l'intestin grêle, reçoit la **bile** (du foie) et le **suc pancréatique** (du pancréas).
 
+@animation: peristaltisme | La descente du bol alimentaire dans l'œsophage, la manométrie, et le reflux quand le sphincter se ferme mal.
+
 @figure: https://commons.wikimedia.org/wiki/Special:FilePath/Gray1034.png | Vue de face des viscères du thorax et de l'abdomen, planche du Gray's Anatomy (1918). | Henry Vandyke Carter, domaine public | https://commons.wikimedia.org/wiki/File:Gray1034.png
 
 ## La paroi digestive et l'absorption

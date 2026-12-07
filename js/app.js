@@ -2,6 +2,8 @@ import * as store from './store.js';
 import * as srs from './srs.js';
 import { render, inline, extractTerms } from './markdown.js';
 import { getIndex, getModule, getAllModules, getSchema, getSchemas } from './content.js';
+import { ANIMATIONS, loadAnimation } from './anim/registry.js';
+import { mount as mountAnimation } from './anim/engine.js';
 
 const app = document.getElementById('app');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -20,6 +22,8 @@ const routes = [
   [/^\/schemas$/, viewSchemaList, 'schemas'],
   [/^\/schemas\/([\w.-]+\.svg)$/, viewSchemaExercise, 'schemas'],
   [/^\/flux\/([\w-]+)$/, viewFlux, 'schemas'],
+  [/^\/animations$/, viewAnimationList, 'animations'],
+  [/^\/animations\/([\w-]+)$/, viewAnimation, 'animations'],
   [/^\/glossaire$/, viewGlossaire, 'glossaire'],
   [/^\/methode$/, viewMethode, 'methode'],
   [/^\/reglages$/, viewReglages, 'reglages'],
@@ -220,6 +224,10 @@ function enhance(root) {
     lb.addEventListener('click', () => lb.remove());
     document.body.appendChild(lb);
   }));
+  root.querySelectorAll('.figure.anim-figure').forEach(async (fig) => {
+    const box = fig.querySelector('.anim-mount');
+    try { mountAnimation(box, await loadAnimation(fig.dataset.anim)); } catch (e) { console.warn(e); box.textContent = 'Animation indisponible.'; }
+  });
   root.querySelectorAll('.figure.schema').forEach(async (fig) => {
     try {
       fig.querySelector('.schema-svg').innerHTML = await getSchema(fig.dataset.schema);
@@ -653,6 +661,43 @@ async function viewFlux(id) {
     app.querySelector('#retry')?.addEventListener('click', () => viewFlux(id));
   };
   draw();
+}
+
+/* ---------------- Animations ---------------- */
+async function viewAnimationList() {
+  const mods = await getAllModules();
+  const byId = Object.fromEntries(mods.map((m) => [m.id, m]));
+  const d = store.get();
+  const status = (id) => { const a = d.animations?.[id]; if (!a) return 'pas encore vue'; return a.best != null ? `vue · quiz ${a.best} %` : 'vue'; };
+  const order = mods.map((m) => m.id);
+  const groups = order.map((mid) => [mid, ANIMATIONS.filter((a) => a.module === mid)]).filter(([, l]) => l.length);
+  app.innerHTML = `
+    <h1>🎬 Animations</h1>
+    <p class="subtitle">Les mécanismes les plus importants, en mouvement. Chaque animation se regarde étape par étape (lecture, pause, curseur), parfois en comparant la situation normale à une maladie ou à l'effet d'un médicament, puis se termine par une question pour vérifier que tu as compris. Tu les retrouves aussi dans les leçons.</p>
+    ${groups.map(([mid, list]) => `
+      <h2>${byId[mid].emoji} ${esc(byId[mid].title)}</h2>
+      <div class="grid wide">${list.map((a) => `
+        <a class="card module-card" href="#/animations/${a.id}"><h3>${esc(a.titre)}</h3><div class="meta">${status(a.id)}</div></a>`).join('')}</div>`).join('')}`;
+}
+
+async function viewAnimation(id) {
+  const meta = ANIMATIONS.find((a) => a.id === id);
+  if (!meta) { app.innerHTML = '<h1>Animation introuvable</h1><p><a href="#/animations">Toutes les animations</a></p>'; return; }
+  const mod = (await getIndex()).modules.find((m) => m.id === meta.module);
+  const k = ANIMATIONS.indexOf(meta);
+  const prev = ANIMATIONS[k - 1]; const next = ANIMATIONS[k + 1];
+  app.innerHTML = `
+    <div class="breadcrumb"><a href="#/animations">Animations</a> › ${esc(meta.titre)}</div>
+    <h1>🎬 ${esc(meta.titre)}</h1>
+    <p class="subtitle">${mod ? `${mod.emoji} ${esc(mod.title)} · ` : ''}Appuie sur ▶ (ou la barre d'espace). Les flèches ← → passent d'une étape à l'autre.</p>
+    <div class="figure anim-figure"><div id="animBox"></div></div>
+    <div class="actions">
+      ${mod ? `<a class="btn" href="#/module/${mod.id}">📘 Revoir la leçon</a>` : ''}
+      ${prev ? `<a class="btn" href="#/animations/${prev.id}">← ${esc(prev.titre)}</a>` : ''}
+      ${next ? `<a class="btn" href="#/animations/${next.id}">${esc(next.titre)} →</a>` : ''}
+    </div>`;
+  mountAnimation(document.getElementById('animBox'), await loadAnimation(id));
+  document.getElementById('animBox').focus({ preventScroll: true });
 }
 
 /* ---------------- Glossaire ---------------- */
