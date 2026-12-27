@@ -20,6 +20,8 @@ Maladie inflammatoire chronique qui touche environ **2 à 3 %** de la population
 
 Localisations typiques : **coudes, genoux, cuir chevelu**, bas du dos. Il n'est **pas contagieux**. Il peut toucher les articulations (**rhumatisme psoriasique**) et s'associe à un risque cardiovasculaire accru : on ne traite pas que la peau.
 
+@figure: https://commons.wikimedia.org/wiki/Special:FilePath/Psoriasis_on_back.jpg | Psoriasis du dos et des coudes : de nombreuses plaques rouges aux bords nets. | Marnanel, CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Psoriasis_on_back.jpg
+
 Traitement par étapes : dermocorticoïdes et dérivés de la vitamine D en crème, puis **photothérapie** ou **méthotrexate**, puis **biothérapies** ciblant justement TNF, IL-17 ou IL-23.
 
 > [!retenir] Eczéma ou psoriasis ?
@@ -74,6 +76,10 @@ Des **papules** rouges ou rosées, gonflées, qui démangent comme des piqûres 
 | Aspect | Petite « **perle** » translucide, visage | Lésion croûteuse qui saigne et ne guérit pas | Tache foncée qui **change** |
 | Métastases | Exceptionnelles | Possibles | **Fréquentes si l'on tarde** |
 | Soleil en cause | Toute la vie et coups de soleil | Dose **cumulée** | Coups de soleil, surtout dans l'**enfance** |
+
+@figure: https://commons.wikimedia.org/wiki/Special:FilePath/Basal_cell_carcinoma.jpg | Carcinome basocellulaire : relief rosé et brillant, parcouru de petits vaisseaux. | John Hendrix, domaine public | https://commons.wikimedia.org/wiki/File:Basal_cell_carcinoma.jpg
+
+@figure: https://commons.wikimedia.org/wiki/Special:FilePath/Melanoma.jpg?width=800 | Mélanome : forme asymétrique, bords irréguliers, plusieurs couleurs. | auteur inconnu, domaine public | https://commons.wikimedia.org/wiki/File:Melanoma.jpg
 
 La **kératose actinique**, petite plaque rugueuse des zones exposées, peut précéder un carcinome épidermoïde.
 
