@@ -1,0 +1,56 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "le-trajet-des-aliments", "q": "Pourquoi l'intestin grêle est-il si **long** et si plissé ?", "a": "C'est là que se fait presque toute l'**absorption**. La longueur, les plis, les **villosités** et les microvillosités multiplient la **surface** de contact (plusieurs dizaines de m²) et laissent du **temps** aux nutriments pour passer dans le sang.",
+      "points": [
+        { "t": "C'est le lieu de l'absorption", "k": ["absor","passe dans le sang","nutriment"] },
+        { "t": "Plis et villosités augmentent la surface", "k": ["surface","villosite"] },
+        { "t": "La longueur laisse du temps", "k": ["temps","long"] }
+      ] },
+    { "id": "w2", "section": "la-paroi-digestive-et-l-absorption", "q": "Pourquoi le sang de l'intestin passe-t-il par le **foie** avant de rejoindre le reste du corps ?", "a": "Il est chargé de ce qu'on vient de manger. Par la **veine porte**, le foie peut d'abord **stocker** le glucose, transformer les nutriments et **neutraliser** des substances toxiques. Cela évite de grandes variations dans le sang général.",
+      "points": [
+        { "t": "La veine porte mène au foie", "k": ["veine porte","porte"] },
+        { "t": "Le foie stocke et transforme les nutriments", "k": ["stock","transform","glycogene"] },
+        { "t": "Il neutralise les substances toxiques", "k": ["detox","toxi","neutralis","filtr"] }
+      ] },
+    { "id": "w3", "section": "le-foie-l-usine-du-corps", "q": "Pourquoi une maladie grave du foie peut-elle faire **saigner** facilement ?", "a": "Le foie fabrique la plupart des **facteurs de la coagulation**. S'il est très abîmé, comme dans une **cirrhose**, il en produit moins : le sang **coagule mal** et les saignements durent plus longtemps.",
+      "points": [
+        { "t": "Le foie fabrique les facteurs de coagulation", "k": ["coagul","facteur"] },
+        { "t": "Un foie abîmé en produit moins", "k": ["moins","manque","abime","cirrhose"] }
+      ] },
+    { "id": "w4", "section": "l-estomac-et-l-acidite", "q": "Pourquoi l'estomac **ne se digère-t-il pas** lui-même ?", "a": "Sa muqueuse est couverte d'une couche de **mucus** et de **bicarbonates** qui la protège de l'acide. Les **prostaglandines** entretiennent cette protection. Quand elle s'affaiblit, l'acide attaque la paroi : c'est l'**ulcère**.",
+      "points": [
+        { "t": "Une couche de mucus protège la paroi", "k": ["mucus","couche"] },
+        { "t": "Les bicarbonates neutralisent l'acide", "k": ["bicarbonate","neutralis"] },
+        { "t": "Les prostaglandines entretiennent cette protection", "k": ["prostaglandine"] }
+      ] },
+    { "id": "w5", "section": "l-estomac-et-l-acidite", "q": "Pourquoi l'**ibuprofène** peut-il donner un ulcère, alors qu'il soulage la douleur ailleurs ?", "a": "Il bloque la fabrication des **prostaglandines** dans tout le corps. Celles de l'inflammation baissent, donc la douleur aussi. Mais celles qui **protègent l'estomac** baissent également : la muqueuse devient vulnérable à l'**acide**.",
+      "points": [
+        { "t": "Il bloque les prostaglandines partout", "k": ["prostaglandine","cox"] },
+        { "t": "Certaines provoquent douleur et inflammation", "k": ["douleur","inflamm"] },
+        { "t": "D'autres protègent l'estomac", "k": ["proteg","mucus","protection"] }
+      ] },
+    { "id": "w6", "section": "les-grandes-maladies-digestives", "q": "Pourquoi une gastro-entérite est-elle plus dangereuse chez le **nourrisson** ?", "a": "Diarrhée et vomissements font perdre beaucoup d'**eau et de sels**. Le corps du nourrisson est petit et contient proportionnellement plus d'eau, qu'il renouvelle vite : il se **déshydrate** en quelques heures, et il ne peut pas demander à boire. D'où le **soluté de réhydratation**.",
+      "points": [
+        { "t": "On perd de l'eau et des sels", "k": ["eau","sel","perd"] },
+        { "t": "Le nourrisson se déshydrate vite", "k": ["deshydrat","vite","rapid"] },
+        { "t": "Il a peu de réserves ou ne peut pas demander à boire", "k": ["reserve","petit","demander","boire"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "Le voyage d'un sandwich", "consigne": "Raconte ce qui arrive à un sandwich, de la bouche jusqu'au côlon, en disant où passent le pain, le jambon et le beurre.", "a": "Dans la bouche, on mâche et la salive commence à couper l'amidon du pain. L'œsophage pousse le tout jusqu'à l'estomac, où l'acide et la pepsine commencent à digérer les protéines du jambon. Dans le duodénum arrivent la bile, qui disperse le gras du beurre, et le suc pancréatique, dont les enzymes finissent la digestion. Il reste du glucose, des acides aminés et des acides gras, absorbés par l'intestin grêle. Le côlon récupère l'eau et forme les selles avec le reste.",
+      "points": [
+        { "t": "Bouche : mastication, début de digestion de l'amidon", "k": ["bouche","salive","amylase"] },
+        { "t": "Estomac : acide, début de digestion des protéines", "k": ["estomac","acide","pepsine"] },
+        { "t": "Duodénum : bile et suc pancréatique", "k": ["bile","pancrea","duodenum"] },
+        { "t": "Intestin grêle : absorption", "k": ["absor","grele"] },
+        { "t": "Côlon : eau et selles", "k": ["colon","gros intestin","selles"] }
+      ] },
+    { "id": "e2", "sujet": "Le foie, une usine", "consigne": "Explique à un enfant de 12 ans à quoi sert le foie, avec au moins trois rôles différents.", "a": "Le foie est une usine placée à l'entrée du corps, juste après l'intestin. Il a un entrepôt : il garde du sucre en réserve et le rend entre les repas. Il a un atelier : il fabrique des protéines du sang, dont celles qui arrêtent les saignements, et la bile, qui aide à digérer le gras. Et il a un centre de tri : il transforme les médicaments, l'alcool et les déchets pour qu'on puisse les éliminer. Quand il est malade, la peau peut devenir jaune, car un déchet, la bilirubine, s'accumule.",
+      "points": [
+        { "t": "Il stocke et libère le sucre", "k": ["sucre","glucose","glycogene","stock","reserve"] },
+        { "t": "Il fabrique des protéines (coagulation, albumine)", "k": ["protein","coagul","albumine","fabri"] },
+        { "t": "Il produit la bile", "k": ["bile","gras","graisse"] },
+        { "t": "Il détoxifie (médicaments, alcool)", "k": ["detox","medicament","alcool","toxi","dechet"] }
+      ] }
+  ]
+}

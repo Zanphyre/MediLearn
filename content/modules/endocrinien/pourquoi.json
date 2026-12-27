@@ -1,0 +1,57 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "l-axe-hypothalamo-hypophysaire", "q": "Pourquoi la **TSH monte-t-elle** quand la thyroïde ne produit pas assez ?", "a": "Normalement, les hormones **T3 et T4 freinent** l'hypophyse. Quand elles manquent, ce **frein disparaît** : l'hypophyse sécrète davantage de TSH pour tenter de **stimuler** la thyroïde. C'est le rétrocontrôle négatif.",
+      "points": [
+        { "t": "T3 et T4 freinent normalement l'hypophyse", "k": ["frein","retrocontrole"] },
+        { "t": "Ce frein disparaît quand elles manquent", "k": ["manque","disparait","moins","leve"] },
+        { "t": "L'hypophyse stimule davantage la thyroïde", "k": ["stimul","hypophyse","davantage","crie"] }
+      ] },
+    { "id": "w2", "section": "les-surrenales-et-le-stress", "q": "Pourquoi n'arrête-t-on **jamais brutalement** un long traitement par corticoïdes ?", "a": "Le corps détecte le corticoïde comme du cortisol : par **rétrocontrôle**, l'hypophyse ne stimule plus les **surrénales**, qui se mettent **au repos**. À l'arrêt brutal, elles ne reprennent pas tout de suite : on se retrouve **sans cortisol**, ce qui peut être grave. On baisse donc progressivement.",
+      "points": [
+        { "t": "Le rétrocontrôle met les surrénales au repos", "k": ["repos","retrocontrole","endorm","frein"] },
+        { "t": "Elles mettent du temps à repartir", "k": ["temps","reveil","repart","reprend"] },
+        { "t": "Le manque brutal de cortisol est dangereux", "k": ["cortisol+manque","sans cortisol","plus de cortisol","insuffisance","manque"] }
+      ] },
+    { "id": "w3", "section": "la-regulation-de-la-glycemie", "q": "Pourquoi peut-on rester plusieurs heures sans manger sans être en **hypoglycémie** ?", "a": "Quand la glycémie baisse, le pancréas libère du **glucagon**. Le **foie** dégrade alors ses réserves de **glycogène** et rend du glucose au sang (il peut aussi en fabriquer). Adrénaline et cortisol aident également.",
+      "points": [
+        { "t": "Le pancréas libère du glucagon", "k": ["glucagon"] },
+        { "t": "Le foie a des réserves de glycogène", "k": ["glycogene","reserve","stock"] },
+        { "t": "Le foie libère du glucose dans le sang", "k": ["foie"] }
+      ] },
+    { "id": "w4", "section": "le-diabete", "q": "Pourquoi l'insuline est-elle **indispensable** dans le diabète de type 1, mais pas toujours dans le type 2 ?", "a": "Dans le type 1, les cellules bêta sont **détruites** par une réaction auto-immune : il n'y a **plus d'insuline**, il faut la remplacer. Dans le type 2, le pancréas en produit encore, mais les cellules y **répondent mal** : on peut d'abord améliorer cette réponse (activité physique, metformine).",
+      "points": [
+        { "t": "Type 1 : cellules bêta détruites, plus d'insuline", "k": ["detrui","auto immun","plus d insuline","beta"] },
+        { "t": "Type 2 : résistance à l'insuline", "k": ["resist","repond","sensib"] },
+        { "t": "Dans le type 2, on peut d'abord agir autrement", "k": ["metformine","activite","poids","regime","hygiene","encore"] }
+      ] },
+    { "id": "w5", "section": "le-diabete", "q": "Pourquoi l'**HbA1c** renseigne-t-elle mieux qu'une glycémie sur l'équilibre d'un diabète ?", "a": "Une glycémie est une **photo** à un instant donné. Le glucose se fixe sur l'**hémoglobine** des globules rouges, qui vivent environ **trois mois** : la part d'hémoglobine « sucrée » reflète donc la glycémie **moyenne** de cette période.",
+      "points": [
+        { "t": "La glycémie n'est qu'un instant", "k": ["instant","moment","photo","ponctuel"] },
+        { "t": "Le glucose se fixe sur l'hémoglobine", "k": ["hemoglobine","globule"] },
+        { "t": "Elle reflète la moyenne des 3 derniers mois", "k": ["mois","moyenne"] }
+      ] },
+    { "id": "w6", "section": "les-medicaments-endocriniens-courants", "q": "Pourquoi la **metformine** seule ne provoque-t-elle pas d'hypoglycémie ?", "a": "Elle ne force pas le pancréas à **sécréter** de l'insuline. Elle **réduit la production de glucose par le foie** et améliore la **sensibilité** des cellules. Quand la glycémie est normale, l'insuline sécrétée par le corps reste basse. Les sulfamides, eux, poussent la sécrétion d'insuline.",
+      "points": [
+        { "t": "Elle ne stimule pas la sécrétion d'insuline", "k": ["secret","pancreas","stimul","force"] },
+        { "t": "Elle réduit la production de glucose par le foie", "k": ["foie"] },
+        { "t": "Elle améliore la sensibilité à l'insuline", "k": ["sensib","resist"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "La glycémie au fil d'une journée", "consigne": "Explique ce qui se passe dans ton sang entre le petit-déjeuner et le déjeuner, côté sucre.", "a": "Après le petit-déjeuner, le glucose passe dans le sang et la glycémie monte. Les cellules bêta du pancréas libèrent de l'insuline, qui agit comme une clé : le glucose entre dans les muscles et la graisse, et le foie en met en réserve sous forme de glycogène. La glycémie redescend vers 1 g/L. Quelques heures plus tard, sans manger, elle tend à baisser. Les cellules alpha libèrent alors du glucagon, qui demande au foie de rendre le glucose stocké. Le cerveau est ainsi approvisionné en permanence.",
+      "points": [
+        { "t": "La glycémie monte après le repas", "k": ["monte","augmente"] },
+        { "t": "L'insuline fait entrer et stocker le glucose", "k": ["insuline"] },
+        { "t": "Le foie stocke sous forme de glycogène", "k": ["glycogene","stock","foie"] },
+        { "t": "À jeun, le glucagon fait libérer le glucose", "k": ["glucagon"] },
+        { "t": "La glycémie reste autour de 1 g/L", "k": ["1 g","stable","normale","equilibre"] }
+      ] },
+    { "id": "e2", "sujet": "Hormones et rétrocontrôle", "consigne": "Explique comment le cerveau commande la thyroïde, et comment il sait quand s'arrêter.", "a": "C'est une chaîne de commandement. L'hypothalamus envoie la TRH à l'hypophyse, qui envoie la TSH à la thyroïde par le sang. La thyroïde libère alors T3 et T4, qui règlent la vitesse de fonctionnement du corps. Ces hormones reviennent aussi vers l'hypothalamus et l'hypophyse, et les freinent : quand il y en a assez, l'ordre diminue. C'est le rétrocontrôle négatif, comme un thermostat. C'est pour cela qu'une TSH élevée indique le plus souvent une thyroïde paresseuse.",
+      "points": [
+        { "t": "L'hypothalamus commande l'hypophyse (TRH)", "k": ["hypothalamus","trh"] },
+        { "t": "L'hypophyse commande la thyroïde (TSH)", "k": ["tsh","hypophyse"] },
+        { "t": "La thyroïde libère T3 et T4", "k": ["t3","t4"] },
+        { "t": "T3 et T4 freinent en retour", "k": ["frein","retrocontrole","retour"] }
+      ] }
+  ]
+}

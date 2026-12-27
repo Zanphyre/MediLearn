@@ -50,8 +50,9 @@ const byTime = (a, b) => a[0] - b[0] || a[1] - b[1];
 function complete(card) {
   const h = card.h || [];
   if (!h.length || h.length >= HISTORY_MAX) return false;
-  const again = h.filter((e) => e[1] === 0).length;
-  return h.length - again === card.reps && again - (h[0][1] === 0 ? 1 : 0) === card.lapses;
+  // On le vérifie en rejouant l'historique depuis zéro : il doit redonner les mêmes compteurs.
+  const replay = h.reduce((state, [at, grade]) => schedule(state, grade, at), null);
+  return replay.reps === card.reps && replay.lapses === card.lapses;
 }
 
 function latestCard(a, b) {

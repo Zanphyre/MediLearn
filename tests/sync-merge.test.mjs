@@ -67,3 +67,11 @@ test('effacement', () => {
   assert.equal(mergeEntry('log/x', 1, null, 'l'), null);
   assert.equal(mergeEntry('log/x', null, null, 'l'), 'l');
 });
+
+test('carte ratée plusieurs fois le même jour : les reprises ne comptent pas et la fusion reste exacte', () => {
+  const once = play(null, [at(1, 10), 0]); const mac = play(once, [at(1, 11), 0], [at(1, 12), 2]);
+  assert.equal(mac.lapses, once.lapses);
+  assert.equal(mac.stability, once.stability);
+  const tel = play(null, [at(4), 2]);
+  assert.deepEqual(mergeEntry('cards/x', null, mac, tel), play(null, [at(1, 10), 0], [at(1, 11), 0], [at(1, 12), 2], [at(4), 2]));
+});

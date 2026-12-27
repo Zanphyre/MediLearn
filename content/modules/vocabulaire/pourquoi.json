@@ -1,0 +1,49 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "pourquoi-un-langage-medical", "q": "Pourquoi découper un mot médical en commençant par la **fin** ?", "a": "Parce que le **suffixe** dit ce qui se passe (inflammation, douleur, ablation…). La **racine** précise ensuite l'organe, et le **préfixe** nuance (trop, pas assez, vite, lentement). On obtient ainsi l'idée principale tout de suite.",
+      "points": [
+        { "t": "Le suffixe dit ce qui se passe", "k": ["suffixe","se passe","inflammation"] },
+        { "t": "La racine indique l'organe", "k": ["racine","organe"] },
+        { "t": "Le préfixe précise ou nuance", "k": ["prefixe","nuance"] }
+      ] },
+    { "id": "w2", "section": "suffixes-essentiels", "q": "Pourquoi ne faut-il pas confondre **arthrite** et **arthrose** ?", "a": "**-ite** signale une **inflammation**, **-ose** une maladie non inflammatoire, dégénérative : ici l'**usure** du cartilage. Le mécanisme est différent, donc les douleurs et les traitements aussi.",
+      "points": [
+        { "t": "-ite signifie inflammation", "k": ["inflamm"] },
+        { "t": "-ose signifie usure, dégénérescence", "k": ["usure","degener","use"] },
+        { "t": "Mécanismes différents, donc traitements différents", "k": ["mecanisme","traitement","maladies differentes","soigne"] }
+      ] },
+    { "id": "w3", "section": "la-position-anatomique-de-reference", "q": "Pourquoi les anatomistes ont-ils besoin d'une **position de référence** ?", "a": "Parce que « devant », « dessus » ou « à côté » changent selon que le patient est debout, couché ou bras levé. En se rapportant toujours à la **même position** (debout, de face, paumes en avant), un terme garde le **même sens pour tout le monde**, sans ambiguïté.",
+      "points": [
+        { "t": "Le corps bouge, les mots de direction changeraient de sens", "k": ["bouge","couche","changer","change","varie","mouvement"] },
+        { "t": "Une position unique, la même pour tous", "k": ["meme position","meme pour tou","commun","universel","standard","unique"] },
+        { "t": "Cela supprime toute ambiguïté", "k": ["ambigu","confusion","erreur","se comprendre","sans doute possible"] }
+      ] },
+    { "id": "w4", "section": "les-termes-de-position", "q": "Pourquoi, sur une image vue de face, le cœur apparaît-il à **droite** de l'image ?", "a": "Parce que la gauche et la droite sont toujours celles **du patient**. Il est en **face de toi**, comme quelqu'un qui te regarde : sa gauche se trouve à ta droite. Le cœur, orienté à gauche chez le patient, est donc à droite de l'image.",
+      "points": [
+        { "t": "On parle toujours de la gauche du patient", "k": ["patient"] },
+        { "t": "Le patient est face à l'observateur", "k": ["face","regarde","miroir","inverse"] }
+      ] },
+    { "id": "w5", "section": "le-vocabulaire-de-la-consultation", "q": "Pourquoi distingue-t-on un **symptôme** d'un **signe clinique** ?", "a": "Le symptôme est ce que le patient **ressent** (subjectif) : il faut l'interroger pour le connaître. Le signe est ce que le médecin **constate** (objectif) en examinant. Les deux se complètent pour orienter le diagnostic, et l'un peut exister sans l'autre.",
+      "points": [
+        { "t": "Le symptôme est ressenti par le patient, subjectif", "k": ["ressent","subjectif","decrit"] },
+        { "t": "Le signe est constaté par le médecin, objectif", "k": ["constate","objectif","observe","mesure","examin"] },
+        { "t": "Les deux ensemble orientent le diagnostic", "k": ["diagnostic","complet"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "Décoder un mot médical inconnu", "consigne": "Explique à un ami, avec un exemple de ton choix, comment deviner le sens d'un mot médical qu'il n'a jamais vu.", "a": "Un mot médical est un assemblage de briques. On commence par la fin : dans « gastrite », -ite veut dire inflammation. Puis la racine : gastr- désigne l'estomac. Gastrite veut donc dire inflammation de l'estomac. Un préfixe peut ajouter une nuance : dans « tachycardie », tachy- veut dire rapide et card- le cœur, donc un cœur qui bat trop vite.",
+      "points": [
+        { "t": "Les mots sont faits de briques (préfixe, racine, suffixe)", "k": ["brique","morceau","racine","partie","lego"] },
+        { "t": "On commence par la fin, le suffixe", "k": ["fin","suffixe"] },
+        { "t": "La racine désigne l'organe", "k": ["organe","racine"] },
+        { "t": "Un exemple concret est décomposé", "k": ["ite","emie","algie","cardie","ectomie","scopie","exemple"] }
+      ] },
+    { "id": "e2", "sujet": "Se repérer sur le corps", "consigne": "Explique comment décrire sans ambiguïté l'emplacement d'une douleur sur le bras gauche d'un patient couché.", "a": "On imagine le patient dans la position de référence : debout, de face, paumes en avant, même s'il est couché. On indique le côté du patient (gauche), puis on utilise des couples de mots : proximal ou distal (près ou loin de l'épaule), antérieur ou postérieur (devant ou derrière), médial ou latéral (vers le milieu du corps ou vers l'extérieur).",
+      "points": [
+        { "t": "On se ramène à la position de référence", "k": ["reference","debout","paume","position anatomique"] },
+        { "t": "La gauche est celle du patient", "k": ["gauche du patient","sa gauche","cote du patient","patient"] },
+        { "t": "Proximal et distal : distance à la racine du membre", "k": ["proximal","distal"] },
+        { "t": "Antérieur, postérieur, médial, latéral", "k": ["anterieur","posterieur","medial","lateral"] }
+      ] }
+  ]
+}

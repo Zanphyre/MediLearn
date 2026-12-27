@@ -1,0 +1,57 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "organisation-generale", "q": "Pourquoi le stress donne-t-il à la fois le cœur rapide, la bouche sèche et les pupilles dilatées ?", "a": "Le stress active le **système sympathique**, qui prépare tout le corps au **combat ou à la fuite** en même temps : le cœur accélère, les pupilles se dilatent pour mieux voir, et ce qui n'est pas urgent, comme la **digestion** (dont la salive), est freiné.",
+      "points": [
+        { "t": "Le système sympathique est activé", "k": ["sympathique","adrenaline"] },
+        { "t": "Il prépare au combat ou à la fuite", "k": ["combat","fuite","danger","agir"] },
+        { "t": "Les fonctions non urgentes sont freinées", "k": ["digest","frein","salive","urgent"] }
+      ] },
+    { "id": "w2", "section": "le-neurone", "q": "Pourquoi la destruction de la **myéline** gêne-t-elle autant les mouvements et les sensations ?", "a": "La myéline **isole** l'axone et permet à l'influx d'aller **très vite**. Quand elle est détruite, comme dans la **sclérose en plaques**, les messages sont **ralentis** ou bloqués entre le cerveau et le corps.",
+      "points": [
+        { "t": "La myéline isole l'axone", "k": ["isol","gaine"] },
+        { "t": "Elle accélère l'influx", "k": ["vite","vitesse","acceler","rapid"] },
+        { "t": "Sans elle, le message est ralenti ou bloqué", "k": ["ralenti","bloqu","perdu","lent"] }
+      ] },
+    { "id": "w3", "section": "le-potentiel-d-action", "q": "Pourquoi un potentiel d'action ne peut-il pas coder la **force** d'une douleur par sa taille ?", "a": "C'est une réponse en **tout ou rien** : si le **seuil** est atteint, le signal est complet et a toujours la même taille. L'intensité est donc codée autrement, par la **fréquence** des potentiels d'action (et le nombre de fibres activées).",
+      "points": [
+        { "t": "Réponse en tout ou rien", "k": ["tout ou rien","toujours la meme","meme taille","identique"] },
+        { "t": "Il faut atteindre un seuil", "k": ["seuil","55"] },
+        { "t": "L'intensité est codée par la fréquence", "k": ["frequence","nombre","rythme"] }
+      ] },
+    { "id": "w4", "section": "la-synapse", "q": "Pourquoi la synapse est-elle la cible de tant de **médicaments** ?", "a": "Parce que le message y devient **chimique**. Une molécule peut donc imiter le neurotransmetteur, **bloquer son récepteur**, empêcher sa **recapture** ou sa dégradation. Le signal électrique le long de l'axone offre moins de prises.",
+      "points": [
+        { "t": "Le message y devient chimique", "k": ["chimi","neurotransmetteur","molecule"] },
+        { "t": "On peut imiter ou bloquer au niveau du récepteur", "k": ["recepteur","imit","bloqu"] },
+        { "t": "On peut agir sur la recapture ou la dégradation", "k": ["recaptur","degrad"] }
+      ] },
+    { "id": "w5", "section": "anatomie-de-l-encephale", "q": "Pourquoi un AVC de l'hémisphère **gauche** paralyse-t-il le côté **droit** ?", "a": "Les voies nerveuses qui commandent les mouvements **se croisent** entre le cerveau et la moelle. Chaque hémisphère commande donc la **moitié opposée** du corps. À gauche se trouvent aussi, en général, les aires du **langage**, d'où des troubles de la parole associés.",
+      "points": [
+        { "t": "Les voies nerveuses se croisent", "k": ["crois"] },
+        { "t": "Chaque hémisphère commande le côté opposé", "k": ["oppos","controlateral","autre cote","inverse"] }
+      ] },
+    { "id": "w6", "section": "les-medicaments-du-systeme-nerveux-courants", "q": "Pourquoi est-il dangereux d'associer **opioïdes**, benzodiazépines et alcool ?", "a": "Tous **dépriment le système nerveux central** par des mécanismes différents, et leurs effets **s'additionnent**. Les centres du tronc cérébral qui commandent la **respiration** peuvent s'endormir : risque d'arrêt respiratoire.",
+      "points": [
+        { "t": "Tous ralentissent le système nerveux central", "k": ["deprim","ralenti","endor","somnol"] },
+        { "t": "Leurs effets s'additionnent", "k": ["addition","cumul","renforc","ajout"] },
+        { "t": "Le risque est l'arrêt de la respiration", "k": ["respir"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "De la brûlure au cri", "consigne": "Explique le trajet du message quand tu touches une plaque brûlante, et pourquoi la main se retire avant que tu aies mal.", "a": "La chaleur active des terminaisons nerveuses de la peau, qui envoient des potentiels d'action le long d'un nerf jusqu'à la moelle épinière. Là, par des synapses, le message est transmis directement à un neurone moteur : les muscles du bras se contractent et la main se retire. C'est un réflexe, qui ne passe pas par le cerveau. En parallèle, le message monte jusqu'au cerveau, ce qui prend un peu plus de temps : c'est seulement là que la douleur devient consciente.",
+      "points": [
+        { "t": "Un capteur de la peau envoie un influx", "k": ["capteur","recepteur","peau","influx","potentiel"] },
+        { "t": "Le message arrive à la moelle épinière", "k": ["moelle"] },
+        { "t": "Un neurone moteur fait contracter le muscle", "k": ["moteur","motoneurone","muscle"] },
+        { "t": "Le réflexe ne passe pas par le cerveau", "k": ["reflexe"] },
+        { "t": "La douleur consciente vient ensuite, au cerveau", "k": ["cerveau","conscien"] }
+      ] },
+    { "id": "e2", "sujet": "Comment un neurone parle à un autre", "consigne": "Explique comment un message passe d'un neurone au suivant, puis donne un exemple de médicament qui agit à cet endroit.", "a": "Le message court le long de l'axone sous forme électrique : du sodium entre, puis du potassium sort, de proche en proche. Au bout, à la synapse, l'électricité ne passe pas l'espace entre les deux cellules. Le neurone libère donc un messager chimique, un neurotransmetteur, qui se fixe sur les récepteurs du neurone suivant. Puis il est recapturé ou détruit, ce qui arrête le signal. Un antidépresseur ISRS, par exemple, bloque la recapture de la sérotonine : elle reste plus longtemps dans la synapse.",
+      "points": [
+        { "t": "Le signal est électrique dans l'axone", "k": ["electri","axone","potentiel"] },
+        { "t": "Un neurotransmetteur est libéré dans la synapse", "k": ["neurotransmetteur","messager","synapse"] },
+        { "t": "Il se fixe sur un récepteur", "k": ["recepteur"] },
+        { "t": "Il est recapturé ou détruit", "k": ["recaptur","degrad","detrui"] },
+        { "t": "Un exemple de médicament", "k": ["isrs","antidepresseur","benzodiazepine","morphine","levodopa","exemple"] }
+      ] }
+  ]
+}

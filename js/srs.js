@@ -80,6 +80,10 @@ export function schedule(prev, grade, at = Date.now()) {
   let S; let D; let lapses = s?.lapses || 0;
   if (!s || !s.stability) {
     S = initS(g); D = initD(g);
+  } else if (s.last === t0 && (g > 1 || !s.interval)) {
+    // Carte déjà vue aujourd'hui (reprise après « À revoir ») : on la réapprend sans modifier
+    // l'estimation de la mémoire, sinon chaque reprise du jour la fausserait.
+    S = s.stability; D = s.difficulty;
   } else {
     const elapsed = Math.max(0, daysBetween(s.last, t0));
     const R = retrievability(elapsed, s.stability);

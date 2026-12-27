@@ -1,0 +1,52 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "la-boucle-de-regulation-retrocontrole-negatif", "q": "Pourquoi le rétrocontrôle **négatif** est-il indispensable pour garder un paramètre stable ?", "a": "Parce que la réponse **s'oppose** à la variation qui l'a déclenchée, puis **s'arrête** quand le paramètre est revenu à sa valeur normale. Sans ce frein, la correction continuerait et ferait dépasser la valeur dans l'autre sens.",
+      "points": [
+        { "t": "La réponse s'oppose à la variation", "k": ["oppose","contraire","inverse","corrige"] },
+        { "t": "Elle s'arrête au retour à la normale", "k": ["arret","stop","normale","frein"] },
+        { "t": "Sans lui, le paramètre dériverait ou dépasserait", "k": ["depass","derive","trop","emball","continuerait"] }
+      ] },
+    { "id": "w2", "section": "les-compartiments-liquidiens", "q": "Pourquoi conseille-t-on de limiter le **sel** quand on est hypertendu ?", "a": "Le sodium reste surtout dans le compartiment **extracellulaire** et **retient l'eau** avec lui : là où va le sel, va l'eau. Plus de sel, c'est donc plus d'eau dans les vaisseaux, un **volume sanguin** plus grand et une **pression** plus élevée.",
+      "points": [
+        { "t": "Le sel retient l'eau", "k": ["retient","retien","eau"] },
+        { "t": "Le volume de sang augmente", "k": ["volume","vaisseaux"] },
+        { "t": "Donc la pression monte", "k": ["pression","tension"] }
+      ] },
+    { "id": "w3", "section": "quelques-constantes-biologiques-a-connaitre", "q": "Pourquoi surveille-t-on la **kaliémie** par des prises de sang sous certains diurétiques ?", "a": "Ces médicaments modifient l'élimination du **potassium** par le rein. Or la marge normale est très **étroite** (3,5 à 5 mmol/L) et un taux trop haut ou trop bas peut dérégler le **rythme du cœur**, parfois sans signe d'alerte.",
+      "points": [
+        { "t": "Le médicament change le taux de potassium", "k": ["potassium","kaliemie"] },
+        { "t": "La marge normale est étroite", "k": ["etroit","marge","3 5"] },
+        { "t": "Le risque est un trouble du rythme cardiaque", "k": ["rythme","coeur","cardiaque","arythmie"] }
+      ] },
+    { "id": "w4", "section": "pharmacodynamie-ce-que-le-medicament-fait-au-corps", "q": "Pourquoi un **antagoniste** a-t-il un effet, alors qu'il n'active pas son récepteur ?", "a": "Parce qu'il **occupe la place** du messager naturel sur le récepteur. Le messager ne peut plus se fixer ni agir : l'effet vient de ce qui est **empêché**. Un bêtabloquant ralentit le cœur en empêchant l'adrénaline de l'accélérer.",
+      "points": [
+        { "t": "Il se fixe sur le récepteur et prend la place", "k": ["occupe","place","fixe","bouche"] },
+        { "t": "Le messager naturel ne peut plus agir", "k": ["messager","empeche","bloque","naturel"] },
+        { "t": "Un exemple : le bêtabloquant face à l'adrénaline", "k": ["betabloquant","adrenaline","exemple"] }
+      ] },
+    { "id": "w5", "section": "pharmacocinetique-ce-que-le-corps-fait-au-medicament", "q": "Pourquoi la dose d'un même médicament est-elle souvent plus faible en **intraveineuse** que par la bouche ?", "a": "Un comprimé doit être absorbé par l'intestin, puis traverser le **foie**, qui en détruit une partie avant qu'il n'atteigne la circulation générale : c'est l'**effet de premier passage hépatique**. En intraveineuse, **100 %** de la dose arrive directement dans le sang.",
+      "points": [
+        { "t": "Par la bouche, le foie en détruit une partie (premier passage)", "k": ["foie","hepatique","premier passage"] },
+        { "t": "L'absorption par l'intestin est incomplète", "k": ["absor","intestin"] },
+        { "t": "En intraveineuse, toute la dose arrive dans le sang", "k": ["100","direct","tout","entier","biodisponib"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "L'homéostasie", "consigne": "Explique l'homéostasie à quelqu'un qui n'a jamais fait de biologie, en utilisant la température du corps.", "a": "Le corps garde sa température stable, comme une maison avec un thermostat. Des capteurs dans la peau et le sang mesurent la température. Un centre dans le cerveau, l'hypothalamus, la compare à la consigne, environ 37 °C. S'il fait trop chaud, il commande la transpiration et la dilatation des vaisseaux de la peau. Quand la température redescend, la réponse s'arrête : c'est le rétrocontrôle négatif. Beaucoup de maladies sont des pannes d'une boucle de ce genre.",
+      "points": [
+        { "t": "Garder le milieu intérieur stable", "k": ["stable","equilibre","constant","maintien","maintenir"] },
+        { "t": "Un capteur mesure", "k": ["capteur","mesure","detect"] },
+        { "t": "Un centre compare à une consigne", "k": ["hypothalamus","cerveau","consigne","compare","thermostat"] },
+        { "t": "Un effecteur corrige (sueur, vaisseaux)", "k": ["sueur","transpir","vaisseaux","dilat","frisson"] },
+        { "t": "La correction s'arrête au retour à la normale", "k": ["arret","retrocontrole","normale"] }
+      ] },
+    { "id": "e2", "sujet": "Le voyage d'un comprimé", "consigne": "Raconte le trajet d'un comprimé dans le corps, de la bouche à son élimination.", "a": "Le comprimé descend dans l'estomac puis l'intestin, où la molécule passe dans le sang : c'est l'absorption. Ce sang passe d'abord par le foie, qui en détruit déjà une partie. Le reste circule vers les tissus : c'est la distribution, et la molécule agit sur sa cible. À chaque passage, le foie la transforme : c'est le métabolisme. Enfin les reins l'éliminent dans l'urine. Le temps pour que la concentration baisse de moitié est la demi-vie, qui règle le rythme des prises.",
+      "points": [
+        { "t": "Absorption par l'intestin", "k": ["absor","intestin"] },
+        { "t": "Premier passage puis métabolisme par le foie", "k": ["foie","metabol"] },
+        { "t": "Distribution par le sang vers les tissus", "k": ["distribu","sang","tissus"] },
+        { "t": "Élimination, surtout par les reins", "k": ["rein","urine","elimin"] },
+        { "t": "La demi-vie règle le rythme des prises", "k": ["demi vie","moitie"] }
+      ] }
+  ]
+}
