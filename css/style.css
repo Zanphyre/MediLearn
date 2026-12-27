@@ -235,3 +235,4 @@ input[type="search"] { width: 100%; max-width: 420px; }
 
 /* Connexion pour la synchronisation */
 .sync-form input { flex: 1 1 220px; min-width: 0; padding: 10px 12px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 8px; }
+.card .sync-code { font-size: 2rem; font-weight: 700; letter-spacing: .12em; font-variant-numeric: tabular-nums; user-select: all; color: var(--text); margin: 12px 0 4px; }
