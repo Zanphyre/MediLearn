@@ -37,7 +37,9 @@ La **fumée de tabac** (dans plus de 80 % des cas en France) provoque une inflam
 L'obstruction est **peu réversible** et s'aggrave avec les années. Le seul traitement qui freine son évolution est l'**arrêt du tabac**. Les bronchodilatateurs de longue durée (tiotropium, formotérol…) soulagent l'essoufflement.
 
 > [!attention] BPCO sévère et oxygène
-> À un stade avancé, le sang manque d'O₂ (**hypoxémie**) et contient trop de CO₂ (**{{hypercapnie::Excès de dioxyde de carbone (CO₂) dans le sang artériel, par ventilation insuffisante.}}**). Certains patients s'habituent à l'excès de CO₂ ; leur respiration dépend alors en partie du manque d'O₂. Leur donner trop d'oxygène peut diminuer leur ventilation et aggraver l'hypercapnie : on vise une saturation de 88 à 92 %.
+> À un stade avancé, le sang manque d'O₂ (**hypoxémie**) et contient trop de CO₂ (**{{hypercapnie::Excès de dioxyde de carbone (CO₂) dans le sang artériel, par ventilation insuffisante.}}**). Chez eux, trop d'oxygène peut aggraver l'hypercapnie. La raison principale : normalement, les vaisseaux se ferment dans les zones du poumon mal ventilées ; l'excès d'O₂ les rouvre, et du sang passe là où le CO₂ ne peut pas s'éliminer. S'y ajoutent une moindre capacité de l'hémoglobine à transporter le CO₂ (**effet Haldane**) et une petite baisse de la ventilation. On vise donc une saturation de 88 à 92 %.
+>
+> On lit souvent que ces patients « ne respirent plus que grâce au manque d'O₂ » : cette explication classique ne joue en fait qu'un rôle mineur.
 
 ## La pneumonie
 
@@ -47,7 +49,7 @@ Une bactérie (le **pneumocoque** le plus souvent) ou un virus atteint les **alv
 - la réaction inflammatoire générale donne **fièvre**, frissons, fatigue ;
 - à la radiographie, la zone remplie apparaît **blanche** (« opacité »).
 
-Traitement : un **antibiotique** actif sur le pneumocoque (amoxicilline en première intention chez l'adulte sans facteur de risque), et de l'oxygène si besoin. Prévention : **vaccins** contre le pneumocoque et la grippe chez les personnes à risque.
+Traitement : un **antibiotique** actif sur le pneumocoque (amoxicilline en première intention chez l'adulte sans facteur de risque), pour une durée courte (3 jours si l'état est stable au 3e jour, sinon 5 à 7 jours, selon les recommandations françaises de 2025), et de l'oxygène si besoin. Prévention : **vaccins** contre le pneumocoque et la grippe chez les personnes à risque.
 
 ## L'embolie pulmonaire
 

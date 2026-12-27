@@ -1,0 +1,46 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Les 3 grands dérèglements de l'immunité ?", "a": "**Pas assez** (déficit immunitaire), **trop** contre l'inoffensif (allergie), **contre soi** (auto-immunité)." },
+    { "id": "f2", "q": "Où mûrissent les lymphocytes **B** et **T** ?", "a": "**B** : moelle osseuse (*bone marrow*). **T** : **thymus**." },
+    { "id": "f3", "q": "Citez des **organes lymphoïdes secondaires**.", "a": "**Ganglions**, **rate**, amygdales, tissu lymphoïde de l'intestin : lieux de rencontre avec les microbes." },
+    { "id": "f4", "q": "Immunité **innée** vs **adaptative** ?", "a": "**Innée** : immédiate, non spécifique. **Adaptative** : environ une semaine la première fois, spécifique, avec **mémoire**." },
+    { "id": "f5", "q": "Quelles cellules arrivent les premières sur une infection bactérienne ?", "a": "Les **polynucléaires neutrophiles**, qui **phagocytent** les bactéries (et forment le pus)." },
+    { "id": "f6", "q": "Qu'est-ce que la **phagocytose** ?", "a": "L'ingestion puis la digestion d'un microbe par une cellule (neutrophile, macrophage)." },
+    { "id": "f7", "q": "Rôle des **cellules dendritiques** ?", "a": "Capturer le microbe et **présenter l'antigène** aux lymphocytes T dans le ganglion : le pont entre inné et adaptatif." },
+    { "id": "f8", "q": "Que sont les **cytokines** ?", "a": "Les messagers des cellules immunitaires (interleukines, TNF, interférons)." },
+    { "id": "f9", "q": "Qu'est-ce que la **CRP** ?", "a": "Une protéine produite par le **foie** lors d'une **inflammation**, dosée dans le sang." },
+    { "id": "f10", "q": "Rôle des lymphocytes T **CD4** ? Des **CD8** ?", "a": "**CD4** : chef d'orchestre, activent les autres. **CD8** : tuent les cellules infectées ou cancéreuses." },
+    { "id": "f11", "q": "Quelle cellule fabrique les **anticorps** ?", "a": "Le **plasmocyte**, issu d'un **lymphocyte B**." },
+    { "id": "f12", "q": "Comment agit un anticorps ?", "a": "Il **neutralise** le microbe, l'**étiquette** pour les phagocytes et **active le complément**." },
+    { "id": "f13", "q": "Quel anticorps traverse le **placenta** ?", "a": "L'**IgG**." },
+    { "id": "f14", "q": "Quel anticorps trouve-t-on dans les muqueuses et le **lait maternel** ?", "a": "L'**IgA**." },
+    { "id": "f15", "q": "Que signifient des **IgM** élevées contre un microbe ?", "a": "Une infection **récente** : ce sont les premiers anticorps produits." },
+    { "id": "f16", "q": "Principe d'un **vaccin** ?", "a": "Créer des **cellules mémoire** sans la maladie, pour une réponse plus rapide et plus forte au vrai contact." },
+    { "id": "f17", "q": "Vaccin vs injection d'**immunoglobulines** ?", "a": "**Vaccin** : actif, lent, durable. **Immunoglobulines** : passif, immédiat, quelques semaines." },
+    { "id": "f18", "q": "À qui les vaccins **vivants atténués** sont-ils contre-indiqués ?", "a": "Aux femmes **enceintes** et aux personnes très **immunodéprimées** (ex. rougeole-oreillons-rubéole, varicelle, fièvre jaune)." },
+    { "id": "f19", "q": "🧠 Mnémo : les 5 classes d'anticorps ?", "a": "**GAMED** : IgG (Grossesse), IgA (Allaitement), IgM (Maintenant), IgE (Éternuement), IgD." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Quelles propriétés appartiennent à l'immunité **adaptative** ?", "options": ["Elle agit en quelques minutes", "Elle est spécifique d'un antigène", "Elle garde une mémoire", "Elle repose surtout sur les neutrophiles", "Elle fait intervenir les lymphocytes"], "answer": [1, 2, 4], "explication": "La rapidité et les neutrophiles caractérisent l'immunité **innée**." },
+    { "id": "q2", "q": "Un nouveau-né est protégé pendant quelques mois contre certaines infections grâce :", "options": ["Aux IgE de sa mère", "Aux IgG de sa mère, passées par le placenta", "Aux IgA du lait maternel", "À ses propres cellules mémoire"], "answer": [1, 2], "explication": "Les IgG traversent le placenta, les IgA passent dans le lait. Cette protection passive disparaît en quelques mois, d'où les vaccins précoces." },
+    { "id": "q3", "q": "Un patient a perdu une grande partie de ses lymphocytes T **CD4**. Conséquences ?", "options": ["La production d'anticorps devient moins efficace", "L'action des CD8 est moins bien soutenue", "Seules les allergies augmentent", "Il risque des infections opportunistes"], "answer": [0, 1, 3], "explication": "Les CD4 coordonnent toute la réponse : sans eux, B et CD8 travaillent mal. C'est ce que provoque le VIH." },
+    { "id": "q4", "q": "Après une plaie sale, une personne jamais vaccinée contre le tétanos reçoit un vaccin **et** des immunoglobulines. Pourquoi les deux ?", "options": ["Pour doubler la dose du vaccin", "Les immunoglobulines protègent tout de suite", "Le vaccin protège à long terme", "Les immunoglobulines tuent les bactéries résistantes"], "answer": [1, 2], "explication": "Immunisation passive (immédiate, brève) et active (retardée, durable) se complètent." },
+    { "id": "q5", "q": "Lesquels de ces vaccins sont **vivants atténués** ?", "options": ["Tétanos", "Rougeole-oreillons-rubéole", "Hépatite B", "Fièvre jaune", "Varicelle"], "answer": [1, 3, 4], "explication": "Tétanos (anatoxine) et hépatite B (protéine) ne contiennent aucun microbe vivant." },
+    { "id": "q6", "q": "Quelle cellule fait le lien entre l'immunité innée et l'immunité adaptative ?", "options": ["Le mastocyte", "Le globule rouge", "La cellule dendritique", "La plaquette"], "answer": [2], "explication": "Elle capture l'antigène dans les tissus, puis le présente aux lymphocytes T dans le ganglion." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "niveau": 1,
+      "titre": "Une angine et des ganglions",
+      "contexte": "Tom, 8 ans, a mal à la gorge et **38,9 °C** depuis hier. Sa mère s'inquiète des « boules » douloureuses apparues dans son cou.",
+      "etapes": [
+        { "q": "Que sont probablement ces « boules » ?", "options": ["Des glandes salivaires infectées", "Des ganglions lymphatiques en pleine activité", "Des nodules de la thyroïde", "Des tumeurs"], "answer": [1], "explication": "Les ganglions qui drainent la gorge gonflent quand les lymphocytes s'y multiplient. Douloureux et récents pendant une infection, ils sont presque toujours bénins." },
+        { "q": "Pourquoi a-t-il de la fièvre ?", "options": ["Le microbe chauffe le sang", "Des cytokines agissent sur l'hypothalamus, qui relève la consigne de température", "Ses muscles sont infectés", "Il manque d'anticorps"], "answer": [1], "explication": "La fièvre est une réponse organisée de l'hypothalamus, pas une panne." },
+        { "contexte": "Le médecin fait un **test rapide** (TROD) dans la gorge : négatif pour le streptocoque A.", "q": "Quelle est la suite logique ?", "options": ["Un antibiotique par sécurité", "Pas d'antibiotique : l'angine est très probablement virale", "Du paracétamol si Tom est gêné par la douleur ou la fièvre", "Une ablation des amygdales"], "answer": [1, 2], "explication": "Les antibiotiques n'agissent pas sur les virus. Les prescrire « au cas où » favorise les **résistances**." },
+        { "q": "Pourquoi guérit-il en une semaine environ ?", "options": ["C'est le temps nécessaire pour multiplier les lymphocytes spécifiques", "Le virus meurt toujours au bout de sept jours", "Le paracétamol a détruit le virus"], "answer": [0], "explication": "L'immunité adaptative prend le relais de l'immunité innée, puis laisse une mémoire." }
+      ],
+      "conclusion": "Ganglions douloureux et fièvre témoignent d'une réponse immunitaire normale. Le TROD évite les antibiotiques inutiles."
+    }
+  ]
+}

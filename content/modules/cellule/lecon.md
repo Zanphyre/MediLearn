@@ -1,6 +1,6 @@
 ## La cellule, unité du vivant
 
-Le corps humain compte environ **30 000 milliards de cellules** (dont une grande majorité de globules rouges), de plus de 200 types différents. Toutes partagent la même organisation de base, et toutes contiennent (sauf exceptions comme le globule rouge) le même ADN.
+Le corps humain compte environ **30 000 milliards de cellules** (dont une grande majorité de globules rouges), de plus de 200 types différents. Toutes partagent la même organisation de base, et elles contiennent le même ADN (sauf exceptions : le globule rouge mûr n'a pas de noyau, et les cellules sexuelles n'en portent que la moitié).
 
 @figure: https://commons.wikimedia.org/wiki/Special:FilePath/Animal_cell_structure_en.svg | Une cellule animale et ses organites (légendes en anglais). | Mariana Ruiz (LadyofHats), domaine public | https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg
 
@@ -51,6 +51,9 @@ L'**{{osmose::Passage de l'eau à travers une membrane semi-perméable, du milie
 
 > [!clinique] Le cancer
 > Un **cancer** est une prolifération anarchique de cellules qui se divisent sans contrôle, à cause de mutations de leur ADN. Beaucoup de chimiothérapies agissent en bloquant la division cellulaire : elles touchent donc aussi les tissus qui se renouvellent vite (cheveux, tube digestif, moelle osseuse), d'où leurs effets indésirables.
+
+> [!memo] La mitose
+> **P**rophase, **M**étaphase, **A**naphase, **T**élophase : « **P**apa **M**ange **À** **T**able ».
 
 ## Les quatre grands types de tissus
 

@@ -12,7 +12,14 @@
     { "file": "estomac-acide.svg", "titre": "La sécrétion acide de l'estomac", "module": "digestif" },
     { "file": "axe-thyroidien.svg", "titre": "L'axe hypothalamus – hypophyse – thyroïde", "module": "endocrinien" },
     { "file": "glycemie.svg", "titre": "La régulation de la glycémie", "module": "endocrinien" },
-    { "file": "contraction-musculaire.svg", "titre": "La contraction musculaire", "module": "locomoteur" }
+    { "file": "contraction-musculaire.svg", "titre": "La contraction musculaire", "module": "locomoteur" },
+    { "file": "reponse-immunitaire.svg", "titre": "La réponse immunitaire", "module": "immunologie" },
+    { "file": "hematopoiese.svg", "titre": "La fabrication des cellules du sang", "module": "hematologie" },
+    { "file": "anemies.svg", "titre": "L'arbre de décision des anémies", "module": "hematologie" },
+    { "file": "peau.svg", "titre": "La coupe de la peau", "module": "dermatologie" },
+    { "file": "dose-effet.svg", "titre": "La relation dose-effet", "module": "pharmacologie" },
+    { "file": "interactions.svg", "titre": "Inhibiteurs et inducteurs enzymatiques", "module": "pharmacologie" },
+    { "file": "antibiotiques.svg", "titre": "Les cibles des antibiotiques", "module": "pharmacologie" }
   ],
   "flux": [
     { "id": "petite-circulation", "module": "cardio", "titre": "Le trajet du sang dans la petite circulation", "etapes": ["Ventricule droit", "Valve pulmonaire", "Artère pulmonaire", "Capillaires des alvéoles (le sang se charge en O₂)", "Veines pulmonaires", "Oreillette gauche"] },
@@ -24,6 +31,9 @@
     { "id": "aliments", "module": "digestif", "titre": "Le trajet des aliments", "etapes": ["Bouche", "Pharynx", "Œsophage", "Estomac", "Duodénum", "Jéjunum", "Iléon", "Côlon", "Rectum", "Anus"] },
     { "id": "thyroide", "module": "endocrinien", "titre": "La cascade de l'axe thyroïdien", "etapes": ["Hypothalamus", "TRH", "Hypophyse", "TSH", "Thyroïde", "T4 et T3", "Rétrocontrôle négatif sur l'hypothalamus et l'hypophyse"] },
     { "id": "contraction", "module": "locomoteur", "titre": "De l'ordre nerveux à la contraction musculaire", "etapes": ["Le motoneurone conduit un potentiel d'action", "Libération d'acétylcholine à la jonction neuromusculaire", "Potentiel d'action sur la fibre musculaire", "Libération du calcium par le réticulum sarcoplasmique", "Accrochage de la myosine sur l'actine", "Glissement des filaments (consomme de l'ATP)", "Raccourcissement du muscle"] },
-    { "id": "medicament", "module": "homeostasie", "titre": "Le trajet d'un comprimé dans le corps", "etapes": ["Prise par la bouche", "Absorption intestinale", "Veine porte", "Foie (premier passage)", "Circulation générale (distribution)", "Action sur la cible", "Élimination rénale dans les urines"] }
+    { "id": "medicament", "module": "homeostasie", "titre": "Le trajet d'un comprimé dans le corps", "etapes": ["Prise par la bouche", "Absorption intestinale", "Veine porte", "Foie (premier passage)", "Circulation générale (distribution)", "Action sur la cible", "Élimination rénale dans les urines"] },
+    { "id": "immunite", "module": "immunologie", "titre": "De l'entrée du microbe à la mémoire immunitaire", "etapes": ["Le microbe franchit une barrière (plaie)", "Neutrophiles et macrophages le phagocytent", "Une cellule dendritique porte l'antigène au ganglion", "Un lymphocyte T CD4 reconnaît l'antigène", "Les lymphocytes B activés deviennent plasmocytes", "Les anticorps neutralisent le microbe", "Des cellules mémoire persistent"] },
+    { "id": "globule-rouge", "module": "hematologie", "titre": "La vie d'un globule rouge", "etapes": ["Le rein sécrète de l'EPO", "La moelle osseuse produit des érythroblastes", "Le noyau est expulsé : réticulocyte", "Le globule rouge mûr circule environ 120 jours", "Les macrophages de la rate le détruisent", "L'hème devient de la bilirubine", "Le foie élimine la bilirubine dans la bile"] },
+    { "id": "epiderme", "module": "dermatologie", "titre": "Les couches de la peau, de la profondeur à la surface", "etapes": ["Hypoderme", "Derme", "Couche basale", "Couche épineuse", "Couche granuleuse", "Couche cornée"] }
   ]
 }

@@ -27,7 +27,7 @@ Une pression trop élevée pendant des années abîme les **organes cibles** :
 
 ### Logique du traitement
 
-On agit sur chaque terme de l'équation : **diurétiques** (moins de volume), **IEC/sartans** (bloquent le SRAA), **inhibiteurs calciques** (dilatent les artères : moins de résistance), **bêtabloquants** (moins de débit). Les associations de deux ou trois classes sont fréquentes, car chacune ne baisse la pression que de quelques mmHg.
+On agit sur chaque terme de l'équation : **diurétiques** (moins de volume), **IEC/sartans** (bloquent le SRAA), **inhibiteurs calciques** (dilatent les artères : moins de résistance), **bêtabloquants** (moins de débit). Chaque classe ne baisse la pression que de quelques mmHg : les recommandations récentes proposent donc souvent **deux médicaments à faible dose d'emblée**, réunis dans un seul comprimé (sauf chez les personnes très âgées ou fragiles).
 
 ## L'athérosclérose et le syndrome coronarien aigu
 
@@ -47,7 +47,7 @@ On agit sur chaque terme de l'équation : **diurétiques** (moins de volume), **
 > [!retenir] Pourquoi ces médicaments après un infarctus
 > - **Antiagrégants plaquettaires** (aspirine + un autre) : le caillot de l'infarctus est surtout plaquettaire.
 > - **Statine** : baisse le LDL et stabilise les plaques.
-> - **Bêtabloquant** : diminue le travail du cœur, donc ses besoins en O₂, et le risque de troubles du rythme.
+> - **Bêtabloquant** : diminue le travail du cœur, donc ses besoins en O₂, et le risque de troubles du rythme. Il est essentiel si la fraction d'éjection est diminuée. Si elle est normale, les grands essais publiés en 2025 ne montrent pas de bénéfice net : sa prescription systématique est remise en question.
 > - **IEC** : limite le remodelage du cœur abîmé.
 > - Et surtout, déboucher l'artère le plus vite possible (**angioplastie** avec stent) : « le temps, c'est du muscle ».
 

@@ -20,32 +20,63 @@
     { "id": "f18", "q": "Que reflète l'**HbA1c** ?", "a": "La glycémie moyenne des **3 derniers mois**. Objectif habituel : environ **7 %**." },
     { "id": "f19", "q": "Complications du diabète sur les petits vaisseaux ?", "a": "**Rétinopathie** (yeux), **néphropathie** (reins), **neuropathie** (nerfs)." },
     { "id": "f20", "q": "Signes d'**hypoglycémie** ? Geste immédiat (personne consciente) ?", "a": "Sueurs, tremblements, faim, palpitations, puis confusion. Donner **du sucre** (morceaux de sucre, jus de fruit)." },
-    { "id": "f21", "q": "Médicament de **1er choix** du diabète de type 2 ?", "a": "La **metformine** (biguanide). Ne provoque pas d'hypoglycémie seule." },
+    { "id": "f21", "q": "Médicament de **1er choix** du diabète de type 2 ?", "a": "La **metformine** (biguanide), après ou avec les mesures d'hygiène de vie. Ne provoque pas d'hypoglycémie seule. En cas de maladie du cœur ou des reins, on y associe une **gliflozine** ou un **agoniste du GLP-1**." },
     { "id": "f22", "q": "Mécanisme des **agonistes du GLP-1** (ex. sémaglutide) ?", "a": "Ils imitent une hormone intestinale : **plus d'insuline après les repas** et **moins d'appétit**. Utilisés dans le diabète de type 2 et l'obésité." },
-    { "id": "f23", "q": "Quels antidiabétiques exposent à l'hypoglycémie ?", "a": "L'**insuline** et les **sulfamides hypoglycémiants** (gliclazide)." }
+    { "id": "f23", "q": "Quels antidiabétiques exposent à l'hypoglycémie ?", "a": "L'**insuline** et les **sulfamides hypoglycémiants** (gliclazide)." },
+    { "id": "m1", "q": "🧠 Mnémo : les 3 couches du **cortex surrénalien** et leurs hormones ?", "a": "De l'extérieur vers l'intérieur, **G-F-R** : **G**lomérulée, **F**asciculée, **R**éticulée = **sel** (aldostérone), **sucre** (cortisol), **sexe** (androgènes)." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Une patiente a une TSH très élevée. Quelles propositions sont justes (en supposant une cause thyroïdienne) ?", "options": ["Elle est probablement en hypothyroïdie", "Elle est probablement en hyperthyroïdie", "Elle peut se plaindre de frilosité et de fatigue", "Le traitement est la lévothyroxine"], "answer": [0, 2, 3], "explication": "TSH élevée = thyroïde paresseuse : l'hypophyse stimule plus fort." },
-    { "id": "q2", "q": "Quelles hormones **augmentent** la glycémie ?", "options": ["Glucagon", "Insuline", "Cortisol", "Adrénaline", "Hormone de croissance"], "answer": [0, 2, 3, 4], "explication": "L'insuline est la seule hormone hypoglycémiante." },
-    { "id": "q3", "q": "Concernant le diabète de type 1 :", "options": ["Il est dû à une destruction auto-immune des cellules bêta", "Il est principalement lié au surpoids", "Il nécessite de l'insuline", "Il débute souvent brutalement chez l'enfant ou l'adulte jeune", "La metformine suffit à le traiter"], "answer": [0, 2, 3], "explication": "Sans insuline produite, seule l'insuline injectée peut le traiter." },
-    { "id": "q4", "q": "Un patient diabétique sous insuline est en sueurs, tremblant, confus mais conscient. Que faire en premier ?", "options": ["Lui donner du sucre par la bouche", "Lui faire une injection d'insuline", "Le laisser se reposer", "Lui donner un verre d'eau"], "answer": [0], "explication": "C'est probablement une hypoglycémie : le sucre est le traitement immédiat. Donner de l'insuline serait dangereux." },
-    { "id": "q5", "q": "Effets indésirables attendus d'une corticothérapie prolongée :", "options": ["Prise de poids", "Hyperglycémie, voire diabète", "Ostéoporose", "Fragilité aux infections", "Hypoglycémie"], "answer": [0, 1, 2, 3], "explication": "Le cortisol augmente la glycémie (pas d'hypoglycémie) et freine l'immunité." },
-    { "id": "q6", "q": "Associe : quel médicament est le traitement de 1re intention du diabète de type 2 ?", "options": ["Metformine", "Lévothyroxine", "Prednisone", "Insuline rapide"], "answer": [0], "explication": "La metformine, associée aux mesures d'hygiène de vie." },
-    { "id": "q7", "q": "L'HbA1c d'un patient diabétique est de 9,5 %. Cela signifie :", "options": ["Que son diabète est mal équilibré depuis plusieurs semaines à mois", "Qu'il est en hypoglycémie", "Que sa glycémie de ce matin était élevée", "Qu'il faut renforcer son traitement"], "answer": [0, 3], "explication": "L'HbA1c reflète les 3 derniers mois ; une seule glycémie ne peut pas l'expliquer." }
+    { "id": "q1", "q": "Une patiente a une TSH très élevée. Quelles propositions sont justes (en supposant une cause thyroïdienne) ?", "options": ["Le traitement est la lévothyroxine", "Elle peut se plaindre de frilosité et de fatigue", "Elle est probablement en hyperthyroïdie", "Elle est probablement en hypothyroïdie"], "answer": [0, 1, 3], "explication": "TSH élevée = thyroïde paresseuse : l'hypophyse stimule plus fort." },
+    { "id": "q2", "q": "Quelles hormones **augmentent** la glycémie ?", "options": ["Cortisol", "Hormone de croissance", "Glucagon", "Insuline", "Adrénaline"], "answer": [0, 1, 2, 4], "explication": "L'insuline est la seule hormone hypoglycémiante." },
+    { "id": "q3", "q": "Concernant le diabète de type 1 :", "options": ["Il est principalement lié au surpoids", "Il nécessite de l'insuline", "Il débute souvent brutalement chez l'enfant ou l'adulte jeune", "Il est dû à une destruction auto-immune des cellules bêta", "La metformine suffit à le traiter"], "answer": [1, 2, 3], "explication": "Sans insuline produite, seule l'insuline injectée peut le traiter." },
+    { "id": "q4", "q": "Un patient diabétique sous insuline est en sueurs, tremblant, confus mais conscient. Que faire en premier ?", "options": ["Le laisser se reposer", "Lui donner un verre d'eau", "Lui faire une injection d'insuline", "Lui donner du sucre par la bouche"], "answer": [3], "explication": "C'est probablement une hypoglycémie : le sucre est le traitement immédiat. Donner de l'insuline serait dangereux." },
+    { "id": "q5", "q": "Effets indésirables attendus d'une corticothérapie prolongée :", "options": ["Ostéoporose", "Hypoglycémie", "Hyperglycémie, voire diabète", "Fragilité aux infections", "Prise de poids"], "answer": [0, 2, 3, 4], "explication": "Le cortisol augmente la glycémie (pas d'hypoglycémie) et freine l'immunité." },
+    { "id": "q6", "q": "Associe : quel médicament est le traitement de 1re intention du diabète de type 2 ?", "options": ["Prednisone", "Insuline rapide", "Metformine", "Lévothyroxine"], "answer": [2], "explication": "La metformine, associée aux mesures d'hygiène de vie." },
+    { "id": "q7", "q": "L'HbA1c d'un patient diabétique est de 9,5 %. Cela signifie :", "options": ["Qu'il est en hypoglycémie", "Que sa glycémie de ce matin était élevée", "Que son diabète est mal équilibré depuis plusieurs semaines à mois", "Qu'il faut renforcer son traitement"], "answer": [2, 3], "explication": "L'HbA1c reflète les 3 derniers mois ; une seule glycémie ne peut pas l'expliquer." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Soif, fatigue et prise de poids",
       "contexte": "M. K., 54 ans, sédentaire, en surpoids (IMC 32), consulte pour une fatigue. Son père était diabétique. Sa prise de sang montre une **glycémie à jeun à 1,45 g/L**, confirmée une seconde fois à 1,40 g/L.",
       "etapes": [
-        { "q": "Quel diagnostic retenir ?", "options": ["Un diabète", "Une glycémie normale", "Une hypoglycémie", "Une hypothyroïdie"], "answer": [0], "explication": "Deux glycémies à jeun ≥ 1,26 g/L : diabète." },
+        { "q": "Quel diagnostic retenir ?", "options": ["Une glycémie normale", "Un diabète", "Une hypothyroïdie", "Une hypoglycémie"], "answer": [1], "explication": "Deux glycémies à jeun ≥ 1,26 g/L : diabète." },
         { "q": "De quel type de diabète s'agit-il très probablement ?", "options": ["Type 2", "Type 1"], "answer": [0], "explication": "Adulte de plus de 40 ans, surpoids, sédentarité, hérédité, découverte sur une prise de sang : profil typique du type 2." },
-        { "q": "Quel est le mécanisme principal ?", "options": ["Une résistance des cellules à l'insuline", "L'absence totale d'insuline", "Un excès de glucagon isolé", "Une infection du pancréas"], "answer": [0], "explication": "L'insuline est produite, mais agit mal ; le pancréas finit par s'épuiser au fil des années." },
-        { "q": "Quelle prise en charge initiale ?", "options": ["Activité physique et alimentation équilibrée", "Perte de poids", "Metformine", "Insuline d'emblée dans tous les cas"], "answer": [0, 1, 2], "explication": "Hygiène de vie + metformine en première intention. L'insuline n'est utilisée qu'en cas de déséquilibre important ou plus tard dans l'évolution." },
-        { "q": "Quel suivi est nécessaire ?", "options": ["HbA1c régulière", "Examen des yeux (fond d'œil ou rétinographie)", "Fonction rénale et recherche d'albumine dans les urines", "Examen des pieds", "Aucun suivi"], "answer": [0, 1, 2, 3], "explication": "On surveille l'équilibre (HbA1c) et on dépiste les complications : yeux, reins, nerfs et pieds, cœur et vaisseaux." }
+        { "q": "Quel est le mécanisme principal ?", "options": ["Un excès de glucagon isolé", "L'absence totale d'insuline", "Une infection du pancréas", "Une résistance des cellules à l'insuline"], "answer": [3], "explication": "L'insuline est produite, mais agit mal ; le pancréas finit par s'épuiser au fil des années." },
+        { "q": "Quelle prise en charge initiale ?", "options": ["Activité physique et alimentation équilibrée", "Insuline d'emblée dans tous les cas", "Perte de poids", "Metformine"], "answer": [0, 2, 3], "explication": "Hygiène de vie + metformine en première intention. L'insuline n'est utilisée qu'en cas de déséquilibre important ou plus tard dans l'évolution." },
+        { "q": "Quel suivi est nécessaire ?", "options": ["Fonction rénale et recherche d'albumine dans les urines", "Examen des pieds", "HbA1c régulière", "Examen des yeux (fond d'œil ou rétinographie)", "Aucun suivi"], "answer": [0, 1, 2, 3], "explication": "On surveille l'équilibre (HbA1c) et on dépiste les complications : yeux, reins, nerfs et pieds, cœur et vaisseaux." }
       ],
       "conclusion": "Diabète de type 2 : résistance à l'insuline sur terrain de surpoids. Traitement : hygiène de vie + metformine, puis d'autres classes (GLP-1, gliflozines…). Suivi de l'HbA1c et dépistage des complications."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "Froid en plein été",
+      "contexte": "Mme P., 52 ans, a **pris 6 kg** en un an, a froid en juillet, est constipée et se sent ralentie. Son médecin a d'abord pensé à une dépression. Pouls **52/min**.",
+      "etapes": [
+        { "q": "Quel examen demander en premier ?", "options": ["Une échographie de la thyroïde", "La TSH", "Un scanner de l'hypophyse"], "answer": [1], "explication": "Une seule prise de sang suffit à orienter. L'échographie n'est pas nécessaire au diagnostic." },
+        { "contexte": "TSH **38 mUI/L** (normale environ 0,4 à 4), T4 libre basse.", "q": "Où est la panne ?", "options": ["Dans l'hypophyse", "Dans la thyroïde", "Dans l'hypothalamus"], "answer": [1], "explication": "L'hypophyse crie, la thyroïde ne répond pas. Si l'hypophyse était en panne, la TSH ne serait pas élevée." },
+        { "contexte": "Les anticorps **anti-TPO** sont positifs.", "q": "Quelle est la cause ?", "options": ["Une thyroïdite de Hashimoto", "Une maladie de Basedow", "Un excès d'iode certain"], "answer": [0], "explication": "Maladie auto-immune, la plus fréquente des causes dans ce contexte." },
+        { "q": "Comment prendre la lévothyroxine ?", "options": ["Le matin à jeun, 20 à 30 minutes avant le petit déjeuner", "À distance du fer et du calcium", "Seulement les jours de fatigue"], "answer": [0, 1], "explication": "Fer et calcium bloquent son absorption." },
+        { "q": "Quand recontrôler la TSH ?", "options": ["Dans trois jours", "Dans 6 à 8 semaines", "Jamais si elle va mieux"], "answer": [1], "explication": "Il faut laisser passer cinq demi-vies, puis le temps que l'hypophyse réagisse." }
+      ],
+      "conclusion": "Tout ralentit et la TSH **monte** : hypothyroïdie d'origine thyroïdienne. Une fatigue qui dure mérite une TSH avant l'étiquette « dépression »."
+    },
+    {
+      "id": "c3",
+      "niveau": 3,
+      "titre": "Il vomit, il a soif, il respire fort",
+      "contexte": "Léo, 14 ans, a maigri de 5 kg en trois semaines, boit sans arrêt et refait pipi au lit. Depuis ce matin, il **vomit** et a mal au ventre. Sa respiration est **ample et rapide**, son haleine sent la pomme.",
+      "etapes": [
+        { "q": "Quel test faire dans la minute ?", "options": ["Un test de grippe", "Une glycémie au bout du doigt", "Une radiographie de l'abdomen"], "answer": [1], "explication": "Soif, urines abondantes et amaigrissement chez un enfant : glycémie **le jour même**, jamais « la semaine prochaine »." },
+        { "contexte": "Glycémie **4,6 g/L**, cétones sanguines très élevées.", "q": "Quel est le diagnostic ?", "options": ["Un diabète de type 2 débutant", "Une acidocétose révélant un diabète de type 1", "Une gastro-entérite"], "answer": [1], "explication": "Les vomissements et la douleur sont dus à l'acidose, pas à une infection digestive." },
+        { "q": "Pourquoi respire-t-il aussi profondément ?", "options": ["Il a une pneumonie", "Il élimine du CO₂ pour compenser l'acidité du sang", "Il est anxieux"], "answer": [1], "explication": "C'est la respiration de **Kussmaul** : le poumon vient au secours du rein." },
+        { "contexte": "pH **7,08**. Potassium **4,9 mmol/L**.", "q": "Pourquoi ce potassium normal est-il trompeur ?", "options": ["Les réserves du corps sont en réalité épuisées", "Il va chuter dès l'arrivée de l'insuline", "Il prouve que le rein est sain"], "answer": [0, 1], "explication": "L'acidose et le manque d'insuline font sortir le potassium des cellules, et les urines l'emportent." },
+        { "q": "Quel traitement ?", "options": ["Une réhydratation progressive", "De l'insuline intraveineuse à débit continu", "Du potassium, sous surveillance rapprochée", "De la metformine", "Une réhydratation la plus rapide possible"], "answer": [0, 1, 2], "explication": "Chez l'enfant, une correction trop brutale expose à un **œdème cérébral**." },
+        { "contexte": "Deux jours plus tard, il va bien.", "q": "Que lui apprendre, à lui et à sa famille ?", "options": ["À ne jamais arrêter l'insuline lente, même s'il ne mange pas", "À reconnaître et traiter une hypoglycémie", "À mesurer les cétones s'il est malade", "Que le sport est désormais interdit"], "answer": [0, 1, 2], "explication": "Arrêter l'insuline parce qu'on ne mange pas est une cause classique d'acidocétose." }
+      ],
+      "conclusion": "Soif + urines + amaigrissement chez un enfant = glycémie **immédiate**. Acidocétose : eau, insuline, **potassium**, sans précipitation."
     }
   ]
 }

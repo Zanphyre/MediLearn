@@ -457,14 +457,16 @@ async function viewCasRoute(moduleId, caseId) {
   renderCaseList(document.getElementById('tab'), mods);
 }
 
+const NIVEAUX = { 1: 'Découverte', 2: 'Raisonnement', 3: 'Dossier complet' };
+
 function renderCaseList(el, mods) {
   const d = store.get();
-  const items = mods.flatMap((m) => m.cases.map((c) => ({ m, c })));
+  const items = mods.flatMap((m) => m.cases.map((c) => ({ m, c })).sort((a, b) => (a.c.niveau || 1) - (b.c.niveau || 1)));
   if (!items.length) { el.innerHTML = '<p class="empty-state">Pas encore de cas pour ce module.</p>'; return; }
   el.innerHTML = `<div class="grid wide">${items.map(({ m, c }) => { const st = d.cases[`${m.id}:${c.id}`]; return `
     <a class="card module-card" href="#/cas/${m.id}/${c.id}"><div class="emoji">🩺</div><h3>${esc(c.titre)}</h3>
     <p>${m.emoji} ${esc(m.title)} · ${c.etapes.length} étapes</p>
-    <div class="meta">${st ? `meilleur score : ${st.best} %` : 'pas encore fait'}</div></a>`; }).join('')}</div>`;
+    <div class="meta"><span class="pill">${NIVEAUX[c.niveau] || NIVEAUX[1]}</span> ${st ? `meilleur score : ${st.best} %` : 'pas encore fait'}</div></a>`; }).join('')}</div>`;
 }
 
 function runCase(mod, cas) {

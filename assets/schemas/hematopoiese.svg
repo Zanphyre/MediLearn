@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 362" font-family="system-ui, sans-serif" font-size="14">
+  <defs><marker id="hem" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+  <g fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#hem)"><path d="M320 66 V80 H165 V98"/><path d="M320 66 V80 H510 V98"/><path d="M110 150 L70 190"/><path d="M150 150 V190"/><path d="M185 150 L235 190"/><path d="M210 150 L330 190"/><path d="M480 150 L450 190"/><path d="M535 150 L560 190"/><path d="M70 246 V290"/><path d="M150 246 V290"/><path d="M450 246 V290"/></g>
+  <line x1="10" y1="268" x2="630" y2="268" stroke="currentColor" stroke-dasharray="5 5" opacity=".4"/>
+  <text x="630" y="262" text-anchor="end" fill="currentColor" font-size="12">Moelle osseuse</text>
+  <text x="630" y="284" text-anchor="end" fill="currentColor" font-size="12">Sang et tissus</text>
+  <g data-title="Cellule souche hématopoïétique" data-info="Elle se **renouvelle** et donne **toutes** les cellules du sang. C&#x27;est elle que l&#x27;on remplace lors d&#x27;une **greffe de moelle**.">
+    <rect x="220" y="18" width="200" height="48" rx="24" fill="#0f766e"/><text x="320.0" y="38.0" text-anchor="middle" fill="#fff" font-weight="700">Cellule souche</text><text x="320.0" y="56.0" text-anchor="middle" fill="#fff" font-size="12">hématopoïétique</text>
+  </g>
+  <g data-title="Lignée myéloïde" data-info="Elle donne les globules rouges, les plaquettes, les polynucléaires et les monocytes. Son cancer aigu est la **leucémie aiguë myéloïde**.">
+    <rect x="85" y="100" width="160" height="50" rx="12" fill="#b45309"/><text x="165.0" y="130.0" text-anchor="middle" fill="#fff" font-weight="700">Lignée myéloïde</text>
+  </g>
+  <g data-title="Lignée lymphoïde" data-info="Elle donne les lymphocytes. Ses cancers : leucémies lymphoïdes, **lymphomes** et **myélome**.">
+    <rect x="435" y="100" width="160" height="50" rx="12" fill="#4338ca"/><text x="515.0" y="130.0" text-anchor="middle" fill="#fff" font-weight="700">Lignée lymphoïde</text>
+  </g>
+  <g data-title="Érythroblaste" data-info="Précurseur du globule rouge. Il se charge d&#x27;hémoglobine, puis **expulse son noyau**. Il a besoin de **fer**, de **B12**, de **folates** et d&#x27;**EPO**.">
+    <rect x="24" y="192" width="86" height="54" rx="12" fill="#b91c1c"/><text x="67.0" y="215.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Érythro-</text><text x="67.0" y="233.0" text-anchor="middle" fill="#fff" font-size="12">blaste</text>
+  </g>
+  <g data-title="Mégacaryocyte" data-info="Cellule **géante** de la moelle, qui se fragmente en milliers de **plaquettes**.">
+    <rect x="114" y="192" width="80" height="54" rx="12" fill="#a16207"/><text x="154.0" y="215.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Mégaca-</text><text x="154.0" y="233.0" text-anchor="middle" fill="#fff" font-size="12">ryocyte</text>
+  </g>
+  <g data-title="Polynucléaire neutrophile" data-info="Il avale les **bactéries**. Vie très courte : c&#x27;est le premier à manquer après une chimiothérapie. Stimulé par le **G-CSF**.">
+    <rect x="200" y="192" width="90" height="54" rx="12" fill="#6d28d9"/><text x="245.0" y="224.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Neutrophile</text>
+  </g>
+  <g data-title="Monocyte" data-info="Il circule un à trois jours, puis entre dans les tissus et devient **macrophage**.">
+    <rect x="296" y="192" width="90" height="54" rx="12" fill="#0369a1"/><text x="341.0" y="224.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Monocyte</text>
+  </g>
+  <g data-title="Lymphocyte B" data-info="Il mûrit dans la **moelle**. Activé, il devient plasmocyte. Un plasmocyte cancéreux donne le **myélome**.">
+    <rect x="400" y="192" width="96" height="54" rx="12" fill="#1d4ed8"/><text x="448.0" y="224.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Lympho. B</text>
+  </g>
+  <g data-title="Lymphocyte T" data-info="Il naît dans la moelle mais mûrit dans le **thymus**.">
+    <rect x="504" y="192" width="110" height="54" rx="12" fill="#be185d"/><text x="559.0" y="215.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Lympho. T</text><text x="559.0" y="233.0" text-anchor="middle" fill="#fff" font-size="12">mûrit au thymus</text>
+  </g>
+  <g data-title="Globule rouge" data-info="Transporte l&#x27;**oxygène** grâce à l&#x27;hémoglobine. Vit **120 jours**, puis est détruit surtout dans la rate. Son manque : l&#x27;**anémie**.">
+    <rect x="16" y="292" width="94" height="58" rx="12" fill="#dc2626"/><text x="63.0" y="317.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Globule rouge</text><text x="63.0" y="335.0" text-anchor="middle" fill="#fff" font-size="12">120 jours</text>
+  </g>
+  <g data-title="Plaquettes" data-info="Fragments sans noyau qui font le premier bouchon (**hémostase primaire**). Leur manque : la **thrombopénie**, donc des saignements.">
+    <rect x="116" y="292" width="84" height="58" rx="12" fill="#a16207"/><text x="158.0" y="317.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Plaquettes</text><text x="158.0" y="335.0" text-anchor="middle" fill="#fff" font-size="12">7 à 10 jours</text>
+  </g>
+  <g data-title="Plasmocyte" data-info="L&#x27;usine à **anticorps**. Il vient du lymphocyte B activé et s&#x27;installe surtout dans la moelle et les muqueuses.">
+    <rect x="400" y="292" width="100" height="58" rx="12" fill="#4338ca"/><text x="450.0" y="317.0" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">Plasmocyte</text><text x="450.0" y="335.0" text-anchor="middle" fill="#fff" font-size="12">anticorps</text>
+  </g>
+</svg>

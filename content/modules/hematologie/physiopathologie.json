@@ -1,0 +1,63 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Première cause d'anémie dans le monde ? Son profil ?", "a": "La **carence en fer** : anémie **microcytaire**, **ferritine basse**." },
+    { "id": "p2", "q": "Pourquoi la ferritine peut-elle être faussement normale ?", "a": "L'**inflammation** la fait monter. On dose aussi la **CRP**, et si besoin la saturation de la transferrine." },
+    { "id": "p3", "q": "Carence en fer chez un **homme** ou après la ménopause : que chercher ?", "a": "Un **saignement digestif**, notamment un **cancer** du côlon ou de l'estomac." },
+    { "id": "p4", "q": "Causes d'anémie **macrocytaire** ?", "a": "Carence en **B12** ou **folates**, **alcool**, hypothyroïdie, médicaments, syndromes myélodysplasiques." },
+    { "id": "p5", "q": "Qu'est-ce que la maladie de **Biermer** ?", "a": "Une maladie **auto-immune** de l'estomac : plus de **facteur intrinsèque**, donc carence en **B12**." },
+    { "id": "p6", "q": "Signes biologiques d'une **hémolyse** ?", "a": "Réticulocytes, **bilirubine** et **LDH** élevés, **haptoglobine** effondrée." },
+    { "id": "p7", "q": "Mécanisme de la **drépanocytose** ?", "a": "L'**hémoglobine S** s'agglutine sans oxygène : globules en **faucille**, rigides, qui bouchent les vaisseaux et sont détruits." },
+    { "id": "p8", "q": "Facteurs déclenchants d'une crise drépanocytaire ?", "a": "**Froid**, **déshydratation**, **infection**, altitude, effort intense." },
+    { "id": "p9", "q": "Pourquoi un drépanocytaire est-il fragile face au **pneumocoque** ?", "a": "Sa **rate** est abîmée très tôt : vaccins et pénicilline préventive." },
+    { "id": "p10", "q": "Comment reconnaître un **purpura** ?", "a": "Taches rouges ou violettes qui **ne s'effacent pas à la pression**." },
+    { "id": "p11", "q": "Purpura + fièvre ?", "a": "**Purpura fulminans** (méningocoque) à redouter : **appeler le 15**, antibiotique immédiat." },
+    { "id": "p12", "q": "**Hémophilie** : mécanisme et transmission ?", "a": "Déficit en facteur **VIII** (A) ou **IX** (B), lié au chromosome **X** : surtout les garçons." },
+    { "id": "p13", "q": "Pourquoi une **leucémie aiguë** donne-t-elle anémie, infections et saignements ?", "a": "Les **blastes** envahissent la moelle et prennent la place des cellules normales." },
+    { "id": "p14", "q": "Signes qui évoquent un **lymphome** ?", "a": "Ganglion **indolore** persistant, fièvre, **sueurs nocturnes**, amaigrissement." },
+    { "id": "p15", "q": "Que bloque l'**imatinib** ?", "a": "L'enzyme issue du chromosome **Philadelphie**, dans la leucémie myéloïde chronique (thérapie ciblée)." },
+    { "id": "p16", "q": "Définition de la **neutropénie fébrile** ?", "a": "Neutrophiles **< 0,5 G/L** et fièvre **> 38,3 °C** (ou ≥ 38 °C deux fois à une heure d'intervalle)." },
+    { "id": "p17", "q": "Pourquoi la neutropénie fébrile est-elle trompeuse ?", "a": "Sans neutrophiles, **ni pus ni signes locaux** : la fièvre est souvent le seul signe." },
+    { "id": "p18", "q": "🧠 Mnémo : les signes du **myélome** ?", "a": "**CRAB** : Calcium élevé, Rein, Anémie, *Bone* (os)." },
+    { "id": "p19", "q": "🧠 Mnémo : les causes d'anémie **microcytaire** ?", "a": "**FIT** : Fer, Inflammation, Thalassémie." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Une femme végétalienne depuis 8 ans, sans complément, a une anémie avec un VGM à 118 fL et des fourmillements des pieds. On évoque :", "options": ["Une carence en fer isolée", "Une carence en vitamine B12", "Une thalassémie", "Une atteinte des nerfs due à la même carence"], "answer": [1, 3], "explication": "Macrocytose et signes neurologiques : B12. Donner des folates seuls corrigerait l'anémie mais laisserait progresser l'atteinte nerveuse." },
+    { "id": "pq2", "q": "Anémie à 9 g/dL, VGM 74 fL, ferritine 8 µg/L chez un homme de 66 ans. Quelle conduite ?", "options": ["Du fer, et rien d'autre", "Du fer, et une exploration de l'estomac et du côlon", "Une transfusion immédiate, quoi qu'il arrive", "De la vitamine B12"], "answer": [1], "explication": "La carence est prouvée ; reste à trouver le saignement. Une anémie par carence, bien supportée, ne se transfuse en général pas." },
+    { "id": "pq3", "q": "Quels éléments déclenchent ou aggravent une crise drépanocytaire ?", "options": ["Le froid", "La déshydratation", "Une bonne hydratation", "Une infection", "Un séjour en altitude"], "answer": [0, 1, 3, 4], "explication": "Tout ce qui diminue l'oxygène ou ralentit le sang favorise la falciformation." },
+    { "id": "pq4", "q": "Un patient sous chimiothérapie appelle : 38,6 °C, aucun autre signe. Que lui conseiller ?", "options": ["Du paracétamol et rappeler dans deux jours", "Attendre un signe local d'infection", "Se faire évaluer en urgence le jour même", "S'attendre à des hémocultures et à un antibiotique rapide"], "answer": [2, 3], "explication": "Sans neutrophiles, l'infection ne donne presque pas de signes, mais elle avance vite." },
+    { "id": "pq5", "q": "Un homme de 70 ans a mal au dos depuis deux mois, une anémie, une calcémie élevée et une créatinine élevée. On évoque :", "options": ["Une simple arthrose", "Un myélome", "Une hémophilie", "Une carence en folates"], "answer": [1], "explication": "Les quatre lettres de CRAB sont là. On recherche une immunoglobuline monoclonale dans le sang et les urines." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "niveau": 2,
+      "titre": "Un essoufflement qui cachait autre chose",
+      "contexte": "M. H., 67 ans, est essoufflé dans les escaliers depuis deux mois. Il est pâle. Il n'a ni douleur thoracique ni œdème.",
+      "etapes": [
+        { "q": "Quel examen simple demander d'abord ?", "options": ["Une IRM cérébrale", "Une NFS", "Une coloscopie d'emblée", "Un test d'allergie"], "answer": [1], "explication": "Pâleur et essoufflement : on vérifie l'hémoglobine." },
+        { "contexte": "Hémoglobine **8,6 g/dL**, VGM **71 fL**, plaquettes **480 G/L**, leucocytes normaux.", "q": "Comment classer cette anémie ?", "options": ["Microcytaire", "Normocytaire", "Macrocytaire"], "answer": [0], "explication": "VGM inférieur à 80 fL. Les plaquettes un peu élevées sont fréquentes dans la carence en fer." },
+        { "q": "Quels dosages prescrire maintenant ?", "options": ["La ferritine", "La CRP", "La vitamine B12 en priorité", "Le facteur VIII"], "answer": [0, 1], "explication": "Ferritine pour le fer, CRP pour savoir si l'on peut s'y fier." },
+        { "contexte": "Ferritine **6 µg/L**, CRP normale. Il se souvient que ses selles sont parfois plus foncées. Il n'a jamais fait le dépistage du cancer colorectal.", "q": "Quelle est la priorité ?", "options": ["Lui conseiller plus de viande rouge", "Chercher un saignement digestif par endoscopie de l'estomac et coloscopie", "Refaire la prise de sang dans six mois", "Un test de sang dans les selles pour décider"], "answer": [1], "explication": "Le test de dépistage s'adresse aux personnes **sans symptôme**. Ici l'anémie impose directement l'endoscopie." },
+        { "contexte": "La coloscopie montre une **tumeur du côlon droit**. La biopsie confirme un cancer, sans métastase au scanner.", "q": "Pourquoi le côlon droit saigne-t-il souvent sans que le patient le voie ?", "options": ["Le saignement est faible et chronique, mélangé aux selles", "Le côlon droit n'a pas de vaisseaux", "Les selles y sont encore liquides, l'occlusion est tardive"], "answer": [0, 2], "explication": "L'anémie est souvent le premier signe d'un cancer du côlon droit." },
+        { "q": "Quelle prise en charge ?", "options": ["Chirurgie de la tumeur", "Correction de la carence en fer", "Fer seul, puis surveillance", "Discussion en réunion de concertation pluridisciplinaire"], "answer": [0, 1, 3], "explication": "En France, tout traitement de cancer est discuté en RCP, qui décide notamment d'une chimiothérapie complémentaire." }
+      ],
+      "conclusion": "Anémie microcytaire + ferritine basse = carence en fer. Chez un homme, on cherche le saignement digestif. Le fer corrige le chiffre, pas la cause."
+    },
+    {
+      "id": "pc2",
+      "niveau": 3,
+      "titre": "Trois semaines qui changent tout",
+      "contexte": "Lucie, 34 ans, est épuisée depuis trois semaines. Elle a eu deux angines, ses **gencives saignent** et des **petites taches rouges** sont apparues sur ses jambes.",
+      "etapes": [
+        { "q": "Tu appuies sur les taches : elles ne s'effacent pas. Comment les nomme-t-on ?", "options": ["Un érythème", "Un purpura", "Une urticaire"], "answer": [1], "explication": "Le sang est sorti des vaisseaux : la pression ne peut pas le chasser." },
+        { "q": "Quelles lignées semblent touchées ?", "options": ["Les globules rouges (fatigue)", "Les globules blancs efficaces (angines)", "Les plaquettes (saignements)", "Aucune"], "answer": [0, 1, 2], "explication": "Les trois fonctions du sang sont atteintes en même temps : le problème est probablement dans la **moelle**." },
+        { "contexte": "NFS en urgence : hémoglobine **7,9 g/dL**, neutrophiles **0,3 G/L**, plaquettes **18 G/L**, et **60 % de blastes**.", "q": "Quel est le diagnostic le plus probable ?", "options": ["Une carence en fer sévère", "Une mononucléose", "Une leucémie aiguë", "Un myélome"], "answer": [2], "explication": "Des blastes dans le sang et une insuffisance des trois lignées : hospitalisation le jour même en hématologie." },
+        { "q": "Quel examen confirme et précise le type ?", "options": ["Une échographie du foie", "Un myélogramme (ponction de moelle)", "Une radiographie de la main"], "answer": [1], "explication": "Il compte les blastes. L'étude de leurs gènes et chromosomes guide le traitement et le pronostic." },
+        { "contexte": "Le soir, elle a **38,7 °C** et des frissons. Sa gorge est à peine rouge.", "q": "Quelle est la conduite ?", "options": ["Attendre les résultats des hémocultures avant de traiter", "Prélever des hémocultures, puis donner aussitôt un antibiotique à large spectre", "Donner un AINS contre la fièvre"], "answer": [1], "explication": "Neutropénie fébrile. Et un AINS, avec 18 G/L de plaquettes, ferait courir un risque de saignement." },
+        { "q": "Quels produits transfuser ?", "options": ["Des globules rouges, car l'anémie est sévère et mal tolérée", "Des plaquettes, car elle a moins de 20 G/L, saigne et a de la fièvre", "Des neutrophiles de donneur, systématiquement"], "answer": [0, 1], "explication": "En hématologie, le seuil est d'environ 8 g/dL pour les globules rouges. Pour les plaquettes, 10 G/L en prévention, 20 G/L en cas de fièvre." },
+        { "q": "Quel est le principe du traitement de la leucémie ?", "options": ["Une chimiothérapie intensive pour vider la moelle des blastes", "Selon le risque, une greffe de cellules souches", "Une chirurgie de la moelle", "Des vitamines à forte dose"], "answer": [0, 1], "explication": "On accepte une aplasie de plusieurs semaines pour laisser repousser une moelle saine." }
+      ],
+      "conclusion": "Fatigue + infections + saignements = trois lignées atteintes : penser à la moelle. Leucémie aiguë et neutropénie fébrile sont deux urgences."
+    }
+  ]
+}

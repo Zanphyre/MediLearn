@@ -1,6 +1,6 @@
 ## L'homéostasie : garder l'équilibre
 
-Notre milieu intérieur doit rester remarquablement stable : température autour de 37 °C, glycémie autour de 1 g/L, pH du sang entre 7,38 et 7,42, sodium autour de 140 mmol/L… Cette capacité à maintenir l'équilibre malgré les variations extérieures s'appelle l'**{{homéostasie::Capacité de l'organisme à maintenir stables les paramètres de son milieu intérieur (température, glycémie, pH, pression…).}}** (concept formulé par Claude Bernard, puis Walter Cannon).
+Notre milieu intérieur doit rester remarquablement stable : température autour de 37 °C, glycémie autour de 1 g/L, pH du sang entre 7,38 et 7,42, sodium autour de 140 mmol/L… Cette capacité à maintenir l'équilibre malgré les variations extérieures s'appelle l'**{{homéostasie::Capacité de l'organisme à maintenir stables les paramètres de son milieu intérieur (température, glycémie, pH, pression…).}}** (Claude Bernard a décrit la stabilité du « milieu intérieur » au XIXe siècle, et Walter Cannon a créé le mot en 1926).
 
 > [!retenir] Idée clé
 > La plupart des maladies sont des **dérèglements de l'homéostasie**, et la plupart des médicaments servent à **corriger** un paramètre déréglé (tension trop haute, glycémie trop haute…).
@@ -45,7 +45,7 @@ Ce sont les valeurs que l'on retrouve sur un bilan sanguin courant (le **ionogra
 | Glucose à jeun (glycémie) | 0,7 à 1,1 g/L | hypoglycémie / hyperglycémie |
 | Calcium (calcémie) | 2,2 à 2,6 mmol/L | hypocalcémie / hypercalcémie |
 | pH artériel | 7,38 à 7,42 | acidose / alcalose |
-| Température | 36,5 à 37,5 °C | hypothermie / fièvre (hyperthermie) |
+| Température | 36,5 à 37,5 °C | hypothermie / hyperthermie (fièvre à partir de 38 °C) |
 
 > [!attention] Le potassium, un ion dangereux
 > La kaliémie a une marge très étroite. Une **hyperkaliémie** ou une **hypokaliémie** importante peut provoquer des troubles graves du rythme cardiaque. Beaucoup de médicaments la modifient (diurétiques, certains antihypertenseurs) : c'est pour cela qu'on la surveille par des prises de sang.
@@ -55,7 +55,7 @@ Ce sont les valeurs que l'on retrouve sur un bilan sanguin courant (le **ionogra
 - Un médicament a un nom de molécule, la **{{DCI::Dénomination commune internationale : le nom officiel de la molécule active, identique dans tous les pays (ex. paracétamol).}}** (dénomination commune internationale, ex. *paracétamol*), et un ou plusieurs **noms commerciaux** (ex. *Doliprane®, Dafalgan®, Efferalgan®*). En France, les prescriptions doivent mentionner la DCI.
 - Un **{{générique::Médicament qui a la même molécule active, le même dosage et la même forme qu'un médicament original dont le brevet a expiré.}}** contient la même molécule active, au même dosage, qu'un médicament original dont le brevet a expiré.
 - La **{{posologie::La dose d'un médicament, son rythme de prise et la durée du traitement.}}** désigne la dose, le rythme et la durée de prise.
-- Un **{{effet indésirable::Effet nocif et non recherché d'un médicament, survenant aux doses normales.}}** est un effet nocif non voulu. Leur surveillance après la mise sur le marché s'appelle la **pharmacovigilance** (gérée en France par l'ANSM).
+- Un **{{effet indésirable::Effet nocif et non voulu d'un médicament. Il peut survenir aux doses normales, mais aussi en cas de mésusage ou de surdosage.}}** est un effet nocif non voulu. Leur surveillance après la mise sur le marché s'appelle la **pharmacovigilance** (gérée en France par l'ANSM).
 
 ## Pharmacodynamie : ce que le médicament fait au corps
 

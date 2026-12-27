@@ -53,6 +53,9 @@ Chaque **glande surrénale** a deux parties :
 > [!clinique] Les corticoïdes
 > Les **corticoïdes** (prednisone, prednisolone, dexaméthasone…) sont des dérivés du cortisol, utilisés comme **anti-inflammatoires** et **immunosuppresseurs** puissants (asthme, allergies graves, maladies auto-immunes). Au long cours, ils provoquent des effets indésirables prévisibles : prise de poids, diabète, ostéoporose, fragilité aux infections, hypertension. Après un traitement prolongé, on ne les arrête **jamais brutalement**, car les surrénales, mises au repos par le rétrocontrôle, mettent du temps à se réveiller.
 
+> [!memo] Le cortex surrénalien, de dehors en dedans
+> **G-F-R** : **G**lomérulée, **F**asciculée, **R**éticulée. Dans le même ordre : **sel** (aldostérone), **sucre** (cortisol), **sexe** (androgènes).
+
 ## La régulation de la glycémie
 
 Le glucose est le carburant principal des cellules, et le **seul** que le cerveau utilise en temps normal. La glycémie est maintenue autour de **1 g/L** (0,7 à 1,1 g/L à jeun) par deux hormones du pancréas aux effets opposés :
@@ -76,20 +79,20 @@ Le **{{diabète::Maladie caractérisée par une glycémie trop élevée de faço
 | Âge typique | Enfant, adulte jeune | Adulte, souvent après 40 ans (de plus en plus tôt) |
 | Terrain | Pas de lien avec le mode de vie | **Surpoids**, sédentarité, hérédité |
 | Début | Brutal : soif intense, urines abondantes, amaigrissement | Souvent **silencieux** pendant des années |
-| Traitement | **Insuline** indispensable, à vie | Hygiène de vie, **metformine**, puis autres médicaments, parfois insuline |
+| Traitement | **Insuline** indispensable, à vie | Hygiène de vie, **metformine**, puis gliflozine ou agoniste du GLP-1 (plus tôt en cas de maladie du cœur ou des reins), parfois insuline |
 
 > [!clinique] Les complications du diabète
 > Une glycémie trop élevée pendant des années abîme les vaisseaux : petits vaisseaux des **yeux** (rétinopathie), des **reins** (néphropathie), des **nerfs** (neuropathie, avec risque de plaies du pied), et gros vaisseaux (**infarctus**, **AVC**). D'où le suivi par le dosage de l'**HbA1c** (hémoglobine glyquée), qui reflète la glycémie moyenne des **3 derniers mois** (objectif habituel : environ 7 %).
 
 > [!attention] L'hypoglycémie
-> Chez un diabétique traité par insuline (ou certains comprimés), la glycémie peut trop baisser (< 0,7 g/L) : sueurs, tremblements, faim, palpitations, puis confusion, voire coma. Le geste immédiat chez une personne consciente : donner **du sucre** (morceaux de sucre, jus de fruit). Si la personne est inconsciente : ne rien donner par la bouche, la mettre en position latérale de sécurité et appeler le 15 (une injection de glucagon peut être faite).
+> Chez un diabétique traité par insuline (ou certains comprimés), la glycémie peut trop baisser (< 0,7 g/L) : sueurs, tremblements, faim, palpitations, puis confusion, voire coma. Le geste immédiat chez une personne consciente : donner **15 g de sucre** (3 morceaux de sucre, ou un petit verre de jus de fruit), puis un en-cas. Si la personne est inconsciente : ne rien donner par la bouche, la mettre en position latérale de sécurité et appeler le 15 (une injection de glucagon peut être faite).
 
 ## Les médicaments endocriniens courants
 
 | Classe | Exemples (DCI) | Mécanisme | Utilisation | Points d'attention |
 |---|---|---|---|---|
 | **Insulines** | insuline rapide (asparte, lispro), lente (glargine) | Remplacent l'insuline | Diabète de type 1, type 2 avancé | **Hypoglycémie** |
-| **Biguanides** | **metformine** | Diminue la production de glucose par le foie et améliore la sensibilité à l'insuline | **1er choix** du diabète de type 2 | Troubles digestifs ; ne donne pas d'hypoglycémie seule |
+| **Biguanides** | **metformine** | Diminue la production de glucose par le foie et améliore la sensibilité à l'insuline | **1er choix** du diabète de type 2 | Troubles digestifs ; ne donne pas d'hypoglycémie seule ; à suspendre en cas d'insuffisance rénale aiguë |
 | **Sulfamides hypoglycémiants** | gliclazide | Stimulent la sécrétion d'insuline | Diabète de type 2 | **Hypoglycémie** |
 | **Agonistes du GLP-1** | sémaglutide, liraglutide, dulaglutide | Imitent une hormone intestinale : plus d'insuline après les repas, moins d'appétit | Diabète de type 2, obésité | Nausées ; injections |
 | **Gliflozines** (inhibiteurs de SGLT2) | dapagliflozine, empagliflozine | Font éliminer le glucose dans les urines | Diabète de type 2 (protègent aussi cœur et reins) | Mycoses génitales |

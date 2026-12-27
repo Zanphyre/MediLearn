@@ -1,0 +1,61 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Les deux temps d'une **allergie immédiate** ?", "a": "**Sensibilisation** (IgE fixées sur les mastocytes, silencieuse) puis **déclenchement** au contact suivant (libération d'**histamine**)." },
+    { "id": "p2", "q": "Effets de l'**histamine** ?", "a": "Rougeur (vasodilatation), gonflement (perméabilité), démangeaisons, contraction des bronches." },
+    { "id": "p3", "q": "Les 4 types d'hypersensibilité ?", "a": "**I** : IgE, immédiate. **II** : anticorps contre des cellules. **III** : complexes immuns. **IV** : retardée, lymphocytes T." },
+    { "id": "p4", "q": "L'**eczéma de contact** au nickel : quel type d'hypersensibilité ?", "a": "**Type IV**, retardée (48 à 72 h), par les lymphocytes T." },
+    { "id": "p5", "q": "Traitement de l'**anaphylaxie** ?", "a": "**Adrénaline intramusculaire** dans la cuisse, sans attendre, puis appeler le **15** et allonger la personne." },
+    { "id": "p6", "q": "Pourquoi l'**adrénaline** corrige-t-elle l'anaphylaxie ?", "a": "Elle **contracte les vaisseaux** (tension), **dilate les bronches**, soutient le cœur et freine les mastocytes." },
+    { "id": "p7", "q": "Pourquoi un antihistaminique ne suffit-il pas dans l'anaphylaxie ?", "a": "Trop **lent**, et sans effet sur la **chute de tension** ni sur le bronchospasme." },
+    { "id": "p8", "q": "Quelle part des personnes « allergiques à la pénicilline » l'est vraiment ?", "a": "Environ **1 sur 10** après un bilan allergologique." },
+    { "id": "p9", "q": "Qu'est-ce que la **tolérance** immunitaire ?", "a": "L'absence de réponse contre le **soi**. Sa rupture mène à l'**auto-immunité**." },
+    { "id": "p10", "q": "Signes typiques du **lupus** ? Anticorps recherchés ?", "a": "Femme jeune, éruption en **ailes de papillon**, douleurs articulaires, atteinte du rein. **Antinucléaires**, puis **anti-ADN natif**." },
+    { "id": "p11", "q": "Quelles cellules le **VIH** détruit-il ? Seuil du risque opportuniste ?", "a": "Les lymphocytes T **CD4**. En dessous de **200/mm³**." },
+    { "id": "p12", "q": "Que signifie « **indétectable = intransmissible** » ?", "a": "Sous traitement efficace, le VIH n'est plus transmis lors des rapports sexuels." },
+    { "id": "p13", "q": "Qu'est-ce que le **sepsis** ?", "a": "Une **défaillance d'organe** due à une **réponse déréglée** du corps contre une infection. Urgence vitale." },
+    { "id": "p14", "q": "Signes d'alerte d'un sepsis ?", "a": "**Confusion**, **respiration rapide**, **tension basse**, marbrures, urines rares." },
+    { "id": "p15", "q": "Que signifie la terminaison **-mab** ?", "a": "Anticorps monoclonal (*monoclonal antibody*) : adalimumab, rituximab…" },
+    { "id": "p16", "q": "Que dépister avant un **anti-TNF** ?", "a": "La **tuberculose** (y compris latente), que le traitement peut réactiver." },
+    { "id": "p17", "q": "Comment agissent les **anti-PD-1** ? Effet indésirable logique ?", "a": "Ils lèvent le **frein** des lymphocytes T contre la tumeur. Risque : effets **auto-immuns**." },
+    { "id": "p18", "q": "🧠 Mnémo : les 4 types d'hypersensibilité ?", "a": "**ACID** : Anaphylaxie, Cytotoxique, Immuns complexes, Différée." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Une personne fait une anaphylaxie après une piqûre de guêpe. Que faire ?", "options": ["Attendre l'effet d'un comprimé d'antihistaminique", "Injecter l'adrénaline dans la cuisse", "Appeler le 15", "La faire marcher pour qu'elle reste éveillée", "L'allonger si elle respire correctement"], "answer": [1, 2, 4], "explication": "Se lever peut faire s'effondrer la tension. L'adrénaline est le seul traitement de première ligne." },
+    { "id": "pq2", "q": "Une éruption qui démange apparaît sous un bracelet fantaisie **deux jours** après l'avoir mis. Il s'agit probablement :", "options": ["D'une allergie immédiate à IgE", "D'une hypersensibilité retardée (type IV)", "D'un eczéma de contact, par exemple au nickel", "D'un début d'anaphylaxie"], "answer": [1, 2], "explication": "Le délai de 48 h est la signature des lymphocytes T." },
+    { "id": "pq3", "q": "Quelles maladies sont **auto-immunes** ?", "options": ["Diabète de type 1", "Diabète de type 2", "Myasthénie", "Goutte", "Maladie cœliaque"], "answer": [0, 2, 4], "explication": "Le type 2 est une résistance à l'insuline, la goutte une maladie des cristaux d'acide urique." },
+    { "id": "pq4", "q": "Concernant le VIH traité efficacement :", "options": ["Le virus est éliminé définitivement du corps", "L'espérance de vie est proche de la normale", "Les CD4 remontent", "Le virus n'est plus transmis par voie sexuelle", "On peut arrêter le traitement après un an"], "answer": [1, 2, 3], "explication": "Le virus reste caché dans des cellules réservoirs : l'arrêt du traitement le fait réapparaître." },
+    { "id": "pq5", "q": "Un patient reçoit un anti-PD-1 pour un mélanome et développe une diarrhée sévère. Pourquoi ?", "options": ["Le médicament détruit les bactéries intestinales", "Les lymphocytes libérés de leur frein attaquent aussi le côlon", "C'est forcément une gastro-entérite", "C'est un effet indésirable auto-immun, à signaler en urgence"], "answer": [1, 3], "explication": "On n'arrête pas le frein seulement contre la tumeur. Le traitement repose souvent sur les corticoïdes." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "niveau": 2,
+      "titre": "Un gâteau au mariage",
+      "contexte": "Inès, 24 ans, allergique à l'**arachide**, mange une part de gâteau. Dix minutes plus tard : plaques rouges qui démangent, lèvres gonflées, **voix rauque**, **sifflements**, vertiges.",
+      "etapes": [
+        { "q": "Quel est le diagnostic ?", "options": ["Une simple urticaire", "Une crise d'angoisse", "Une anaphylaxie", "Une intoxication alimentaire"], "answer": [2], "explication": "Plusieurs organes touchés en quelques minutes (peau, voies aériennes, circulation) après un allergène connu." },
+        { "q": "Elle a un stylo d'adrénaline dans son sac. Que faire ?", "options": ["L'injecter immédiatement dans la face externe de la cuisse", "Attendre qu'elle perde connaissance", "Donner d'abord un antihistaminique et observer", "Faire appeler le 15"], "answer": [0, 3], "explication": "Le retard à l'adrénaline est le principal facteur de gravité. L'injection se fait même à travers un vêtement." },
+        { "q": "Elle respire difficilement mais reste consciente. Quelle position ?", "options": ["Debout, pour mieux respirer", "Demi-assise, sans la faire marcher", "À plat ventre"], "answer": [1], "explication": "Allongée jambes surélevées si la tension chute, demi-assise si la gêne respiratoire domine." },
+        { "contexte": "Au bout de **8 minutes**, elle siffle toujours et devient pâle.", "q": "Que faire ?", "options": ["Rien, l'effet va venir", "Faire une deuxième injection d'adrénaline", "La conduire en voiture chez son médecin"], "answer": [1], "explication": "On peut répéter l'injection après 5 à 10 minutes. D'où le conseil de toujours porter **deux** stylos." },
+        { "contexte": "À l'hôpital, tout rentre dans l'ordre. Elle veut repartir aussitôt.", "q": "Pourquoi la garder plusieurs heures en surveillance ?", "options": ["Une seconde réaction peut survenir à distance de la première", "Pour attendre le résultat des IgE", "Parce que l'adrénaline est toxique pendant 24 h"], "answer": [0], "explication": "Ces réactions **biphasiques** justifient au moins 6 heures de surveillance, davantage si la réaction était grave." },
+        { "q": "Que prévoir pour la sortie ?", "options": ["Deux stylos auto-injecteurs, avec démonstration", "Un plan d'action écrit", "Une consultation d'allergologie", "Un antihistaminique tous les jours à vie"], "answer": [0, 1, 2], "explication": "Le meilleur traitement est l'éviction de l'allergène et la préparation à l'accident." }
+      ],
+      "conclusion": "Anaphylaxie : plusieurs organes, en quelques minutes. **Adrénaline IM d'abord**, puis le 15, la bonne position, une deuxième dose si besoin, et une surveillance d'au moins 6 heures."
+    },
+    {
+      "id": "pc2",
+      "niveau": 3,
+      "titre": "Fatigue, soleil et protéines dans les urines",
+      "contexte": "Awa, 27 ans, est fatiguée depuis trois mois. Elle a des **douleurs des doigts et des poignets** et une **rougeur des joues** apparue après une semaine à la plage.",
+      "etapes": [
+        { "q": "Quels éléments orientent vers une maladie auto-immune systémique ?", "options": ["Une femme jeune", "L'atteinte de plusieurs organes", "Une éruption déclenchée par le soleil", "La durée supérieure à une semaine à elle seule"], "answer": [0, 1, 2], "explication": "Aucun signe ne suffit isolément : c'est leur association qui fait penser au lupus." },
+        { "contexte": "Bilan : globules blancs et plaquettes un peu bas, **anticorps antinucléaires** très élevés, **anti-ADN natif** positifs.", "q": "Comment interpréter ces anticorps ?", "options": ["Des antinucléaires positifs suffisent toujours à affirmer un lupus", "Les antinucléaires sont sensibles mais peu spécifiques", "Les anti-ADN natif sont beaucoup plus spécifiques du lupus", "Ils prouvent une infection récente"], "answer": [1, 2], "explication": "Des antinucléaires faibles existent chez des personnes en bonne santé. Ici, clinique et anti-ADN concordent." },
+        { "contexte": "La bandelette urinaire montre des **protéines** et du **sang**. La créatinine est normale.", "q": "Pourquoi est-ce important ?", "options": ["Cela peut révéler une atteinte des glomérules", "C'est banal chez la femme jeune", "L'atteinte du rein conditionne la gravité et le traitement", "Cela élimine le lupus"], "answer": [0, 2], "explication": "Des complexes immuns se déposent dans les glomérules (type III). La créatinine peut rester normale au début." },
+        { "q": "Quel examen précise l'atteinte du rein ?", "options": ["Une radiographie du thorax", "Une coloscopie", "Une biopsie du rein"], "answer": [2], "explication": "Elle distingue les différentes formes et guide le traitement." },
+        { "q": "Quels traitements sont logiques ?", "options": ["L'hydroxychloroquine au long cours", "Des corticoïdes et un immunosuppresseur pour l'atteinte rénale", "Des antibiotiques pendant six mois", "Une protection solaire"], "answer": [0, 1, 3], "explication": "L'hydroxychloroquine diminue les poussées ; elle impose une surveillance des yeux." },
+        { "q": "Sous corticoïdes et immunosuppresseur, que surveiller en priorité ?", "options": ["Les infections", "La tension et la glycémie", "La repousse des cheveux uniquement", "Les vaccins, en évitant les vivants atténués"], "answer": [0, 1, 3], "explication": "Freiner l'immunité expose aux infections : c'est le prix de tous ces traitements." }
+      ],
+      "conclusion": "Lupus : femme jeune, peau, articulations, sang, **rein**. Une bandelette urinaire simple peut changer le pronostic. Traitement de fond : hydroxychloroquine, renforcé si un organe est menacé."
+    }
+  ]
+}

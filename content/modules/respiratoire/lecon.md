@@ -73,6 +73,9 @@ Volumes utiles : à chaque respiration calme, on mobilise environ **0,5 L** (le 
 > [!clinique] Les signes d'une détresse respiratoire
 > Respiration rapide (polypnée), utilisation des muscles du cou, lèvres bleues (**{{cyanose::Coloration bleutée de la peau et des lèvres due à un manque d'oxygène dans le sang.}}**), difficulté à parler, SpO₂ basse. C'est une urgence.
 
+> [!memo] Pneumonie : le score CRB-65
+> **C**onfusion, **R**espiration ≥ 30/min, **B**asse pression (systolique < 90 ou diastolique ≤ 60), âge ≥ **65** ans. Dès un critère, l'hôpital se discute.
+
 ## Les médicaments respiratoires courants
 
 Beaucoup de ces médicaments sont **inhalés** : ils agissent directement dans les bronches, à faible dose, avec moins d'effets indésirables.
@@ -83,7 +86,7 @@ Beaucoup de ces médicaments sont **inhalés** : ils agissent directement dans l
 | **Bêta-2 agonistes de longue durée** | formotérol, salmétérol | Même mécanisme, effet de 12 h | Traitement de fond, toujours associés à un corticoïde dans l'asthme | Idem |
 | **Corticoïdes inhalés** | budésonide, béclométasone, fluticasone | Diminuent l'**inflammation** des bronches | **Traitement de fond** de l'asthme | Mycose de la bouche (se rincer la bouche après) |
 | **Anticholinergiques inhalés** | tiotropium | Bloquent l'action du parasympathique (qui resserre les bronches) | BPCO | Bouche sèche |
-| **Antibiotiques** | amoxicilline | Tuent les bactéries | Pneumonie à pneumocoque | Allergie, diarrhée |
+| **Antibiotiques** | amoxicilline | Tuent les bactéries | Pneumonie à pneumocoque (souvent 3 à 7 jours selon l'évolution) | Allergie, diarrhée |
 | **Antitussifs / mucolytiques** | dextrométhorphane… | Calment la toux | Toux sèche gênante | Somnolence ; peu d'intérêt prouvé |
 
 > [!retenir] Asthme : deux types de traitements

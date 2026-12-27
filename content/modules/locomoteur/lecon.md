@@ -42,6 +42,9 @@ Un os long comporte une partie centrale, la **diaphyse**, et deux extrémités, 
 > [!clinique] L'ostéoporose
 > L'**{{ostéoporose::Maladie où les os deviennent moins denses et plus fragiles, avec un risque de fracture au moindre traumatisme.}}** est une diminution de la densité et de la qualité de l'os, qui devient fragile. Elle touche surtout les femmes après la **ménopause** (chute des œstrogènes) et les personnes âgées. Elle se révèle souvent par une **fracture** après une simple chute : poignet, vertèbre, **col du fémur**. On la mesure par l'**ostéodensitométrie**.
 
+> [!memo] Les 8 os du poignet
+> « **S**ur **L**a **T**able, **P**ose **T**on **T**hé **C**ôté **H**aut » : **S**caphoïde, **L**unatum, **T**riquétrum, **P**isiforme, puis **T**rapèze, **T**rapézoïde, **C**apitatum, **H**amatum.
+
 ## Les articulations
 
 Une **articulation** est la jonction entre deux os. Selon leur mobilité :
@@ -87,13 +90,13 @@ Quelques muscles à connaître : **deltoïde** (épaule), **pectoraux**, **bicep
 
 ## Les médicaments de la douleur et de l'inflammation
 
-La douleur est le premier motif de consultation, et ces médicaments sont parmi les plus utilisés au monde. L'OMS les classe en **paliers** selon l'intensité de la douleur :
+La douleur est le premier motif de consultation, et ces médicaments sont parmi les plus utilisés au monde. L'OMS les a classés en **paliers** selon l'intensité de la douleur. Conçue en 1986 pour la douleur du cancer, cette échelle reste très utilisée, mais elle est aujourd'hui jugée trop simple (elle convient mal, par exemple, aux douleurs neuropathiques) :
 
 | Palier | Classe | Exemples (DCI) | Mécanisme simplifié | Points d'attention |
 |---|---|---|---|---|
 | **1** (douleur légère à modérée) | **Paracétamol** | paracétamol (Doliprane®, Dafalgan®) | Antalgique et antipyrétique (contre la fièvre), action surtout centrale ; **pas anti-inflammatoire** | Toxique pour le **foie** en surdosage |
 | **1** | **AINS** (anti-inflammatoires non stéroïdiens) | **ibuprofène** (Advil®), kétoprofène, naproxène, diclofénac ; aspirine à dose antalgique | Bloquent les enzymes **COX** → moins de **prostaglandines** (douleur, fièvre, inflammation) | **Estomac** (ulcère), **rein**, saignements ; contre-indiqués à partir du 6e mois de grossesse |
-| **2** (douleur modérée) | **Opioïdes faibles** | tramadol, codéine | Activent faiblement les récepteurs des opioïdes | Nausées, somnolence, constipation, dépendance |
+| **2** (douleur modérée) | **Opioïdes faibles** | tramadol, codéine | Activent faiblement les récepteurs des opioïdes | Nausées, somnolence, constipation, dépendance ; ordonnance sécurisée et 12 semaines au maximum en France |
 | **3** (douleur intense) | **Opioïdes forts** | morphine, oxycodone, fentanyl | Activent les récepteurs des opioïdes | Dépression respiratoire, constipation, dépendance |
 
 Autres médicaments de l'appareil locomoteur :
@@ -105,6 +108,7 @@ Autres médicaments de l'appareil locomoteur :
 - **Méthotrexate** : traitement de fond de la **polyarthrite rhumatoïde** (une prise **par semaine**, jamais quotidienne).
 
 > [!attention] Les erreurs fréquentes
+> - Prendre un **AINS** en cas d'**infection** (angine, otite, toux, peau, varicelle) peut l'aggraver : en cas de fièvre, on préfère le paracétamol.
 > - Associer **deux AINS**, ou un AINS + aspirine, augmente les risques sans augmenter l'efficacité.
 > - Le **paracétamol** est présent dans de nombreux médicaments (contre le rhume, associations avec la codéine…) : attention au surdosage en les cumulant.
 > - Le **méthotrexate** pris par erreur tous les jours au lieu d'une fois par semaine peut être mortel.

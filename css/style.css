@@ -120,6 +120,8 @@ a.card:hover { transform: translateY(-2px); border-color: var(--accent); }
 .callout.clinique { border-color: var(--red); background: var(--red-soft); }
 .callout.attention { border-color: var(--amber); background: var(--amber-soft); }
 .callout.etymo { border-color: #7c3aed; background: rgba(124, 58, 237, .08); }
+.callout.memo { border-color: #db2777; background: rgba(219, 39, 119, .08); }
+.callout.memo .callout-title::before { content: '🧠 '; }
 
 .term { border-bottom: 1.5px dotted var(--accent); cursor: help; }
 .tooltip { position: fixed; z-index: 100; max-width: 320px; background: #111827; color: #f9fafb; padding: 8px 12px; border-radius: 8px; font-size: .85rem; line-height: 1.45; pointer-events: none; box-shadow: var(--shadow); }

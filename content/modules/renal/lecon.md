@@ -86,3 +86,6 @@ D'autres médicaments courants touchent le rein :
 
 > [!attention] Adapter les doses au rein
 > Beaucoup de médicaments sont éliminés par le rein. Chez un patient dont le DFG est diminué (souvent le sujet âgé), il faut **réduire les doses** ou en choisir d'autres. C'est l'une des premières choses que vérifie un médecin avant de prescrire.
+
+> [!memo] Les diurétiques le long du néphron
+> « **G**ardez **À** **T**able le **S**el » : **G**liflozine (tube proximal), diurétique de l'**A**nse, **T**hiazidique (tube distal), **S**pironolactone (tube collecteur).
