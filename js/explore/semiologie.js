@@ -12,7 +12,7 @@ async function reel(nom) {
     const seg = rep[nom].seg; const zones = []; const reperes = [];
     // 1 = B1, 2 = systole, 3 = B2, 4 = diastole (segmentation fournie avec la base)
     for (const [a, b, e] of seg) { if (e === 1) reperes.push([a, 'B1']); if (e === 3) reperes.push([a, 'B2']); if (e === 2) zones.push([a, b, 'Systole', 'sys']); if (e === 4) zones.push([a, b, 'Diastole', 'dia']); }
-    sonsPrets.set(nom, { ...s, reperes, zones, court: true });
+    sonsPrets.set(nom, { ...s, reperes, zones, court: seg.length > 0 }); // les poumons sont montrés en entier : deux respirations
   }
   return sonsPrets.get(nom);
 }
@@ -84,7 +84,7 @@ export async function vueListe(app) {
     <div class="grid semio-grid">${d.sons.filter((s) => s.g === 'poumon').map((s) => carte(s, s.reel ? '🎙️' : '🔊')).join('')}</div>
     <h2>👀 Les signes visibles</h2><div class="actions">${q('signes', '🎯 Quiz : du signe à la maladie')}</div>
     <div class="grid semio-grid">${d.signes.map((s) => carte(s, s.emoji)).join('')}</div>
-    <p class="disclaimer">🔊 son de synthèse, fabriqué par MediLearn pour faire ressortir un signe à la fois. 🎙️ contient aussi un enregistrement réel. ${esc(d.creditReel)} Ces pages servent à apprendre, pas à se diagnostiquer.</p>`;
+    <p class="disclaimer">🔊 son de synthèse, fabriqué par MediLearn pour faire ressortir un signe à la fois. 🎙️ contient aussi un son enregistré au stéthoscope. ${esc(d.creditReel)} ${esc(d.creditMannequin)} Ces pages servent à apprendre, pas à se diagnostiquer.</p>`;
   const montre = (g) => { const [n, t] = d.foyers[g.dataset.foyer]; app.querySelectorAll('.foyer').forEach((x) => x.classList.toggle('on', x === g)); const sons = d.sons.filter((s) => s.foyer === g.dataset.foyer); app.querySelector('#foyer').innerHTML = `<strong class="a3d-nom">${esc(n)}</strong><p>${inline(t)}</p>${sons.length ? `<p class="a3d-hint">À écouter ici :</p><div class="select-row">${sons.map((s) => `<a class="chip" href="#/semiologie/${s.id}">${esc(s.titre)}</a>`).join('')}</div>` : ''}`; };
   app.querySelectorAll('.foyer').forEach((g) => { g.addEventListener('click', () => montre(g)); g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); montre(g); } }); });
   return null;
@@ -103,7 +103,7 @@ export async function vueSigne(app, id) {
     <h1>${estSon ? (s.g === 'coeur' ? '❤️' : '🫁') : s.emoji} ${esc(s.titre)}</h1>
     ${estSon ? `<div class="semio-fiche"><div>
         <div class="card son"><h3>🔊 Son de synthèse</h3><div data-l="synth"></div></div>
-        ${s.reel ? '<div class="card son"><h3>🎙️ Enregistrement réel</h3><div data-l="reel"></div></div>' : ''}
+        ${s.reel ? `<div class="card son"><h3>🎙️ ${s.g === 'poumon' ? 'Enregistré sur un mannequin' : 'Enregistrement réel'}</h3><div data-l="reel"></div></div>` : ''}
         ${normal !== s ? `<div class="card son"><h3>↔️ Pour comparer : ${esc(normal.titre)}</h3><div data-l="normal"></div></div>` : ''}
       </div><div class="figure semio-foyer">${thorax(d.foyers, [s.foyer])}<figcaption><strong>${esc(d.foyers[s.foyer][0])}</strong><br>${inline(d.foyers[s.foyer][1])}</figcaption></div></div>
       <p class="a3d-hint">${CONSEIL}</p>`
@@ -114,7 +114,7 @@ export async function vueSigne(app, id) {
       <div class="callout clinique"><span class="callout-title">À quoi cela fait penser</span><ul>${s.evoque.map((x) => `<li>${inline(x)}</li>`).join('')}</ul></div>
     </article>
     <div class="actions"><a class="btn" href="#/module/${s.module}">📘 Revoir la leçon</a>${prev ? `<a class="btn" href="#/semiologie/${prev.id}">← ${esc(prev.titre)}</a>` : ''}${next ? `<a class="btn" href="#/semiologie/${next.id}">${esc(next.titre)} →</a>` : ''}</div>
-    ${s.reel ? `<p class="a3d-credit">${esc(d.creditReel)}</p>` : ''}`;
+    ${s.reel ? `<p class="a3d-credit">${esc(s.g === 'poumon' ? d.creditMannequin : d.creditReel)}</p>` : ''}`;
   if (!estSon) return null;
   const L = [lecteur(app.querySelector('[data-l=synth]'), s.id, () => synth(s.id))];
   if (s.reel) L.push(lecteur(app.querySelector('[data-l=reel]'), s.reel, () => reel(s.reel)));
