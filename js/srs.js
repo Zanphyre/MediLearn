@@ -4,7 +4,7 @@
 //   - la difficulté D (1 à 10) ;
 // et planifie la révision quand la probabilité de rappel atteint la rétention visée (90 % par défaut).
 // Notes : 0 = À revoir, 1 = Difficile, 2 = Bien, 3 = Facile (= notes FSRS 1 à 4).
-import { today } from './store.js';
+import { today, dayOf } from './store.js';
 
 export const GRADES = [
   { key: 'again', label: 'À revoir', shortcut: '1' },
@@ -18,6 +18,9 @@ const W = [0.4872, 1.4003, 3.7145, 13.8206, 5.1618, 1.2298, 0.8975, 0.031, 1.647
 const DECAY = -0.5;
 const FACTOR = 19 / 81; // garantit R(S, S) = 0,9
 let retention = 0.9;
+
+/** Nombre de révisions récentes gardées dans chaque carte (h), pour fusionner deux appareils. */
+export const HISTORY_MAX = 20;
 
 export function setRetention(r) { retention = Math.min(0.97, Math.max(0.7, r || 0.9)); }
 
@@ -69,10 +72,10 @@ export function migrate(state) {
   return { stability: S, difficulty: D, reps: state.reps || 0, lapses: state.lapses || 0, last: state.last || today(), due: state.due || today(), interval: state.interval || 0 };
 }
 
-/** Calcule le nouvel état d'une carte après une réponse (note 0 à 3). */
-export function schedule(prev, grade) {
+/** Calcule le nouvel état d'une carte après une réponse (note 0 à 3), donnée à l'instant `at` (ms). */
+export function schedule(prev, grade, at = Date.now()) {
   const g = grade + 1;
-  const t0 = today();
+  const t0 = dayOf(new Date(at));
   const s = migrate(prev);
   let S; let D; let lapses = s?.lapses || 0;
   if (!s || !s.stability) {
@@ -89,6 +92,7 @@ export function schedule(prev, grade) {
     stability: +S.toFixed(3), difficulty: +D.toFixed(3),
     reps: g === 1 ? (s?.reps || 0) : (s?.reps || 0) + 1, lapses,
     interval: iv, last: t0, due: addDays(t0, Math.max(iv, g === 1 ? 1 : iv)),
+    h: [...(prev?.h || []), [at, grade]].slice(-HISTORY_MAX), // [instant, note] : ne pas retirer, la synchro s'en sert
   };
 }
 
