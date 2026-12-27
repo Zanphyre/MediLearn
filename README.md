@@ -6,7 +6,7 @@ Application web (PWA) pour se construire une culture générale médicale solide
 
 ## Fonctionnalités
 
-- **10 modules** : le langage médical, cellule et tissus, homéostasie et bases du médicament, puis les 7 grands appareils (cardiovasculaire, respiratoire, rein, nerveux, digestif, endocrinien, locomoteur).
+- **14 modules** : le langage médical, cellule et tissus, homéostasie et bases du médicament, puis les 7 grands appareils (cardiovasculaire, respiratoire, rein, nerveux, digestif, endocrinien, locomoteur), et quatre modules pour aller plus loin (immunologie, hématologie, dermatologie, pharmacologie approfondie).
 - **Leçons** illustrées : schémas SVG interactifs (clic sur chaque élément) et images libres de droits (Wikimedia Commons, planches du Gray's Anatomy), avec leurs sources.
 - **Termes médicaux survolables** et **glossaire** généré automatiquement.
 - **Physiopathologie** pour chaque appareil (HTA, asthme, insuffisance rénale, AVC, diabète, arthrose…), avec ses propres cartes, QCM et cas.
@@ -14,7 +14,7 @@ Application web (PWA) pour se construire une culture générale médicale solide
 - **Révisions mélangées** : cartes de plusieurs modules entrelacées (jamais deux du même module d'affilée), modules au choix, ou révision bloc par bloc.
 - **16 animations pédagogiques** (cycle cardiaque, ECG, hémostase, ventilation, échanges gazeux, asthme, néphron, potentiel d'action, myéline, synapse, péristaltisme, glycémie, thermorégulation, pharmacocinétique, pompe Na⁺/K⁺, sarcomère) : lecture étape par étape, curseur, vitesse, comparaison normal / maladie / médicament, et deux questions de vérification à la fin. Elles respectent le réglage « réduire les animations » du système.
 - **Schémas à compléter** (légendes masquées, en liste ou de mémoire) et **flux à remettre dans l'ordre** (circulation, trajet de l'urine, potentiel d'action…).
-- **QCM** au format EDN (plusieurs réponses justes possibles) et **cas cliniques** en dossiers progressifs.
+- **QCM** au format EDN (plusieurs réponses justes possibles) et **cas cliniques** en dossiers progressifs, sur trois niveaux (découverte, raisonnement, dossier complet).
 - **Tableau de bord** : cartes à réviser, série de jours, activité sur 30 jours, progression par module.
 - **PWA** : installable sur Mac (Safari › Fichier › Ajouter au Dock) et iPhone, fonctionne hors ligne.
 - **Synchronisation** de la progression entre ordinateur et téléphone, avec ou sans connexion.
@@ -35,11 +35,11 @@ Chaque module est un dossier `content/modules/<id>/` avec deux fichiers :
 
 - `lecon.md` : la leçon en Markdown, avec quelques extensions :
   - `{{terme::définition}}` : terme survolable, ajouté au glossaire ;
-  - `> [!retenir] Titre` (ou `clinique`, `attention`, `etymo`, `note`) : encadré ;
+  - `> [!retenir] Titre` (ou `clinique`, `attention`, `etymo`, `note`, `memo` pour une mnémotechnique) : encadré ;
   - `@figure: URL | légende | crédit (auteur, licence) | lien source` : image ;
   - `@schema: fichier.svg | légende` : schéma interactif de `assets/schemas/` (les éléments portant `data-title` et `data-info` sont cliquables) ;
   - `@animation: id | légende` : animation de `js/anim/defs/<id>.js`.
-- `exercices.json` : `flashcards` (`id`, `q`, `a`), `qcm` (`id`, `q`, `options`, `answer` = indices des bonnes réponses, `explication`) et `cas` (`id`, `titre`, `contexte`, `etapes`, `conclusion`).
+- `exercices.json` : `flashcards` (`id`, `q`, `a`), `qcm` (`id`, `q`, `options`, `answer` = indices des bonnes réponses, `explication`) et `cas` (`id`, `niveau` de 1 à 3, `titre`, `contexte`, `etapes`, `conclusion`). Les options s'affichent dans l'ordre du fichier : varier la place des bonnes réponses.
 
 Deux fichiers optionnels ajoutent l'onglet physiopathologie : `physiopathologie.md` (même syntaxe) et `physiopathologie.json` (même format qu'`exercices.json`, ids distincts : `p1`, `pq1`, `pc1`…).
 

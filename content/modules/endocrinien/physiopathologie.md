@@ -20,7 +20,7 @@ Des lymphocytes détruisent les **cellules bêta** du pancréas (maladie **auto-
 2. **Compensation** : pendant des années, le pancréas produit **plus d'insuline** (hyperinsulinisme) et la glycémie reste normale.
 3. **Épuisement** : les cellules bêta, surmenées et abîmées par l'excès de glucose et de graisses, finissent par ne plus suivre : la glycémie monte. Le diabète est souvent découvert à ce stade, sur une prise de sang.
 
-L'évolution est progressive : on commence par l'hygiène de vie et la **metformine**, puis on ajoute d'autres médicaments, et parfois de l'insuline après des années.
+L'évolution est progressive : on commence par l'hygiène de vie, puis la **metformine**, puis on ajoute d'autres médicaments, et parfois de l'insuline après des années. Si le patient a une maladie du cœur ou des reins, la HAS (2024) recommande de privilégier les classes qui les protègent : **gliflozines** et **agonistes du GLP-1**.
 
 > [!clinique] Pourquoi l'activité physique marche
 > Le muscle qui travaille fait entrer du glucose **même sans insuline**, et l'activité régulière améliore la sensibilité à l'insuline. La perte de poids réduit la graisse viscérale. Ces mesures agissent directement sur le mécanisme de la maladie.
@@ -31,7 +31,7 @@ L'excès de glucose se fixe sur les protéines (c'est la **glycation**, la même
 
 | Type | Vaisseaux | Complications |
 |---|---|---|
-| **Microangiopathie** | Petits vaisseaux | **Rétinopathie** (première cause de cécité évitable chez l'adulte), **néphropathie** (première cause de dialyse avec l'HTA), **neuropathie** (perte de sensibilité des pieds) |
+| **Microangiopathie** | Petits vaisseaux | **Rétinopathie** (l'une des premières causes de cécité avant 65 ans), **néphropathie** (première cause de dialyse avec l'HTA), **neuropathie** (perte de sensibilité des pieds) |
 | **Macroangiopathie** | Gros vaisseaux | Athérosclérose accélérée : **infarctus**, **AVC**, artérite des jambes |
 
 Le **pied diabétique** combine les deux : le patient ne sent pas une blessure (neuropathie), qui cicatrise mal faute de sang (artérite) et s'infecte. C'est une cause importante d'amputation, d'où l'examen régulier des pieds.

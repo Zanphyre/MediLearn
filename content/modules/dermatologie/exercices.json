@@ -1,0 +1,40 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Les 3 couches de la peau, de la surface à la profondeur ?", "a": "**Épiderme**, **derme**, **hypoderme**." },
+    { "id": "f2", "q": "L'épiderme contient-il des vaisseaux ?", "a": "**Non** : il est nourri par le **derme**." },
+    { "id": "f3", "q": "En combien de temps l'épiderme se renouvelle-t-il ?", "a": "Environ **un mois**." },
+    { "id": "f4", "q": "Rôle des **mélanocytes** ?", "a": "Fabriquer la **mélanine**, qui protège l'ADN des **UV**." },
+    { "id": "f5", "q": "Citez 4 fonctions de la peau.", "a": "**Barrière**, protection contre les **UV**, régulation de la **température**, **sensibilité** (et fabrication de **vitamine D**)." },
+    { "id": "f6", "q": "**Macule** vs **papule** ?", "a": "**Macule** : tache plane. **Papule** : petit relief solide (< 1 cm)." },
+    { "id": "f7", "q": "**Vésicule** vs **pustule** ?", "a": "**Vésicule** : liquide clair. **Pustule** : pus." },
+    { "id": "f8", "q": "Comment distinguer un **érythème** d'un **purpura** ?", "a": "À la **pression** : l'érythème s'efface, le purpura non." },
+    { "id": "f9", "q": "À quoi peut ressembler une « rougeur » sur une peau foncée ?", "a": "À une zone **violacée, brune ou grise** : on s'aide de la chaleur et du relief." },
+    { "id": "f10", "q": "**UVA** vs **UVB** ?", "a": "**UVB** : brûlent, abîment directement l'ADN. **UVA** : pénètrent plus, traversent les vitres, vieillissement. Les deux favorisent les cancers." },
+    { "id": "f11", "q": "Meilleure protection solaire ?", "a": "**Éviter 12 h à 16 h**, puis vêtements et chapeau, puis crème **SPF 30 ou plus** toutes les 2 heures." },
+    { "id": "f12", "q": "Qu'est-ce que l'**unité phalangette** ?", "a": "La crème déposée sur la dernière phalange de l'index : elle couvre environ **2 paumes** de peau." },
+    { "id": "f13", "q": "Que veut dire **corticophobie** ?", "a": "La peur des crèmes à la cortisone : première cause d'échec du traitement de l'eczéma." },
+    { "id": "f14", "q": "🧠 Mnémo : les couches de l'épiderme, de bas en haut ?", "a": "**B**asale, **É**pineuse, **G**ranuleuse, **L**ucide, **C**ornée : « Beaucoup d'épines griffent la corne »." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "L'épiderme :", "options": ["Contient de nombreux vaisseaux", "Est un épithélium", "Se renouvelle en un mois environ", "Contient les mélanocytes", "Est fait surtout de graisse"], "answer": [1, 2, 3], "explication": "Les vaisseaux sont dans le derme, la graisse dans l'hypoderme." },
+    { "id": "q2", "q": "Une lésion plane, brune, de 3 mm, sans relief est une :", "options": ["Papule", "Macule", "Bulle", "Squame"], "answer": [1], "explication": "Plane et non palpable : macule." },
+    { "id": "q3", "q": "Quelles précautions solaires sont justes ?", "options": ["Remettre de la crème toutes les 2 heures", "Une crème SPF 50 permet de rester au soleil à midi sans limite", "Un vêtement couvrant protège mieux qu'une crème", "Les UV n'agissent pas par temps nuageux", "Une cabine de bronzage prépare la peau sans risque"], "answer": [0, 2], "explication": "La crème complète l'ombre et les vêtements, elle ne les remplace pas. Une grande part des UV traverse les nuages." },
+    { "id": "q4", "q": "Un patient applique un dermocorticoïde fort sur un **herpès** du visage. Que risque-t-il ?", "options": ["Une guérison plus rapide", "Une extension de l'infection", "Un amincissement de la peau si l'usage se prolonge", "Une insuffisance cardiaque"], "answer": [1, 2], "explication": "Un dermocorticoïde freine l'immunité locale : jamais sur une infection non traitée." },
+    { "id": "q5", "q": "Où agit la sueur pour refroidir le corps ?", "options": ["En bloquant les UV", "En s'évaporant à la surface de la peau", "En contractant les vaisseaux", "En épaississant le sébum"], "answer": [1], "explication": "L'évaporation consomme de la chaleur. Par temps très humide, elle marche mal : d'où le risque de coup de chaleur." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "niveau": 1,
+      "titre": "Décrire avant de nommer",
+      "contexte": "Une amie t'envoie une photo : sur son avant-bras, plusieurs **reliefs rosés**, gonflés, de 1 à 3 cm, qui démangent. « Ce matin c'était sur mon ventre ! » Elle a un rhume.",
+      "etapes": [
+        { "q": "Comment décrire ces lésions ?", "options": ["Des macules", "Des papules et des plaques en relief", "Des vésicules", "Des croûtes"], "answer": [1], "explication": "Elles ont un relief et ne contiennent pas de liquide visible." },
+        { "q": "Quel détail oriente le plus ?", "options": ["La couleur rosée", "Les lésions changent de place en quelques heures", "L'atteinte de l'avant-bras"], "answer": [1], "explication": "Le caractère **mobile et fugace** est la signature de l'urticaire." },
+        { "q": "Quelle cause est la plus probable ici ?", "options": ["Une infection virale", "Un cancer de la peau", "Une gale"], "answer": [0], "explication": "Les virus sont une cause majeure d'urticaire aiguë, bien avant les aliments." },
+        { "q": "Quel signe imposerait d'appeler le 15 ?", "options": ["Des démangeaisons fortes", "Une gêne pour respirer, une voix rauque ou un malaise", "Une nouvelle plaque sur la jambe"], "answer": [1], "explication": "Ce serait une anaphylaxie : adrénaline." }
+      ],
+      "conclusion": "Relief, démangeaisons, lésions qui migrent en moins de 24 h : **urticaire**. Traitement : antihistaminique, et surveillance des signes respiratoires."
+    }
+  ]
+}

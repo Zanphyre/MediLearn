@@ -25,7 +25,7 @@ export function inline(text) {
 }
 
 const CALLOUT_TITLES = {
-  retenir: 'À retenir', clinique: 'En clinique', attention: 'Attention', etymo: 'Étymologie', note: 'Note',
+  retenir: 'À retenir', clinique: 'En clinique', attention: 'Attention', etymo: 'Étymologie', note: 'Note', memo: 'Mnémotechnique',
 };
 
 export function render(md, headings = []) {

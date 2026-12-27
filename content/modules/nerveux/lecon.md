@@ -110,15 +110,18 @@ Elle gère aussi des **réflexes** sans passer par le cerveau : quand le médeci
 - La **sclérose en plaques** : maladie auto-immune qui détruit la myéline.
 - La **dépression** : maladie fréquente de l'humeur, liée notamment à des déséquilibres de neurotransmetteurs (sérotonine, noradrénaline).
 
+> [!memo] Reconnaître un AVC : VITE
+> **V**isage paralysé, **I**mpossible de bouger un bras ou une jambe, **T**rouble de la parole, **E**n urgence, appeler le **15**.
+
 ## Les médicaments du système nerveux courants
 
 | Classe | Exemples (DCI) | Mécanisme simplifié | Utilisation | Points d'attention |
 |---|---|---|---|---|
-| **Antalgiques opioïdes** | morphine, oxycodone, tramadol, codéine | Activent les récepteurs des endorphines | Douleurs intenses | Constipation, somnolence, **dépression respiratoire**, dépendance ; antidote : naloxone |
+| **Antalgiques opioïdes** | morphine, oxycodone, tramadol, codéine | Activent les récepteurs des endorphines | Douleurs intenses | Constipation, somnolence, **dépression respiratoire**, dépendance ; antidote : naloxone. En France, tramadol et codéine exigent une **ordonnance sécurisée** depuis mars 2025 |
 | **Benzodiazépines** (-azépam, -azolam) | diazépam, alprazolam, lorazépam | Renforcent l'effet du **GABA** (inhibiteur) | Anxiété, insomnie (courte durée), crises d'épilepsie | Somnolence, chutes chez le sujet âgé, **dépendance** |
 | **Antidépresseurs ISRS** | sertraline, escitalopram, fluoxétine | Bloquent la recapture de la **sérotonine** | Dépression, troubles anxieux | Effet après **2 à 4 semaines** ; nausées au début |
 | **Antiparkinsoniens** | lévodopa (L-dopa) | Précurseur de la **dopamine** | Maladie de Parkinson | Mouvements anormaux au long cours |
-| **Antiépileptiques** | valproate, lévétiracétam, lamotrigine | Diminuent l'excitabilité des neurones | Épilepsie | Le valproate est **dangereux pendant la grossesse** |
+| **Antiépileptiques** | valproate, lévétiracétam, lamotrigine | Diminuent l'excitabilité des neurones | Épilepsie | Le valproate est **dangereux pendant la grossesse** ; par précaution, sa prescription est aussi encadrée chez l'homme (risque possible pour l'enfant à naître) |
 | **Antipsychotiques** | rispéridone, olanzapine, halopéridol | Bloquent certains récepteurs de la **dopamine** | Schizophrénie, troubles bipolaires | Prise de poids, raideur |
 | **Anesthésiques locaux** | lidocaïne | Bloquent les canaux sodium des nerfs | Anesthésie locale | — |
 

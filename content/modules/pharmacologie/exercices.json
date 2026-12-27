@@ -1,0 +1,46 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "**Puissance** vs **efficacité maximale** ?", "a": "**Puissance** : à quelle dose il agit. **Efficacité maximale** : jusqu'où l'effet peut aller." },
+    { "id": "f2", "q": "Pourquoi augmenter la dose finit-il par ne plus servir ?", "a": "L'effet **plafonne** quand les récepteurs utiles sont occupés ; seuls les effets indésirables augmentent." },
+    { "id": "f3", "q": "Qu'est-ce qu'un **agoniste partiel** ? Un exemple ?", "a": "Il active le récepteur **en partie**, même à forte dose. Ex. : **buprénorphine**." },
+    { "id": "f4", "q": "Qu'est-ce que la **marge thérapeutique** ?", "a": "L'écart entre dose **efficace** et dose **toxique**." },
+    { "id": "f5", "q": "Citez 4 médicaments à **marge étroite**.", "a": "**Lithium**, **digoxine**, **AVK**, ciclosporine ou tacrolimus (et aminosides, lévothyroxine, certains antiépileptiques)." },
+    { "id": "f6", "q": "Quelle fraction d'un médicament est active ?", "a": "La fraction **libre**, non liée à l'**albumine**." },
+    { "id": "f7", "q": "Qu'est-ce qu'une **prodrogue** ?", "a": "Un médicament **inactif** que le corps transforme en molécule active. Ex. : codéine, clopidogrel." },
+    { "id": "f8", "q": "Pourquoi la **codéine** ne soulage-t-elle pas tout le monde ?", "a": "Elle doit être transformée en morphine par le **CYP2D6**, dont l'activité varie selon les **gènes**." },
+    { "id": "f9", "q": "À qui la **codéine** est-elle contre-indiquée ?", "a": "Avant **12 ans** et pendant l'**allaitement** (risque d'arrêt respiratoire)." },
+    { "id": "f10", "q": "Effet d'un **inhibiteur** enzymatique sur l'autre médicament ?", "a": "Sa concentration **augmente** : risque de **toxicité**." },
+    { "id": "f11", "q": "Effet d'un **inducteur** enzymatique ?", "a": "La concentration de l'autre **diminue** : risque d'**inefficacité**." },
+    { "id": "f12", "q": "Exemples d'**inhibiteurs** ?", "a": "**Clarithromycine**, antifongiques azolés, ritonavir, **pamplemousse**." },
+    { "id": "f13", "q": "Exemples d'**inducteurs** ?", "a": "**Rifampicine**, carbamazépine, phénobarbital, **millepertuis**." },
+    { "id": "f14", "q": "Danger du **millepertuis** avec la pilule ?", "a": "Il l'élimine plus vite : risque de **grossesse**." },
+    { "id": "f15", "q": "Combien de temps pour atteindre l'équilibre d'un traitement ?", "a": "Environ **5 demi-vies**." },
+    { "id": "f16", "q": "Pourquoi recontrôler la TSH seulement après 6 à 8 semaines ?", "a": "La lévothyroxine a une demi-vie d'environ **7 jours** : il faut 5 demi-vies, puis le temps que la TSH se stabilise." },
+    { "id": "f17", "q": "Qu'est-ce que la **cascade médicamenteuse** ?", "a": "Un effet indésirable pris pour une nouvelle maladie et traité par un autre médicament." },
+    { "id": "f18", "q": "Quel site consulter pour un médicament pendant la **grossesse** ?", "a": "Le **CRAT** (lecrat.fr)." },
+    { "id": "f19", "q": "🧠 Mnémo : inhibiteur ou inducteur ?", "a": "In**hi**biteur : concentration **hi**gh (haute). In**du**cteur : ré**du**ite." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Un médicament A soulage à 1 mg, un médicament B à 100 mg, mais l'effet maximal de B est plus fort. Quelles propositions sont justes ?", "options": ["A est plus puissant", "A est plus efficace", "B a une efficacité maximale supérieure", "B est forcément plus toxique"], "answer": [0, 2], "explication": "Puissance (dose nécessaire) et efficacité (effet maximal) sont deux notions indépendantes." },
+    { "id": "q2", "q": "Un patient sous **simvastatine** reçoit de la **clarithromycine** pour une infection. Que peut-il se passer ?", "options": ["La statine devient inefficace", "La statine s'accumule", "Des douleurs musculaires graves peuvent apparaître", "La clarithromycine est détruite par la statine"], "answer": [1, 2], "explication": "La clarithromycine inhibe le CYP3A4. L'association est contre-indiquée : on change d'antibiotique ou on suspend la statine." },
+    { "id": "q3", "q": "Une femme sous pilule commence des gélules de millepertuis « pour le moral ». Conséquences ?", "options": ["Aucune, c'est une plante", "Sa contraception peut devenir inefficace", "L'effet persiste plusieurs semaines après l'arrêt du millepertuis", "La pilule devient toxique"], "answer": [1, 2], "explication": "Le millepertuis est un inducteur : il faut du temps pour que les enzymes supplémentaires disparaissent." },
+    { "id": "q4", "q": "Une femme de 86 ans, 43 kg, a une créatinine « dans les normes ». Que penser de ses reins ?", "options": ["Ils fonctionnent forcément bien", "Leur débit de filtration peut être nettement diminué", "Il faut le calculer avant d'adapter les doses", "La créatinine ne sert jamais"], "answer": [1, 2], "explication": "Peu de muscle, donc peu de créatinine produite : un chiffre normal peut rassurer à tort." },
+    { "id": "q5", "q": "Quels couples médicament et surveillance sont exacts ?", "options": ["Lithium : lithiémie", "Apixaban : INR", "Lévothyroxine : TSH", "Warfarine : INR", "Paracétamol à dose normale : dosage quotidien"], "answer": [0, 2, 3], "explication": "Les AOD ne se surveillent pas par l'INR." },
+    { "id": "q6", "q": "Pourquoi un antagoniste **compétitif** comme la naloxone peut-il voir son effet s'épuiser ?", "options": ["Parce que sa durée d'action est plus courte que celle de certains opioïdes", "Parce qu'il détruit le récepteur", "Parce que l'opioïde encore présent reprend la place", "Parce qu'il devient un agoniste"], "answer": [0, 2], "explication": "Après une injection de naloxone, la personne peut « replonger » : elle doit être surveillée." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "niveau": 1,
+      "titre": "Le jus du matin",
+      "contexte": "Paul, 61 ans, prend de la **simvastatine** depuis des années sans problème. Depuis trois semaines, il boit un grand verre de **jus de pamplemousse** chaque matin. Ses cuisses sont douloureuses et ses urines foncées.",
+      "etapes": [
+        { "q": "Quel organe est touché ?", "options": ["La peau", "Le muscle", "La vessie"], "answer": [1], "explication": "Douleurs musculaires et urines foncées : la myoglobine, libérée par le muscle détruit, colore les urines." },
+        { "q": "Quel est le rôle du pamplemousse ?", "options": ["Il détruit la statine", "Il bloque le CYP3A4 de l'intestin", "Il fait monter la concentration de la statine", "Il contient une statine naturelle"], "answer": [1, 2], "explication": "C'est un **inhibiteur** enzymatique." },
+        { "contexte": "Les **CPK**, enzymes du muscle, sont à 60 fois la normale.", "q": "Quel organe est maintenant menacé ?", "options": ["Le poumon", "Le rein", "L'œil"], "answer": [1], "explication": "La myoglobine est toxique pour les tubules rénaux : c'est la complication de la **rhabdomyolyse**." },
+        { "q": "Que faire ?", "options": ["Arrêter la simvastatine et le pamplemousse", "Consulter en urgence, avec perfusion si besoin", "Prendre un AINS pour les douleurs", "Attendre la prochaine consultation"], "answer": [0, 1], "explication": "Un AINS aggraverait l'atteinte du rein." }
+      ],
+      "conclusion": "Un aliment peut provoquer une interaction. Inhibiteur : la concentration **monte**. Douleurs musculaires et urines foncées sous statine : urgence."
+    }
+  ]
+}

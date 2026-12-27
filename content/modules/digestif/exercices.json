@@ -22,29 +22,60 @@
     { "id": "f20", "q": "Principales causes de **cirrhose** ?", "a": "**Alcool**, hépatites virales **B et C**, stéatose (foie gras) liée au surpoids et au diabète." },
     { "id": "f21", "q": "Dépistage du **cancer colorectal** en France ?", "a": "Test de recherche de sang dans les selles **tous les 2 ans entre 50 et 74 ans**." },
     { "id": "f22", "q": "Quel est le danger d'un **surdosage en paracétamol** ?", "a": "Une **hépatite** (atteinte du foie) grave, parfois mortelle." },
-    { "id": "f23", "q": "Qu'est-ce que le **microbiote** intestinal ? Un rôle ?", "a": "Les bactéries qui vivent dans l'intestin. Rôles : digestion des fibres, vitamine K, immunité, protection contre les pathogènes." }
+    { "id": "f23", "q": "Qu'est-ce que le **microbiote** intestinal ? Un rôle ?", "a": "Les bactéries qui vivent dans l'intestin. Rôles : digestion des fibres, vitamine K, immunité, protection contre les pathogènes." },
+    { "id": "m1", "q": "🧠 Mnémo : les 3 parties de l'**intestin grêle** ?", "a": "« **DJI** » : **D**uodénum, **J**éjunum, **I**léon." },
+    { "id": "m2", "q": "🧠 Mnémo : les 3 conséquences de l'**hypertension portale** ?", "a": "« **VAR** » : **V**arices œsophagiennes, **A**scite, grosse **R**ate." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Quelles propositions sur l'intestin grêle sont justes ?", "options": ["Il comprend duodénum, jéjunum et iléon", "Il mesure 5 à 7 mètres", "C'est le lieu principal de l'absorption", "Il fabrique la bile", "Il contient des villosités"], "answer": [0, 1, 2, 4], "explication": "La bile est fabriquée par le foie." },
-    { "id": "q2", "q": "Un patient a la peau et les yeux jaunes. Quel organe faut-il explorer en priorité ?", "options": ["Le foie et les voies biliaires", "Les reins", "Les poumons", "L'œsophage"], "answer": [0], "explication": "L'ictère traduit une accumulation de bilirubine : maladie du foie, obstruction des voies biliaires (calcul, tumeur), ou destruction excessive des globules rouges." },
-    { "id": "q3", "q": "Le pancréas produit :", "options": ["De l'insuline", "Du glucagon", "Des enzymes digestives", "De la bile", "Des bicarbonates"], "answer": [0, 1, 2, 4], "explication": "La bile vient du foie." },
-    { "id": "q4", "q": "Associe : quel médicament est un **IPP** ?", "options": ["Oméprazole", "Lopéramide", "Macrogol", "Métoclopramide"], "answer": [0], "explication": "-prazole = IPP. Lopéramide = antidiarrhéique, macrogol = laxatif, métoclopramide = antiémétique." },
-    { "id": "q5", "q": "Un patient sous morphine depuis 1 semaine est constipé. Quelles propositions sont justes ?", "options": ["La constipation est un effet indésirable très fréquent des opioïdes", "Un laxatif comme le macrogol est indiqué", "Il faut donner du lopéramide", "La morphine accélère le transit"], "answer": [0, 1], "explication": "Les opioïdes ralentissent le transit. Le lopéramide (lui-même un opioïde à action intestinale) aggraverait la constipation." },
-    { "id": "q6", "q": "Après absorption intestinale, le glucose rejoint d'abord :", "options": ["Le foie, par la veine porte", "Le cœur, directement", "Les reins", "Les poumons"], "answer": [0], "explication": "Tout le sang de l'intestin passe d'abord par le foie (c'est aussi l'origine de l'effet de premier passage hépatique des médicaments)." },
-    { "id": "q7", "q": "Parmi ces facteurs, lesquels favorisent un ulcère gastroduodénal ?", "options": ["Helicobacter pylori", "Anti-inflammatoires (AINS)", "Aspirine", "Paracétamol aux doses normales"], "answer": [0, 1, 2], "explication": "Le paracétamol n'est pas un anti-inflammatoire et ne touche pas l'estomac." }
+    { "id": "q1", "q": "Quelles propositions sur l'intestin grêle sont justes ?", "options": ["Il contient des villosités", "Il fabrique la bile", "Il mesure 5 à 7 mètres", "Il comprend duodénum, jéjunum et iléon", "C'est le lieu principal de l'absorption"], "answer": [0, 2, 3, 4], "explication": "La bile est fabriquée par le foie." },
+    { "id": "q2", "q": "Un patient a la peau et les yeux jaunes. Quel organe faut-il explorer en priorité ?", "options": ["Les poumons", "Les reins", "L'œsophage", "Le foie et les voies biliaires"], "answer": [3], "explication": "L'ictère traduit une accumulation de bilirubine : maladie du foie, obstruction des voies biliaires (calcul, tumeur), ou destruction excessive des globules rouges." },
+    { "id": "q3", "q": "Le pancréas produit :", "options": ["Des enzymes digestives", "De l'insuline", "De la bile", "Du glucagon", "Des bicarbonates"], "answer": [0, 1, 3, 4], "explication": "La bile vient du foie." },
+    { "id": "q4", "q": "Associe : quel médicament est un **IPP** ?", "options": ["Macrogol", "Lopéramide", "Oméprazole", "Métoclopramide"], "answer": [2], "explication": "-prazole = IPP. Lopéramide = antidiarrhéique, macrogol = laxatif, métoclopramide = antiémétique." },
+    { "id": "q5", "q": "Un patient sous morphine depuis 1 semaine est constipé. Quelles propositions sont justes ?", "options": ["Un laxatif comme le macrogol est indiqué", "La morphine accélère le transit", "Il faut donner du lopéramide", "La constipation est un effet indésirable très fréquent des opioïdes"], "answer": [0, 3], "explication": "Les opioïdes ralentissent le transit. Le lopéramide (lui-même un opioïde à action intestinale) aggraverait la constipation." },
+    { "id": "q6", "q": "Après absorption intestinale, le glucose rejoint d'abord :", "options": ["Les reins", "Le cœur, directement", "Les poumons", "Le foie, par la veine porte"], "answer": [3], "explication": "Tout le sang de l'intestin passe d'abord par le foie (c'est aussi l'origine de l'effet de premier passage hépatique des médicaments)." },
+    { "id": "q7", "q": "Parmi ces facteurs, lesquels favorisent un ulcère gastroduodénal ?", "options": ["Paracétamol aux doses normales", "Anti-inflammatoires (AINS)", "Aspirine", "Helicobacter pylori"], "answer": [1, 2, 3], "explication": "Le paracétamol n'est pas un anti-inflammatoire et ne touche pas l'estomac." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Des brûlures qui remontent",
       "contexte": "Thomas, 45 ans, en surpoids, se plaint de **brûlures derrière le sternum** qui remontent vers la gorge, surtout après les repas copieux et quand il se penche ou s'allonge. Il prend de l'**ibuprofène** pour son dos depuis 3 semaines.",
       "etapes": [
-        { "q": "Quel diagnostic évoquer ?", "options": ["Un reflux gastro-œsophagien", "Un infarctus du myocarde", "Une appendicite", "Une colique néphrétique"], "answer": [0], "explication": "Brûlures rétrosternales ascendantes, favorisées par les repas, la position penchée ou allongée : typique du RGO. Chez un patient à risque, une douleur thoracique doit tout de même faire éliminer une cause cardiaque." },
-        { "q": "Quels facteurs aggravent ses symptômes ?", "options": ["Le surpoids", "Les repas copieux", "L'ibuprofène (AINS)", "S'allonger juste après le repas"], "answer": [0, 1, 2, 3], "explication": "Le surpoids augmente la pression dans l'abdomen ; les AINS fragilisent la muqueuse ; la position allongée favorise la remontée d'acide." },
-        { "q": "Quel médicament diminue la production d'acide ?", "options": ["Un IPP comme l'oméprazole", "Un laxatif", "Un antibiotique seul", "Un opioïde"], "answer": [0], "explication": "Les IPP bloquent la pompe à protons des cellules pariétales." },
-        { "q": "Quels conseils lui donner ?", "options": ["Éviter les repas copieux et tardifs", "Surélever la tête du lit", "Perdre du poids", "Réévaluer avec son médecin la prise d'ibuprofène"], "answer": [0, 1, 2, 3], "explication": "Ces mesures hygiéno-diététiques sont la base du traitement du RGO." }
+        { "q": "Quel diagnostic évoquer ?", "options": ["Un infarctus du myocarde", "Une appendicite", "Un reflux gastro-œsophagien", "Une colique néphrétique"], "answer": [2], "explication": "Brûlures rétrosternales ascendantes, favorisées par les repas, la position penchée ou allongée : typique du RGO. Chez un patient à risque, une douleur thoracique doit tout de même faire éliminer une cause cardiaque." },
+        { "q": "Quels facteurs aggravent ses symptômes ?", "options": ["Le surpoids", "S'allonger juste après le repas", "L'ibuprofène (AINS)", "Les repas copieux"], "answer": [0, 1, 2, 3], "explication": "Le surpoids augmente la pression dans l'abdomen ; les AINS fragilisent la muqueuse ; la position allongée favorise la remontée d'acide." },
+        { "q": "Quel médicament diminue la production d'acide ?", "options": ["Un opioïde", "Un laxatif", "Un antibiotique seul", "Un IPP comme l'oméprazole"], "answer": [3], "explication": "Les IPP bloquent la pompe à protons des cellules pariétales." },
+        { "q": "Quels conseils lui donner ?", "options": ["Réévaluer avec son médecin la prise d'ibuprofène", "Surélever la tête du lit", "Éviter les repas copieux et tardifs", "Perdre du poids"], "answer": [0, 1, 2, 3], "explication": "Ces mesures hygiéno-diététiques sont la base du traitement du RGO." }
       ],
       "conclusion": "RGO : l'acide gastrique remonte dans l'œsophage. Traitement : mesures hygiéno-diététiques et IPP. Les AINS fragilisent la muqueuse digestive : prudence."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "Un mal de ventre qui se déplace",
+      "contexte": "Zoé, 16 ans, a eu mal autour du **nombril** hier soir. Ce matin, la douleur est **en bas à droite**. Elle n'a pas faim, a vomi une fois, **38,1 °C**.",
+      "etapes": [
+        { "q": "Pourquoi la douleur s'est-elle déplacée ?", "options": ["L'appendice a changé de place", "L'inflammation a d'abord touché l'organe, puis le péritoine voisin", "La douleur vient de l'estomac"], "answer": [1], "explication": "Un organe creux donne une douleur vague, au milieu. Le péritoine, richement innervé, la localise précisément." },
+        { "q": "Quel test simple demander chez toute fille ou femme en âge d'être enceinte ?", "options": ["Une glycémie", "Un test de grossesse", "Un test d'allergie"], "answer": [1], "explication": "Une **grossesse extra-utérine** peut donner le même tableau et tuer par hémorragie." },
+        { "contexte": "Test négatif. CRP et globules blancs élevés. L'échographie montre un appendice épaissi de **10 mm**.", "q": "Quel est le diagnostic, et le traitement habituel ?", "options": ["Une gastro-entérite, à surveiller", "Une appendicite, à opérer", "Une constipation, à traiter par laxatif"], "answer": [1], "explication": "L'intervention se fait par cœlioscopie. Un traitement par antibiotiques seuls se discute dans des cas choisis." },
+        { "q": "Quel signe ferait craindre une **péritonite** ?", "options": ["Un ventre dur, contracté, « de bois »", "Des gargouillis", "Une envie de manger"], "answer": [0], "explication": "L'appendice s'est perforé : intervention en extrême urgence." }
+      ],
+      "conclusion": "Douleur qui migre du nombril vers le bas à droite, fièvre modérée, perte d'appétit : appendicite. Test de grossesse d'abord, ventre dur = urgence absolue."
+    },
+    {
+      "id": "c3",
+      "niveau": 3,
+      "titre": "Selles noires et vertiges",
+      "contexte": "M. L., 72 ans, prend de l'**aspirine** et, depuis deux semaines, du **kétoprofène** pour une sciatique. Il a depuis hier des **selles noires, collantes et malodorantes**, et un vertige au lever. Pouls 118, tension 92/60.",
+      "etapes": [
+        { "q": "Comment s'appellent ces selles, et d'où vient le sang ?", "options": ["Des rectorragies, venant de l'anus", "Un méléna : du sang digéré, venant le plus souvent du haut du tube digestif", "Des selles normales sous aspirine"], "answer": [1], "explication": "Le fer en comprimés noircit aussi les selles, mais sans l'odeur ni la consistance de goudron." },
+        { "q": "Que disent le pouls et la tension ?", "options": ["Qu'il est stressé", "Qu'il a perdu beaucoup de sang", "Que son traitement agit bien"], "answer": [1], "explication": "Le cœur accélère pour compenser. Quand la tension chute, la perte est déjà importante." },
+        { "contexte": "Hémoglobine : **10,8 g/dL**.", "q": "Est-ce rassurant ?", "options": ["Oui, l'anémie est modérée", "Non : au début, l'hémoglobine sous-estime la perte"], "answer": [1], "explication": "On perd globules **et** plasma ensemble : la concentration ne baisse qu'une fois le volume dilué. On traite le patient, pas le chiffre." },
+        { "q": "Que fait-on en premier ?", "options": ["Deux voies veineuses et un remplissage", "Commander du sang, groupe et recherche d'anticorps", "Un IPP en intraveineux", "Une coloscopie immédiate avant tout", "Un antihypertenseur"], "answer": [0, 1, 2], "explication": "On stabilise, puis on fait l'endoscopie de l'estomac dans les 24 heures." },
+        { "contexte": "L'endoscopie montre un **ulcère du duodénum** qui saigne. On pose un clip.", "q": "Que rechercher avant sa sortie ?", "options": ["*Helicobacter pylori*", "Une maladie de Crohn en priorité", "Une allergie au gluten"], "answer": [0], "explication": "Deux causes peuvent s'additionner : la bactérie **et** les médicaments." },
+        { "q": "Que faire de ses médicaments ?", "options": ["Arrêter définitivement le kétoprofène", "Garder un IPP", "Discuter rapidement la reprise de l'aspirine si elle protège son cœur", "Reprendre les deux ensemble"], "answer": [0, 1, 2], "explication": "Après un infarctus, arrêter trop longtemps l'aspirine expose à un nouvel accident. On décide au cas par cas, souvent en quelques jours." }
+      ],
+      "conclusion": "Méléna = hémorragie haute. **Pouls et tension** avant l'hémoglobine. AINS + aspirine sans protection : l'association à éviter."
     }
   ]
 }

@@ -86,7 +86,7 @@ La **pression artérielle** (PA, « tension ») est la pression du sang dans les
 Elle dépend du **débit cardiaque** et de la **résistance des artérioles** (leur degré de contraction). Elle est régulée à court terme par les **{{barorécepteurs::Capteurs de pression situés dans la paroi de l'aorte et des carotides, qui informent le cerveau des variations de la pression artérielle.}}** (capteurs dans l'aorte et les carotides, qui ajustent le cœur et les vaisseaux en quelques secondes) et à long terme par le **rein** et le système hormonal **rénine-angiotensine-aldostérone** (voir le module rein).
 
 > [!clinique] L'hypertension artérielle (HTA)
-> L'HTA est définie en consultation par une PA ≥ **140/90 mmHg** de façon répétée (confirmée par des mesures à domicile). Elle concerne environ un adulte sur trois en France, ne donne souvent aucun symptôme, mais abîme les artères et favorise AVC, infarctus et insuffisance rénale ou cardiaque. On la traite par des règles d'hygiène de vie (moins de sel, activité physique, perte de poids) et des médicaments.
+> L'HTA est définie en consultation par une PA ≥ **140/90 mmHg** de façon répétée (confirmée par des mesures à domicile). Elle concerne environ un adulte sur trois en France, ne donne souvent aucun symptôme, mais abîme les artères et favorise AVC, infarctus et insuffisance rénale ou cardiaque. On la traite par des règles d'hygiène de vie (moins de sel, activité physique, perte de poids) et des médicaments, souvent deux à faible dose dès le départ.
 
 ## Les grandes maladies cardiovasculaires
 
@@ -100,16 +100,20 @@ Elle dépend du **débit cardiaque** et de la **résistance des artérioles** (l
 | Classe | Exemples (DCI) | Mécanisme simplifié | Utilisation | Effets indésirables typiques |
 |---|---|---|---|---|
 | **Bêtabloquants** (-olol) | bisoprolol, aténolol, propranolol | Bloquent les récepteurs β de l'adrénaline sur le cœur → ralentissent le cœur, baissent la PA | HTA, angor, insuffisance cardiaque, après infarctus | Fatigue, bradycardie, contre-indiqués dans l'asthme |
-| **IEC** (-pril) | ramipril, périndopril, énalapril | Bloquent l'enzyme de conversion de l'angiotensine → moins d'angiotensine II (vasoconstrictrice) | HTA, insuffisance cardiaque | **Toux sèche**, hyperkaliémie |
-| **ARA2 / sartans** (-sartan) | losartan, valsartan, candésartan | Bloquent le récepteur de l'angiotensine II | HTA, insuffisance cardiaque (si toux sous IEC) | Hyperkaliémie |
+| **IEC** (-pril) | ramipril, périndopril, énalapril | Bloquent l'enzyme de conversion de l'angiotensine → moins d'angiotensine II (vasoconstrictrice) | HTA, insuffisance cardiaque | **Toux sèche**, hyperkaliémie, rarement angio-œdème (gonflement du visage) ; **contre-indiqués pendant la grossesse** |
+| **ARA2 / sartans** (-sartan) | losartan, valsartan, candésartan | Bloquent le récepteur de l'angiotensine II | HTA, insuffisance cardiaque (si toux sous IEC) | Hyperkaliémie ; **contre-indiqués pendant la grossesse** |
 | **Inhibiteurs calciques** | amlodipine | Bloquent l'entrée du calcium dans les cellules musculaires des artères → vasodilatation | HTA, angor | **Œdèmes des chevilles** |
 | **Diurétiques** | hydrochlorothiazide, furosémide | Font éliminer du sel et de l'eau par le rein (voir module rein) | HTA, œdèmes de l'insuffisance cardiaque | Hypokaliémie, déshydratation |
 | **Statines** (-statine) | atorvastatine, rosuvastatine | Bloquent la fabrication du cholestérol par le foie | Prévention de l'athérosclérose | Douleurs musculaires |
 | **Antiagrégants plaquettaires** | aspirine (faible dose), clopidogrel | Empêchent les plaquettes de s'agréger | Après infarctus ou AVC, stent | **Saignements** |
 | **Anticoagulants** | héparines, warfarine (AVK), apixaban, rivaroxaban (AOD) | Bloquent la coagulation | Fibrillation atriale, phlébite, embolie pulmonaire | **Saignements** |
-| **Dérivés nitrés** | trinitrine (spray sublingual) | Dilatent les veines et les coronaires | Crise d'angor | Maux de tête, hypotension |
+| **Dérivés nitrés** | trinitrine (spray sublingual) | Dilatent les veines et les coronaires | Crise d'angor | Maux de tête, hypotension ; **jamais avec le sildénafil** (Viagra®) ou apparentés : chute de tension grave |
 
 @animation: hemostase | Comment un saignement s'arrête, et où agissent les antiagrégants et les anticoagulants.
 
 > [!attention] Anticoagulants et antiagrégants
 > Ce sont des médicaments très utiles mais à risque de **saignements**. On évite d'y associer sans avis médical des anti-inflammatoires comme l'ibuprofène, qui augmentent ce risque.
+
+> [!memo] Les 4 valves et l'insuffisance cardiaque
+> - Les valves, dans l'ordre du sang : « **T**u **P**eux **M**'**A**ider » (**T**ricuspide, **P**ulmonaire, **M**itrale, **A**ortique).
+> - Les piliers du traitement quand la FE est diminuée : « **BIG A** » (**B**êtabloquant, **I**EC, **G**liflozine, **A**nti-aldostérone).

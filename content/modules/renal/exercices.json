@@ -21,29 +21,61 @@
     { "id": "f19", "q": "Qu'est-ce qu'une **colique néphrétique** ?", "a": "Une douleur lombaire très intense due à un **calcul** qui bloque l'uretère." },
     { "id": "f20", "q": "**Furosémide** : classe et principal effet indésirable ?", "a": "**Diurétique de l'anse**. Risque d'**hypokaliémie** et de déshydratation." },
     { "id": "f21", "q": "**Spironolactone** : classe et risque ?", "a": "**Diurétique épargneur de potassium** (anti-aldostérone). Risque d'**hyperkaliémie**." },
-    { "id": "f22", "q": "Pourquoi les anti-inflammatoires (AINS) sont-ils dangereux pour le rein ?", "a": "Ils **diminuent le débit sanguin rénal** et peuvent provoquer une insuffisance rénale aiguë (surtout chez le sujet âgé, déshydraté, ou sous diurétique + IEC)." }
+    { "id": "f22", "q": "Pourquoi les anti-inflammatoires (AINS) sont-ils dangereux pour le rein ?", "a": "Ils **diminuent le débit sanguin rénal** et peuvent provoquer une insuffisance rénale aiguë (surtout chez le sujet âgé, déshydraté, ou sous diurétique + IEC)." },
+    { "id": "m1", "q": "🧠 Mnémo : les raisons d'une **dialyse en urgence** ?", "a": "Les voyelles **A-E-I-O-U** : **A**cidose, **É**lectrolytes (hyperkaliémie), **I**ntoxication, **Œ**dème du poumon, **U**rémie mal tolérée." },
+    { "id": "m2", "q": "🧠 Mnémo : les diurétiques le long du néphron ?", "a": "« **G**ardez **À** **T**able le **S**el » : **G**liflozine (proximal), **A**nse, **T**hiazidique (distal), **S**pironolactone (collecteur)." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Où se trouvent les reins ?", "options": ["En arrière de l'abdomen, de part et d'autre de la colonne", "Dans le petit bassin, derrière la vessie", "Juste sous le nombril, en avant", "Dans le thorax"], "answer": [0], "explication": "Ils sont rétropéritonéaux, à hauteur des dernières côtes." },
-    { "id": "q2", "q": "Parmi ces substances, lesquelles se retrouvent normalement dans l'urine primitive (après filtration) ?", "options": ["Eau", "Glucose", "Globules rouges", "Urée", "Albumine en grande quantité"], "answer": [0, 1, 3], "explication": "Les cellules et les grosses protéines ne passent pas. Le glucose est filtré, puis entièrement réabsorbé en temps normal." },
-    { "id": "q3", "q": "Une créatinine sanguine élevée signifie en général :", "options": ["Que les reins filtrent moins bien", "Que le DFG est augmenté", "Que le DFG est diminué", "Que la personne a bu beaucoup d'eau"], "answer": [0, 2], "explication": "La créatinine s'accumule quand les reins filtrent moins : le DFG est bas." },
-    { "id": "q4", "q": "Quand on manque d'eau :", "options": ["L'hypophyse libère plus d'ADH", "Le rein réabsorbe plus d'eau", "L'urine devient plus concentrée et foncée", "On urine davantage"], "answer": [0, 1, 2], "explication": "L'ADH fait économiser l'eau : moins d'urine, plus concentrée." },
-    { "id": "q5", "q": "Associe : quel diurétique expose à une **hyperkaliémie** ?", "options": ["Furosémide", "Hydrochlorothiazide", "Spironolactone", "Indapamide"], "answer": [2], "explication": "La spironolactone bloque l'aldostérone, qui normalement fait éliminer le potassium : le potassium s'accumule. Les autres font perdre du potassium." },
-    { "id": "q6", "q": "Une jeune femme a des brûlures en urinant et des envies fréquentes, sans fièvre. Il s'agit probablement :", "options": ["D'une cystite", "D'une pyélonéphrite", "D'une colique néphrétique", "D'une insuffisance rénale"], "answer": [0], "explication": "Cystite simple. La fièvre et la douleur lombaire feraient évoquer une pyélonéphrite." },
-    { "id": "q7", "q": "Conséquences fréquentes d'une insuffisance rénale chronique avancée :", "options": ["Hyperkaliémie", "Anémie (moins d'EPO)", "Accumulation des médicaments éliminés par le rein", "Hypertension artérielle"], "answer": [0, 1, 2, 3], "explication": "Le rein n'élimine plus le potassium ni les médicaments, produit moins d'EPO et règle mal le sel et l'eau." }
+    { "id": "q1", "q": "Où se trouvent les reins ?", "options": ["Juste sous le nombril, en avant", "En arrière de l'abdomen, de part et d'autre de la colonne", "Dans le petit bassin, derrière la vessie", "Dans le thorax"], "answer": [1], "explication": "Ils sont rétropéritonéaux, à hauteur des dernières côtes." },
+    { "id": "q2", "q": "Parmi ces substances, lesquelles se retrouvent normalement dans l'urine primitive (après filtration) ?", "options": ["Glucose", "Albumine en grande quantité", "Eau", "Urée", "Globules rouges"], "answer": [0, 2, 3], "explication": "Les cellules et les grosses protéines ne passent pas. Le glucose est filtré, puis entièrement réabsorbé en temps normal." },
+    { "id": "q3", "q": "Une créatinine sanguine élevée signifie en général :", "options": ["Que le DFG est augmenté", "Que le DFG est diminué", "Que la personne a bu beaucoup d'eau", "Que les reins filtrent moins bien"], "answer": [1, 3], "explication": "La créatinine s'accumule quand les reins filtrent moins : le DFG est bas." },
+    { "id": "q4", "q": "Quand on manque d'eau :", "options": ["On urine davantage", "L'hypophyse libère plus d'ADH", "L'urine devient plus concentrée et foncée", "Le rein réabsorbe plus d'eau"], "answer": [1, 2, 3], "explication": "L'ADH fait économiser l'eau : moins d'urine, plus concentrée." },
+    { "id": "q5", "q": "Associe : quel diurétique expose à une **hyperkaliémie** ?", "options": ["Spironolactone", "Indapamide", "Hydrochlorothiazide", "Furosémide"], "answer": [0], "explication": "La spironolactone bloque l'aldostérone, qui normalement fait éliminer le potassium : le potassium s'accumule. Les autres font perdre du potassium." },
+    { "id": "q6", "q": "Une jeune femme a des brûlures en urinant et des envies fréquentes, sans fièvre. Il s'agit probablement :", "options": ["D'une cystite", "D'une pyélonéphrite", "D'une insuffisance rénale", "D'une colique néphrétique"], "answer": [0], "explication": "Cystite simple. La fièvre et la douleur lombaire feraient évoquer une pyélonéphrite." },
+    { "id": "q7", "q": "Conséquences fréquentes d'une insuffisance rénale chronique avancée :", "options": ["Hypertension artérielle", "Anémie (moins d'EPO)", "Accumulation des médicaments éliminés par le rein", "Hyperkaliémie"], "answer": [0, 1, 2, 3], "explication": "Le rein n'élimine plus le potassium ni les médicaments, produit moins d'EPO et règle mal le sel et l'eau." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Une lombalgie fébrile",
       "contexte": "Mme B., 35 ans, a depuis 2 jours des **brûlures en urinant**. Ce matin, elle a **39 °C de fièvre**, des frissons, et une **douleur dans le bas du dos à droite**.",
       "etapes": [
         { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une pyélonéphrite (infection du rein)", "Une cystite simple", "Une colique néphrétique sans infection", "Une lombalgie musculaire"], "answer": [0], "explication": "Signes urinaires + fièvre + douleur lombaire = l'infection est remontée jusqu'au rein." },
-        { "q": "Par quel chemin l'infection est-elle très probablement arrivée ?", "options": ["Les bactéries sont remontées de l'urètre à la vessie, puis par l'uretère jusqu'au rein", "Par le sang depuis les poumons", "Par la peau du dos", "Par l'intestin directement"], "answer": [0], "explication": "C'est la voie « ascendante », la plus fréquente. La bactérie en cause est le plus souvent *E. coli*, venue de la flore digestive." },
-        { "q": "Quels examens sont utiles ?", "options": ["Bandelette urinaire", "Examen cytobactériologique des urines (ECBU) pour identifier la bactérie", "Créatinine sanguine", "Échographie des reins et des voies urinaires", "Électrocardiogramme"], "answer": [0, 1, 2, 3], "explication": "L'ECBU identifie la bactérie et teste les antibiotiques efficaces (antibiogramme). L'échographie recherche un obstacle (calcul). La créatinine évalue la fonction rénale." },
-        { "q": "La patiente prend de l'ibuprofène pour la douleur. Est-ce une bonne idée ?", "options": ["Non, les AINS peuvent abîmer le rein, surtout en cas d'infection et de fièvre (déshydratation)", "Oui, c'est le meilleur antalgique ici", "Oui, cela guérit l'infection"], "answer": [0], "explication": "On préfère le **paracétamol**. Le traitement de l'infection repose sur un antibiotique adapté." }
+        { "q": "Par quel chemin l'infection est-elle très probablement arrivée ?", "options": ["Par le sang depuis les poumons", "Par la peau du dos", "Les bactéries sont remontées de l'urètre à la vessie, puis par l'uretère jusqu'au rein", "Par l'intestin directement"], "answer": [2], "explication": "C'est la voie « ascendante », la plus fréquente. La bactérie en cause est le plus souvent *E. coli*, venue de la flore digestive." },
+        { "q": "Quels examens sont utiles ?", "options": ["Créatinine sanguine", "Examen cytobactériologique des urines (ECBU) pour identifier la bactérie", "Électrocardiogramme", "Échographie des reins et des voies urinaires", "Bandelette urinaire"], "answer": [0, 1, 3, 4], "explication": "L'ECBU identifie la bactérie et teste les antibiotiques efficaces (antibiogramme). L'échographie recherche un obstacle (calcul). La créatinine évalue la fonction rénale." },
+        { "q": "La patiente prend de l'ibuprofène pour la douleur. Est-ce une bonne idée ?", "options": ["Oui, c'est le meilleur antalgique ici", "Oui, cela guérit l'infection", "Non, les AINS peuvent abîmer le rein, surtout en cas d'infection et de fièvre (déshydratation)"], "answer": [2], "explication": "On préfère le **paracétamol**. Le traitement de l'infection repose sur un antibiotique adapté." }
       ],
       "conclusion": "Infection urinaire ascendante : cystite (vessie) puis pyélonéphrite (rein) si elle remonte. ECBU pour adapter l'antibiotique, et éviter les AINS qui menacent le rein."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "La douleur qui fait marcher",
+      "contexte": "Karim, 41 ans, arrive plié en deux. Depuis une heure, une douleur **atroce du flanc gauche** descend vers le testicule. Il **ne tient pas en place**. Pas de fièvre. Bandelette : du sang.",
+      "etapes": [
+        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une péritonite", "Une colique néphrétique", "Une lombalgie musculaire"], "answer": [1], "explication": "Une péritonite immobilise ; la colique néphrétique agite. Ce détail d'observation est précieux." },
+        { "q": "Pourquoi a-t-il si mal ?", "options": ["Le calcul coupe le rein", "L'urine s'accumule en amont et met le rein sous tension", "Le testicule est tordu"], "answer": [1], "explication": "On vérifie toujours les testicules à l'examen : une torsion est une urgence chirurgicale." },
+        { "q": "Quel antalgique en première intention, s'il n'a pas de maladie rénale ?", "options": ["Un AINS", "Boire deux litres d'eau d'un coup", "Un laxatif"], "answer": [0], "explication": "L'AINS diminue la pression dans les voies urinaires. Boire abondamment pendant la crise augmenterait la douleur." },
+        { "q": "Quelles situations en feraient une urgence urologique ?", "options": ["De la fièvre", "L'absence d'urines", "Un rein unique", "Une douleur du côté gauche plutôt que droit"], "answer": [0, 1, 2], "explication": "Fièvre + obstacle : on draine le jour même." },
+        { "contexte": "Il expulse un calcul de 4 mm, fait d'**oxalate de calcium**.", "q": "Quels conseils pour éviter la récidive ?", "options": ["Boire assez pour uriner au moins 2 litres par jour", "Manger moins de sel et de viande", "Supprimer tous les laitages"], "answer": [0, 1], "explication": "Le calcium des repas **retient l'oxalate** dans l'intestin : le supprimer favorise les calculs." }
+      ],
+      "conclusion": "Douleur du flanc + agitation + sang dans les urines = colique néphrétique. **Fièvre, anurie ou rein unique** : urgence."
+    },
+    {
+      "id": "c3",
+      "niveau": 3,
+      "titre": "Le potassium à 7",
+      "contexte": "M. A., 70 ans, diabétique, a un DFG connu à **28 mL/min**. Il prend du ramipril ; on lui a ajouté de la **spironolactone** il y a dix jours, et il utilise un **sel de régime**. Il a les jambes « en coton ».",
+      "etapes": [
+        { "q": "Pourquoi est-il à haut risque d'hyperkaliémie ?", "options": ["Son rein élimine mal le potassium", "Le ramipril et la spironolactone le retiennent", "Les sels de régime contiennent souvent du chlorure de potassium", "Le diabète détruit le potassium"], "answer": [0, 1, 2], "explication": "Trois causes additionnées. Le « sel sans sodium » est un piège peu connu." },
+        { "contexte": "Kaliémie : **7,1 mmol/L**. ECG : ondes T **amples et pointues**, QRS élargi.", "q": "Que signifie cet ECG ?", "options": ["Un infarctus ancien", "Le cœur est déjà touché : arrêt cardiaque possible à tout moment", "Un tracé normal pour l'âge"], "answer": [1], "explication": "Ce sont les anomalies de l'ECG qui dictent l'urgence, plus encore que le chiffre." },
+        { "q": "Quel traitement donner en **premier** ?", "options": ["Une résine par la bouche", "Du calcium en intraveineux", "Un régime pauvre en potassium"], "answer": [1], "explication": "Il ne fait pas baisser le potassium : il **protège le cœur** en quelques minutes." },
+        { "q": "Comment faire ensuite **entrer** le potassium dans les cellules ?", "options": ["De l'insuline avec du glucose", "Du salbutamol en nébulisation", "Un bêtabloquant"], "answer": [0, 1], "explication": "L'insuline et les récepteurs β2 stimulent la pompe Na⁺/K⁺. Un bêtabloquant ferait l'inverse." },
+        { "q": "Et comment l'**éliminer** du corps ?", "options": ["Un diurétique de l'anse, si le patient urine", "Une dialyse, si le rein ne répond pas", "La spironolactone"], "answer": [0, 1], "explication": "Protéger, transférer, éliminer : l'ordre du raisonnement ne change jamais." },
+        { "q": "Que prévoir pour la suite ?", "options": ["Arrêter la spironolactone et le sel de régime", "Recontrôler potassium et créatinine peu après toute modification", "Reprendre tout à l'identique"], "answer": [0, 1], "explication": "Contrôler la kaliémie une à deux semaines après l'ajout aurait évité l'accident." }
+      ],
+      "conclusion": "Hyperkaliémie avec ECG anormal : **protéger** (calcium), **transférer** (insuline-glucose, salbutamol), **éliminer** (diurétique, dialyse)."
     }
   ]
 }

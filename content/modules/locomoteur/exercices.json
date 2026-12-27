@@ -23,29 +23,61 @@
     { "id": "f21", "q": "Principaux effets indésirables des **AINS** ?", "a": "**Estomac** (ulcère, hémorragie), **rein** (insuffisance rénale), **saignements**. Contre-indiqués à partir du 6e mois de grossesse." },
     { "id": "f22", "q": "Traitement de fond de l'**ostéoporose** ?", "a": "Les **bisphosphonates** (alendronate…), avec **vitamine D** et **calcium** si besoin, et l'activité physique." },
     { "id": "f23", "q": "Particularité de prise du **méthotrexate** dans la polyarthrite ?", "a": "**Une fois par semaine**, jamais tous les jours (erreur potentiellement mortelle)." },
-    { "id": "f24", "q": "Médicament de la **crise de goutte** ? Et pour la prévenir au long cours ?", "a": "Crise : **colchicine** (ou AINS). Au long cours : **allopurinol** (baisse l'acide urique)." }
+    { "id": "f24", "q": "Médicament de la **crise de goutte** ? Et pour la prévenir au long cours ?", "a": "Crise : **colchicine** (ou AINS). Au long cours : **allopurinol** (baisse l'acide urique)." },
+    { "id": "m1", "q": "🧠 Mnémo : les 8 **os du carpe** ?", "a": "« **S**ur **L**a **T**able, **P**ose **T**on **T**hé **C**ôté **H**aut » : **S**caphoïde, **L**unatum, **T**riquétrum, **P**isiforme, puis **T**rapèze, **T**rapézoïde, **C**apitatum, **H**amatum." },
+    { "id": "m2", "q": "🧠 Mnémo : les premiers gestes devant une **entorse** ?", "a": "« **GREC** » : **G**lace, **R**epos relatif, **É**lévation, **C**ontention." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Quelles propositions sur l'os sont justes ?", "options": ["C'est un tissu vivant en renouvellement permanent", "Il contient 99 % du calcium du corps", "Sa moelle fabrique les cellules du sang", "Les ostéoclastes le fabriquent", "La vitamine D est nécessaire à sa minéralisation"], "answer": [0, 1, 2, 4], "explication": "Les ostéoclastes détruisent l'os ; ce sont les ostéoblastes qui le fabriquent." },
-    { "id": "q2", "q": "Une douleur du genou qui réveille la nuit avec une raideur matinale de plus d'une heure évoque plutôt :", "options": ["Une arthrite (atteinte inflammatoire)", "Une arthrose (atteinte mécanique)", "Une entorse", "Une fracture"], "answer": [0], "explication": "Horaire inflammatoire (nuit, réveil, raideur matinale prolongée). L'arthrose fait mal à l'effort et se calme au repos." },
-    { "id": "q3", "q": "Quels médicaments sont des **AINS** ?", "options": ["Ibuprofène", "Kétoprofène", "Paracétamol", "Naproxène", "Tramadol"], "answer": [0, 1, 3], "explication": "Le paracétamol n'est pas un anti-inflammatoire ; le tramadol est un opioïde faible." },
-    { "id": "q4", "q": "Lors d'une contraction musculaire :", "options": ["Le motoneurone libère de l'acétylcholine", "Le calcium est libéré dans la fibre musculaire", "L'actine et la myosine glissent les unes sur les autres", "Le muscle pousse l'os", "De l'ATP est consommé"], "answer": [0, 1, 2, 4], "explication": "Un muscle ne peut que tirer." },
-    { "id": "q5", "q": "Une femme de 70 ans se fracture le col du fémur après une simple chute de sa hauteur. Quelles propositions sont justes ?", "options": ["Il faut évoquer une ostéoporose", "L'ostéodensitométrie permet de mesurer la densité osseuse", "Un traitement par bisphosphonate peut être discuté", "La ménopause est un facteur de risque"], "answer": [0, 1, 2, 3], "explication": "Une fracture pour un traumatisme minime chez une femme âgée est typique de l'ostéoporose." },
-    { "id": "q6", "q": "Un patient de 80 ans, sous IEC et diurétique, prend de l'ibuprofène pour une arthrose douloureuse. Quel est le risque principal ?", "options": ["Une insuffisance rénale aiguë", "Une hypoglycémie", "Un excès de globules rouges", "Une hyperthyroïdie"], "answer": [0], "explication": "C'est la « triple association » à éviter : AINS + IEC + diurétique. On préfère le paracétamol." },
-    { "id": "q7", "q": "Le paracétamol :", "options": ["Fait baisser la fièvre", "Soulage la douleur légère à modérée", "Est un anti-inflammatoire", "Est toxique pour le foie en surdosage", "Est présent dans de nombreux médicaments associés"], "answer": [0, 1, 3, 4], "explication": "Il n'a pas d'effet anti-inflammatoire notable." }
+    { "id": "q1", "q": "Quelles propositions sur l'os sont justes ?", "options": ["Sa moelle fabrique les cellules du sang", "C'est un tissu vivant en renouvellement permanent", "La vitamine D est nécessaire à sa minéralisation", "Les ostéoclastes le fabriquent", "Il contient 99 % du calcium du corps"], "answer": [0, 1, 2, 4], "explication": "Les ostéoclastes détruisent l'os ; ce sont les ostéoblastes qui le fabriquent." },
+    { "id": "q2", "q": "Une douleur du genou qui réveille la nuit avec une raideur matinale de plus d'une heure évoque plutôt :", "options": ["Une arthrose (atteinte mécanique)", "Une fracture", "Une entorse", "Une arthrite (atteinte inflammatoire)"], "answer": [3], "explication": "Horaire inflammatoire (nuit, réveil, raideur matinale prolongée). L'arthrose fait mal à l'effort et se calme au repos." },
+    { "id": "q3", "q": "Quels médicaments sont des **AINS** ?", "options": ["Kétoprofène", "Ibuprofène", "Paracétamol", "Naproxène", "Tramadol"], "answer": [0, 1, 3], "explication": "Le paracétamol n'est pas un anti-inflammatoire ; le tramadol est un opioïde faible." },
+    { "id": "q4", "q": "Lors d'une contraction musculaire :", "options": ["De l'ATP est consommé", "Le muscle pousse l'os", "Le motoneurone libère de l'acétylcholine", "L'actine et la myosine glissent les unes sur les autres", "Le calcium est libéré dans la fibre musculaire"], "answer": [0, 2, 3, 4], "explication": "Un muscle ne peut que tirer." },
+    { "id": "q5", "q": "Une femme de 70 ans se fracture le col du fémur après une simple chute de sa hauteur. Quelles propositions sont justes ?", "options": ["L'ostéodensitométrie permet de mesurer la densité osseuse", "La ménopause est un facteur de risque", "Un traitement par bisphosphonate peut être discuté", "Il faut évoquer une ostéoporose"], "answer": [0, 1, 2, 3], "explication": "Une fracture pour un traumatisme minime chez une femme âgée est typique de l'ostéoporose." },
+    { "id": "q6", "q": "Un patient de 80 ans, sous IEC et diurétique, prend de l'ibuprofène pour une arthrose douloureuse. Quel est le risque principal ?", "options": ["Une hypoglycémie", "Un excès de globules rouges", "Une hyperthyroïdie", "Une insuffisance rénale aiguë"], "answer": [3], "explication": "C'est la « triple association » à éviter : AINS + IEC + diurétique. On préfère le paracétamol." },
+    { "id": "q7", "q": "Le paracétamol :", "options": ["Est un anti-inflammatoire", "Est toxique pour le foie en surdosage", "Est présent dans de nombreux médicaments associés", "Fait baisser la fièvre", "Soulage la douleur légère à modérée"], "answer": [1, 2, 3, 4], "explication": "Il n'a pas d'effet anti-inflammatoire notable." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Une cheville qui a tourné",
       "contexte": "Lucas, 24 ans, s'est tordu la cheville en jouant au football (le pied est parti vers l'intérieur). La cheville est gonflée et douloureuse, mais il peut faire quelques pas.",
       "etapes": [
-        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une entorse de la cheville (lésion d'un ligament)", "Une luxation de l'épaule", "Une arthrose", "Une tendinite d'Achille"], "answer": [0], "explication": "Torsion en varus (pied vers l'intérieur) = mécanisme typique de l'entorse du ligament latéral de la cheville." },
-        { "q": "Quelle structure est lésée dans une entorse ?", "options": ["Un ligament", "Un tendon", "Un muscle", "Le cartilage"], "answer": [0], "explication": "Le ligament relie deux os ; il est étiré ou partiellement rompu." },
+        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une entorse de la cheville (lésion d'un ligament)", "Une luxation de l'épaule", "Une tendinite d'Achille", "Une arthrose"], "answer": [0], "explication": "Torsion en varus (pied vers l'intérieur) = mécanisme typique de l'entorse du ligament latéral de la cheville." },
+        { "q": "Quelle structure est lésée dans une entorse ?", "options": ["Un ligament", "Le cartilage", "Un muscle", "Un tendon"], "answer": [0], "explication": "Le ligament relie deux os ; il est étiré ou partiellement rompu." },
         { "q": "Une radiographie est-elle toujours nécessaire ?", "options": ["Non : on la fait seulement s'il y a des signes de fracture possibles (douleur osseuse précise, impossibilité de marcher)", "Oui, toujours", "Non, jamais"], "answer": [0], "explication": "Des règles cliniques (règles d'Ottawa) permettent d'éviter des radiographies inutiles." },
-        { "q": "Quel traitement antalgique proposer en premier ?", "options": ["Paracétamol", "Glace, repos relatif, surélévation, contention", "Morphine", "Antibiotiques"], "answer": [0, 1], "explication": "Paracétamol et mesures physiques. Un AINS de courte durée peut se discuter. La rééducation et la reprise progressive de l'appui sont importantes." }
+        { "q": "Quel traitement antalgique proposer en premier ?", "options": ["Antibiotiques", "Morphine", "Glace, repos relatif, surélévation, contention", "Paracétamol"], "answer": [2, 3], "explication": "Paracétamol et mesures physiques. Un AINS de courte durée peut se discuter. La rééducation et la reprise progressive de l'appui sont importantes." }
       ],
       "conclusion": "Entorse = lésion ligamentaire. Antalgiques de palier 1, glace, contention, puis rééducation. La radiographie n'est utile qu'en cas de suspicion de fracture."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "Le dos bloqué",
+      "contexte": "Sophie, 39 ans, s'est « bloqué le dos » en soulevant un meuble. La douleur descend dans la **fesse, l'arrière de la cuisse et jusqu'au petit orteil** droit. Tousser l'aggrave.",
+      "etapes": [
+        { "q": "Que suggère ce trajet ?", "options": ["Une phlébite", "Une sciatique, par irritation d'une racine nerveuse", "Une arthrose de hanche"], "answer": [1], "explication": "Le trajet jusqu'au petit orteil correspond à la racine **S1**. Vers le gros orteil, ce serait plutôt **L5**." },
+        { "q": "Quel mécanisme est le plus fréquent à cet âge ?", "options": ["Une hernie discale", "Une fracture ostéoporotique", "Une tumeur"], "answer": [0], "explication": "Le noyau du disque sort et comprime ou enflamme la racine." },
+        { "q": "Quels signes feraient partir aux urgences ?", "options": ["Une perte de sensibilité entre les jambes", "Une impossibilité d'uriner", "Une paralysie du pied", "Une douleur qui augmente en toussant"], "answer": [0, 1, 2], "explication": "C'est le **syndrome de la queue de cheval** : opération en quelques heures, sinon séquelles." },
+        { "contexte": "Aucun de ces signes. L'examen retrouve seulement un réflexe du talon diminué.", "q": "Faut-il une IRM tout de suite ?", "options": ["Oui, toujours", "Non, sauf signe d'alerte ou douleur persistant plusieurs semaines"], "answer": [1], "explication": "Beaucoup de personnes **sans douleur** ont une hernie à l'IRM. L'image trop précoce inquiète sans changer le traitement." },
+        { "q": "Que lui conseiller ?", "options": ["Rester active autant que la douleur le permet", "Des antalgiques, sur une durée courte", "Deux semaines au lit"], "answer": [0, 1], "explication": "La grande majorité des sciatiques guérit sans chirurgie en quelques semaines." }
+      ],
+      "conclusion": "Sciatique commune : bouger, soulager, attendre. **Troubles urinaires, anesthésie du périnée ou paralysie** : urgence chirurgicale."
+    },
+    {
+      "id": "c3",
+      "niveau": 3,
+      "titre": "Un genou rouge ne peut pas attendre",
+      "contexte": "M. T., 66 ans, diabétique, a depuis deux jours un genou droit **rouge, chaud, très gonflé**. Il ne peut plus le plier. **38,6 °C**. Il a déjà eu des crises de goutte au gros orteil.",
+      "etapes": [
+        { "q": "Quel diagnostic faut-il éliminer en priorité ?", "options": ["Une crise de goutte", "Une arthrite septique", "Une arthrose"], "answer": [1], "explication": "Ses antécédents de goutte sont un piège. Une bactérie détruit un cartilage en quelques jours." },
+        { "q": "Quel examen tranche ?", "options": ["Le taux d'acide urique dans le sang", "Une ponction du genou", "Une IRM dans deux semaines"], "answer": [1], "explication": "L'acide urique sanguin peut être normal pendant une crise de goutte, et élevé sans goutte." },
+        { "contexte": "Le liquide est **trouble**, avec 85 000 globules blancs/mm³. On voit aussi quelques **cristaux d'urate**.", "q": "Les cristaux éliminent-ils l'infection ?", "options": ["Oui, c'est donc une goutte", "Non, les deux peuvent coexister"], "answer": [1], "explication": "On attend la culture, mais on traite comme une infection." },
+        { "q": "Que faire avant l'antibiotique ?", "options": ["Envoyer le liquide en culture", "Prélever des hémocultures", "Injecter un corticoïde dans le genou"], "answer": [0, 1], "explication": "Un corticoïde dans une articulation infectée serait catastrophique." },
+        { "contexte": "La culture retrouve un **staphylocoque doré**.", "q": "Quel est le traitement ?", "options": ["Un antibiotique adapté pendant plusieurs semaines", "Un lavage de l'articulation", "De la colchicine seule", "Attendre la guérison spontanée"], "answer": [0, 1], "explication": "Évacuer le pus est aussi important que l'antibiotique." },
+        { "q": "Par où la bactérie a-t-elle pu entrer ?", "options": ["Par une plaie du pied, à chercher chez ce diabétique", "Par l'air respiré", "Par un aliment riche en purines"], "answer": [0], "explication": "Une neuropathie peut cacher une plaie indolore. On regarde **toujours** les pieds d'un diabétique." }
+      ],
+      "conclusion": "Une articulation rouge, chaude et gonflée avec fièvre est **infectée jusqu'à preuve du contraire** : ponction avant tout antibiotique, même chez un goutteux."
     }
   ]
 }

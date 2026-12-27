@@ -1,0 +1,59 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Mécanisme de la **dermatite atopique** ?", "a": "**Barrière cutanée défaillante** : peau sèche, entrée d'allergènes, inflammation, grattage (cercle vicieux)." },
+    { "id": "p2", "q": "Traitement de base de l'eczéma atopique ?", "a": "**Émollient** tous les jours et **dermocorticoïde** en cure pendant les poussées." },
+    { "id": "p3", "q": "**Eczéma** vs **psoriasis** à l'œil ?", "a": "**Eczéma** : bords flous, plis, démange beaucoup. **Psoriasis** : bords nets, coudes et genoux, squames épaisses." },
+    { "id": "p4", "q": "Mécanisme du **psoriasis** ?", "a": "Cytokines (**TNF, IL-17, IL-23**) → kératinocytes renouvelés en **quelques jours** au lieu d'un mois." },
+    { "id": "p5", "q": "Le psoriasis est-il contagieux ? Que peut-il toucher d'autre ?", "a": "**Non**. Il peut toucher les **articulations** et s'associe à un risque **cardiovasculaire** accru." },
+    { "id": "p6", "q": "Les 4 mécanismes de l'**acné** ?", "a": "Excès de **sébum**, **bouchon** de kératine, bactérie *Cutibacterium acnes*, **inflammation**." },
+    { "id": "p7", "q": "Principal danger de l'**isotrétinoïne** ?", "a": "**Malformations** du fœtus : contraception efficace et **tests de grossesse** obligatoires." },
+    { "id": "p8", "q": "Jambe **rouge, chaude, douloureuse** avec fièvre brutale ?", "a": "**Dermohypodermite** (érysipèle), à streptocoque : **amoxicilline**, 7 jours." },
+    { "id": "p9", "q": "Pourquoi pas d'**AINS** sur une infection de la peau ?", "a": "Ils peuvent la **masquer et l'aggraver** (risque de forme nécrosante)." },
+    { "id": "p10", "q": "Pourquoi le **zona** suit-il une bande d'un seul côté ?", "a": "Le virus de la varicelle, endormi dans un **ganglion nerveux**, se réveille et suit **un nerf** (dermatome)." },
+    { "id": "p11", "q": "Délai pour commencer l'antiviral dans le zona ?", "a": "Dans les **72 heures**." },
+    { "id": "p12", "q": "Signes typiques de la **gale** ?", "a": "Démangeaisons **nocturnes**, entourage atteint, **sillons** entre les doigts et aux poignets." },
+    { "id": "p13", "q": "Clés du traitement de la gale ?", "a": "Traiter **tous les contacts** le même jour, laver le linge à **60 °C**, **répéter** 8 à 15 jours après." },
+    { "id": "p14", "q": "Aspect typique du **carcinome basocellulaire** ?", "a": "Une petite « **perle** » translucide du visage, parcourue de fins vaisseaux. Il ne métastase presque jamais." },
+    { "id": "p15", "q": "Principal facteur de pronostic d'un **mélanome** ?", "a": "L'**indice de Breslow** : son **épaisseur** en millimètres." },
+    { "id": "p16", "q": "La majorité des mélanomes naît-elle sur un grain de beauté ?", "a": "**Non** : environ 7 à 8 sur 10 apparaissent sur une peau **saine**." },
+    { "id": "p17", "q": "🧠 Mnémo : la règle du **mélanome** ?", "a": "**ABCDE** : Asymétrie, Bords, Couleur, Diamètre > 6 mm, **Évolution** (le plus important)." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Un nourrisson a les joues rouges et suintantes, la peau sèche, et se gratte. Que proposer ?", "options": ["Un émollient tous les jours", "Un dermocorticoïde adapté pendant la poussée", "Un régime sans lait ni œuf d'emblée", "Des antibiotiques au long cours"], "answer": [0, 1], "explication": "Une éviction alimentaire sans preuve d'allergie expose à des carences, et peut même favoriser une allergie." },
+    { "id": "pq2", "q": "Plusieurs membres d'une famille se grattent la nuit depuis un mois. Quelles propositions sont justes ?", "options": ["Il faut évoquer une gale", "Seule la personne qui a le plus de lésions doit être traitée", "Le traitement se répète une à deux semaines plus tard", "Le linge se lave à 60 °C", "C'est le signe d'un manque d'hygiène"], "answer": [0, 2, 3], "explication": "La gale se transmet par contact prolongé, quelle que soit l'hygiène. Les personnes sans symptôme peuvent être contaminées." },
+    { "id": "pq3", "q": "Quels éléments d'une tache foncée doivent faire consulter rapidement ?", "options": ["Sa présence identique depuis 20 ans", "Un changement récent de taille ou de couleur", "Un aspect différent de tous les autres grains de beauté", "Des bords irréguliers"], "answer": [1, 2, 3], "explication": "Évolution, « vilain petit canard » et bords : on ne surveille pas seul, on montre." },
+    { "id": "pq4", "q": "Un homme de 70 ans a une bande de vésicules très douloureuses sur le côté droit du thorax depuis hier. On peut dire que :", "options": ["C'est un zona", "Il vient d'attraper le virus auprès d'un proche", "Un antiviral est utile s'il est donné tôt", "La douleur peut persister après la guérison de la peau"], "answer": [0, 2, 3], "explication": "Le virus était en lui depuis sa varicelle. Il peut en revanche transmettre la **varicelle** à une personne non immunisée." },
+    { "id": "pq5", "q": "Associe traitement et mécanisme dans l'acné :", "options": ["L'adapalène débouche les follicules", "Le peroxyde de benzoyle rend les bactéries résistantes", "L'isotrétinoïne réduit fortement le sébum", "Une cycline se prend seule et pendant des années"], "answer": [0, 2], "explication": "Le peroxyde de benzoyle n'entraîne pas de résistance, et limite celle des antibiotiques. Une cycline se donne environ 3 mois, avec un traitement local." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "niveau": 2,
+      "titre": "Une jambe rouge",
+      "contexte": "M. B., 62 ans, IMC 34, a brutalement **39,5 °C** avec des frissons. Sa jambe droite est **rouge, chaude, gonflée** jusqu'à mi-mollet. Entre ses orteils, la peau est **fissurée et blanche**.",
+      "etapes": [
+        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Un eczéma", "Une dermohypodermite bactérienne (érysipèle)", "Un psoriasis", "Une goutte"], "answer": [1], "explication": "Début brutal, fièvre, grosse jambe rouge d'un seul côté." },
+        { "q": "Par où la bactérie est-elle entrée ?", "options": ["Par les fissures entre les orteils, dues à une mycose", "Par les poumons", "Par un vaccin"], "answer": [0], "explication": "Chercher et traiter cette **porte d'entrée** évite les récidives." },
+        { "q": "Quelle autre cause de grosse jambe rouge faut-il garder en tête ?", "options": ["Une appendicite", "Une phlébite", "Une hypothyroïdie"], "answer": [1], "explication": "Au moindre doute, on fait un écho-doppler. La forte fièvre d'emblée oriente ici vers l'infection." },
+        { "q": "Quel traitement ?", "options": ["De l'amoxicilline pendant 7 jours", "De l'ibuprofène pour dégonfler", "Du repos, jambe surélevée", "Une crème antibiotique"], "answer": [0, 2], "explication": "Le streptocoque reste sensible à l'amoxicilline. Les AINS sont à éviter." },
+        { "contexte": "Le lendemain, il délire. La douleur est **atroce**, une zone de la jambe est **violacée et insensible**.", "q": "Que craindre, et que faire ?", "options": ["Une allergie : arrêter l'amoxicilline et attendre", "Une fasciite nécrosante", "Appeler le 15 : la chirurgie est urgente", "Doubler le paracétamol"], "answer": [1, 2], "explication": "Douleur disproportionnée, nécrose et confusion : chaque heure compte pour retirer les tissus morts." }
+      ],
+      "conclusion": "Grosse jambe rouge aiguë fébrile = dermohypodermite. Amoxicilline, porte d'entrée, pas d'AINS. Douleur extrême, taches violacées ou confusion : urgence chirurgicale."
+    },
+    {
+      "id": "pc2",
+      "niveau": 3,
+      "titre": "La tache dans le dos",
+      "contexte": "Marc, 48 ans, peau claire et nombreux coups de soleil dans l'enfance. Sa femme a remarqué dans son dos une tache noire **apparue il y a six mois**, qui s'étend.",
+      "etapes": [
+        { "q": "Quels facteurs de risque de mélanome a-t-il ?", "options": ["Sa peau claire", "Ses coups de soleil d'enfance", "Le fait d'avoir une tache dans le dos plutôt qu'au ventre", "Son groupe sanguin"], "answer": [0, 1], "explication": "On demande aussi les antécédents familiaux et le nombre de grains de beauté (plus de 50)." },
+        { "contexte": "La lésion mesure **9 mm**, asymétrique, brune et noire avec une zone bleutée.", "q": "Combien de critères ABCDE sont présents ?", "options": ["Un seul", "Deux", "Au moins quatre"], "answer": [2], "explication": "Asymétrie, couleur, diamètre, évolution ; les bords restent à préciser." },
+        { "q": "Quel geste permet le diagnostic ?", "options": ["Une photo de contrôle dans un an", "L'ablation complète de la lésion, analysée au microscope", "Une brûlure au laser", "Une crème antifongique d'essai"], "answer": [1], "explication": "Détruire la lésion empêcherait l'analyse, donc la mesure de son épaisseur." },
+        { "contexte": "Résultat : **mélanome**, Breslow **1,6 mm**, sans ulcération.", "q": "Quelles sont les étapes suivantes ?", "options": ["Une reprise chirurgicale avec une marge de peau saine", "La discussion d'une analyse du ganglion sentinelle", "Rien : la tache est retirée", "Une chimiothérapie d'emblée"], "answer": [0, 1], "explication": "Pour 1 à 2 mm, la marge est de 1 à 2 cm. Le **ganglion sentinelle** est le premier que pourraient atteindre les cellules." },
+        { "contexte": "Deux ans plus tard, un scanner montre des **métastases pulmonaires**.", "q": "Quels traitements sont aujourd'hui utilisés ?", "options": ["Une immunothérapie (anti-PD-1)", "Une thérapie ciblée si la tumeur porte une mutation BRAF", "Aucun traitement n'existe", "Des dermocorticoïdes"], "answer": [0, 1], "explication": "Une part importante des patients vit désormais des années avec un mélanome métastatique." },
+        { "q": "Et pour sa famille ?", "options": ["Conseiller un examen de la peau à ses proches parents", "Apprendre à tous l'auto-examen", "Interdire toute sortie en plein air"], "answer": [0, 1], "explication": "Le risque est augmenté chez les parents du premier degré." }
+      ],
+      "conclusion": "Une tache foncée **nouvelle ou qui change** chez l'adulte se montre. On enlève tout, le **Breslow** décide de la suite, et l'immunothérapie a changé le pronostic des formes avancées."
+    }
+  ]
+}

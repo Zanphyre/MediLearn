@@ -20,29 +20,44 @@
     { "id": "f18", "q": "Définis la **demi-vie** d'un médicament.", "a": "Le temps pour que sa concentration sanguine **diminue de moitié**. Elle détermine le rythme des prises." },
     { "id": "f19", "q": "Que signifient les terminaisons **-olol**, **-pril**, **-statine** ?", "a": "**-olol** : bêtabloquant. **-pril** : IEC (antihypertenseur). **-statine** : baisse du cholestérol." },
     { "id": "f20", "q": "Que signifie *per os* ? Et SC ?", "a": "*Per os* = **par la bouche**. SC = **sous-cutanée** (ex. insuline)." },
-    { "id": "f21", "q": "Qu'est-ce que la **pharmacovigilance** ?", "a": "La surveillance des **effets indésirables** des médicaments après leur mise sur le marché (ANSM en France)." }
+    { "id": "f21", "q": "Qu'est-ce que la **pharmacovigilance** ?", "a": "La surveillance des **effets indésirables** des médicaments après leur mise sur le marché (ANSM en France)." },
+    { "id": "m1", "q": "🧠 Mnémo : le trajet d'un médicament ?", "a": "**ADME** : Absorption, Distribution, Métabolisme, Élimination. « **À D**emain, **M**on **É**picier »." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Quand la température du corps augmente, quelles réponses sont déclenchées ?", "options": ["Transpiration", "Dilatation des vaisseaux de la peau", "Frissons", "Contraction des vaisseaux de la peau"], "answer": [0, 1], "explication": "Frissons et vasoconstriction servent au contraire à produire et conserver la chaleur quand on a froid." },
-    { "id": "q2", "q": "Un patient a une kaliémie à 6,5 mmol/L. Quelles propositions sont justes ?", "options": ["C'est une hyperkaliémie", "C'est une hypokaliémie", "Il y a un risque de trouble du rythme cardiaque", "C'est une valeur normale"], "answer": [0, 2], "explication": "Normale : 3,5 à 5 mmol/L. Au-dessus = hyperkaliémie, avec un risque cardiaque." },
-    { "id": "q3", "q": "Les bêtabloquants empêchent l'adrénaline d'agir sur ses récepteurs du cœur. Ce sont des :", "options": ["Agonistes", "Antagonistes", "Inhibiteurs enzymatiques", "Hormones"], "answer": [1], "explication": "Ils occupent le récepteur sans l'activer : ce sont des antagonistes." },
-    { "id": "q4", "q": "Par quelle voie la biodisponibilité est-elle toujours de 100 % ?", "options": ["Orale", "Intraveineuse", "Sublinguale", "Rectale"], "answer": [1], "explication": "En IV, tout le médicament arrive directement dans le sang : il n'y a ni absorption, ni premier passage hépatique." },
-    { "id": "q5", "q": "Chez un patient en insuffisance rénale :", "options": ["Les médicaments éliminés par le rein risquent de s'accumuler", "Il faut parfois réduire les doses", "Les médicaments sont éliminés plus vite", "Le métabolisme hépatique disparaît"], "answer": [0, 1], "explication": "Le rein élimine moins : la concentration monte. On adapte les doses à la fonction rénale." },
-    { "id": "q6", "q": "Associe : quelle molécule est un **bêtabloquant** ?", "options": ["Ramipril", "Bisoprolol", "Atorvastatine", "Oméprazole", "Losartan"], "answer": [1], "explication": "-olol = bêtabloquant. Ramipril (-pril) = IEC, atorvastatine (-statine), oméprazole (-prazole) = IPP, losartan (-sartan) = ARA2." },
-    { "id": "q7", "q": "Où se trouve la majorité de l'eau du corps ?", "options": ["Dans le plasma", "Dans les cellules", "Dans le liquide interstitiel", "Dans les urines"], "answer": [1], "explication": "Environ 2/3 de l'eau est intracellulaire." },
-    { "id": "q8", "q": "Le Doliprane® et le paracétamol :", "options": ["Sont deux molécules différentes", "Doliprane® est un nom commercial, paracétamol la DCI", "Le paracétamol est un générique du Doliprane®", "Ont la même molécule active"], "answer": [1, 3], "explication": "Doliprane® est une marque ; la molécule active (DCI) est le paracétamol. « Paracétamol » n'est pas un générique : c'est le nom de la molécule." }
+    { "id": "q1", "q": "Quand la température du corps augmente, quelles réponses sont déclenchées ?", "options": ["Frissons", "Transpiration", "Dilatation des vaisseaux de la peau", "Contraction des vaisseaux de la peau"], "answer": [1, 2], "explication": "Frissons et vasoconstriction servent au contraire à produire et conserver la chaleur quand on a froid." },
+    { "id": "q2", "q": "Un patient a une kaliémie à 6,5 mmol/L. Quelles propositions sont justes ?", "options": ["Il y a un risque de trouble du rythme cardiaque", "C'est une valeur normale", "C'est une hypokaliémie", "C'est une hyperkaliémie"], "answer": [0, 3], "explication": "Normale : 3,5 à 5 mmol/L. Au-dessus = hyperkaliémie, avec un risque cardiaque." },
+    { "id": "q3", "q": "Les bêtabloquants empêchent l'adrénaline d'agir sur ses récepteurs du cœur. Ce sont des :", "options": ["Inhibiteurs enzymatiques", "Agonistes", "Hormones", "Antagonistes"], "answer": [3], "explication": "Ils occupent le récepteur sans l'activer : ce sont des antagonistes." },
+    { "id": "q4", "q": "Par quelle voie la biodisponibilité est-elle toujours de 100 % ?", "options": ["Orale", "Sublinguale", "Intraveineuse", "Rectale"], "answer": [2], "explication": "En IV, tout le médicament arrive directement dans le sang : il n'y a ni absorption, ni premier passage hépatique." },
+    { "id": "q5", "q": "Chez un patient en insuffisance rénale :", "options": ["Le métabolisme hépatique disparaît", "Les médicaments éliminés par le rein risquent de s'accumuler", "Les médicaments sont éliminés plus vite", "Il faut parfois réduire les doses"], "answer": [1, 3], "explication": "Le rein élimine moins : la concentration monte. On adapte les doses à la fonction rénale." },
+    { "id": "q6", "q": "Associe : quelle molécule est un **bêtabloquant** ?", "options": ["Atorvastatine", "Ramipril", "Losartan", "Bisoprolol", "Oméprazole"], "answer": [3], "explication": "-olol = bêtabloquant. Ramipril (-pril) = IEC, atorvastatine (-statine), oméprazole (-prazole) = IPP, losartan (-sartan) = ARA2." },
+    { "id": "q7", "q": "Où se trouve la majorité de l'eau du corps ?", "options": ["Dans le plasma", "Dans le liquide interstitiel", "Dans les urines", "Dans les cellules"], "answer": [3], "explication": "Environ 2/3 de l'eau est intracellulaire." },
+    { "id": "q8", "q": "Le Doliprane® et le paracétamol :", "options": ["Le paracétamol est un générique du Doliprane®", "Ont la même molécule active", "Sont deux molécules différentes", "Doliprane® est un nom commercial, paracétamol la DCI"], "answer": [1, 3], "explication": "Doliprane® est une marque ; la molécule active (DCI) est le paracétamol. « Paracétamol » n'est pas un générique : c'est le nom de la molécule." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Un coup de chaleur pendant la canicule",
       "contexte": "Un homme de 84 ans, vivant seul, est retrouvé confus chez lui pendant une canicule. Il boit peu. Température : **40,5 °C**.",
       "etapes": [
-        { "q": "Pourquoi les personnes âgées sont-elles plus fragiles face à la chaleur ?", "options": ["Leur corps contient moins d'eau", "Leur sensation de soif est diminuée", "Leur régulation de la température est moins efficace", "Elles transpirent plus"], "answer": [0, 1, 2], "explication": "Moins d'eau, moins de soif, et une thermorégulation moins efficace : la boucle de régulation est affaiblie." },
-        { "contexte": "Le bilan sanguin montre une **natrémie à 152 mmol/L**.", "q": "Comment s'appelle cette anomalie ?", "options": ["Hyponatrémie", "Hypernatrémie", "Hyperkaliémie", "Hyperglycémie"], "answer": [1], "explication": "Normale 135 à 145 mmol/L : il y a trop de sodium par rapport à l'eau, le patient est déshydraté." },
-        { "q": "Le patient doit recevoir des médicaments. Que faut-il vérifier ?", "options": ["La fonction rénale, car la déshydratation peut l'altérer", "Rien, l'âge ne change pas les doses", "Les interactions avec ses traitements habituels", "Que les médicaments éliminés par le rein ne s'accumulent pas"], "answer": [0, 2, 3], "explication": "Âge et déshydratation diminuent la fonction rénale : risque d'accumulation des médicaments. On vérifie toujours les interactions." }
+        { "q": "Pourquoi les personnes âgées sont-elles plus fragiles face à la chaleur ?", "options": ["Leur sensation de soif est diminuée", "Leur corps contient moins d'eau", "Elles transpirent plus", "Leur régulation de la température est moins efficace"], "answer": [0, 1, 3], "explication": "Moins d'eau, moins de soif, et une thermorégulation moins efficace : la boucle de régulation est affaiblie." },
+        { "contexte": "Le bilan sanguin montre une **natrémie à 152 mmol/L**.", "q": "Comment s'appelle cette anomalie ?", "options": ["Hyponatrémie", "Hyperglycémie", "Hypernatrémie", "Hyperkaliémie"], "answer": [2], "explication": "Normale 135 à 145 mmol/L : il y a trop de sodium par rapport à l'eau, le patient est déshydraté." },
+        { "q": "Le patient doit recevoir des médicaments. Que faut-il vérifier ?", "options": ["Les interactions avec ses traitements habituels", "La fonction rénale, car la déshydratation peut l'altérer", "Que les médicaments éliminés par le rein ne s'accumulent pas", "Rien, l'âge ne change pas les doses"], "answer": [0, 1, 2], "explication": "Âge et déshydratation diminuent la fonction rénale : risque d'accumulation des médicaments. On vérifie toujours les interactions." }
       ],
       "conclusion": "La canicule dépasse les capacités de régulation des personnes âgées (moins d'eau, moins de soif). Déshydratation → hypernatrémie et risque d'insuffisance rénale, qui modifie l'élimination des médicaments."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "Un marathon trop bien hydraté",
+      "contexte": "Claire, 33 ans, termine son premier marathon en 5 h. Par peur de se déshydrater, elle a bu **beaucoup d'eau pure** à chaque ravitaillement. À l'arrivée : maux de tête, nausées, propos confus. Température normale. Elle a **pris** 1,5 kg depuis le départ.",
+      "etapes": [
+        { "q": "Quel paramètre est probablement déréglé ?", "options": ["Une hypernatrémie", "Une hyponatrémie", "Une hyperglycémie"], "answer": [1], "explication": "Elle a pris du poids : elle a accumulé de l'eau, qui dilue son sodium." },
+        { "q": "Pourquoi le rein n'a-t-il pas éliminé l'excès d'eau ?", "options": ["Il est détruit", "L'effort et le stress font sécréter de l'ADH", "Elle a trop transpiré de sel seulement"], "answer": [1], "explication": "L'ADH fait garder l'eau, même quand il y en a déjà trop." },
+        { "q": "Pourquoi est-elle confuse ?", "options": ["L'eau entre dans les cellules du cerveau, qui gonflent", "Son cerveau manque de sucre à coup sûr", "Ses vaisseaux sont bouchés"], "answer": [0], "explication": "L'eau va vers le compartiment le plus concentré : l'intérieur des cellules." },
+        { "contexte": "Natrémie : **122 mmol/L**. Elle fait une **convulsion**.", "q": "Quel traitement est logique ?", "options": ["Un litre d'eau", "Un sérum salé concentré, à l'hôpital, en petite quantité", "Un diurétique seul"], "answer": [1], "explication": "On remonte un peu le sodium pour faire dégonfler le cerveau. La suite est **lente** : une correction trop rapide abîme les neurones." }
+      ],
+      "conclusion": "Boire **selon sa soif** à l'effort. La natrémie parle surtout de l'**eau**, pas du sel."
     }
   ]
 }

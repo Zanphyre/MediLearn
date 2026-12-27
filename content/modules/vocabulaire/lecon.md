@@ -73,6 +73,8 @@ Un mot médical se décompose en général en trois parties :
 
 > [!etymo] À ne pas confondre
 > **-ite** (inflammation, souvent aiguë : *arthrite*) et **-ose** (usure, dégénérescence : *arthrose*). Une arthrite et une arthrose sont deux maladies très différentes de l'articulation.
+>
+> **-ome** a aussi ses exceptions : un *hématome* est une collection de sang et un *glaucome* une maladie de l'œil, pas des tumeurs.
 
 ## La position anatomique de référence
 
@@ -88,6 +90,9 @@ Pour décrire le corps sans ambiguïté, les anatomistes utilisent une **positio
 - Le **plan sagittal** coupe le corps en une partie droite et une partie gauche. Le plan sagittal médian passe exactement au milieu.
 - Le **plan frontal** (ou coronal) coupe le corps en une partie avant (antérieure) et une partie arrière (postérieure).
 - Le **plan transversal** (ou axial, horizontal) coupe le corps en une partie haute et une partie basse. C'est le plan des coupes de scanner.
+
+> [!memo] Les trois plans
+> **Sagittal** : la *sagitta* (flèche) de l'archer traverse d'avant en arrière et sépare droite et gauche. **Frontal** : parallèle au **front**. **Transversal** : à **travers** le tronc, à l'horizontale.
 
 ## Les termes de position
 

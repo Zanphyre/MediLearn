@@ -23,29 +23,60 @@
     { "id": "f21", "q": "Qu'est-ce que la **cyanose** ?", "a": "Une coloration **bleutée** de la peau et des lèvres due au manque d'oxygène." },
     { "id": "f22", "q": "Mécanisme du **salbutamol** ? Usage ?", "a": "**Bêta-2 agoniste** de courte durée → relâche le muscle des bronches (bronchodilatation) en quelques minutes. Pour la **crise d'asthme**." },
     { "id": "f23", "q": "Rôle des **corticoïdes inhalés** dans l'asthme ?", "a": "**Traitement de fond** : diminuer l'**inflammation** des bronches. Se rincer la bouche après (risque de mycose)." },
-    { "id": "f24", "q": "Qu'est-ce qu'une **embolie pulmonaire** ?", "a": "L'obstruction d'une artère pulmonaire par un **caillot**, venant le plus souvent d'une **phlébite** des jambes." }
+    { "id": "f24", "q": "Qu'est-ce qu'une **embolie pulmonaire** ?", "a": "L'obstruction d'une artère pulmonaire par un **caillot**, venant le plus souvent d'une **phlébite** des jambes." },
+    { "id": "m1", "q": "🧠 Mnémo : évaluer la gravité d'une **pneumonie** ?", "a": "**CRB-65** : **C**onfusion, **R**espiration ≥ 30/min, **B**asse pression (systolique < 90 ou diastolique ≤ 60), âge ≥ **65** ans. Dès un critère, l'hôpital se discute." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Dans quel ordre l'air traverse-t-il les voies aériennes ?", "options": ["Fosses nasales → pharynx → larynx → trachée → bronches → alvéoles", "Fosses nasales → larynx → pharynx → bronches → trachée → alvéoles", "Pharynx → fosses nasales → trachée → larynx → alvéoles", "Fosses nasales → trachée → pharynx → bronches → alvéoles"], "answer": [0], "explication": "Fosses nasales, pharynx (carrefour), larynx (cordes vocales), trachée, bronches, bronchioles, alvéoles." },
-    { "id": "q2", "q": "Concernant les échanges gazeux :", "options": ["L'O₂ passe de l'alvéole vers le sang", "Le CO₂ passe du sang vers l'alvéole", "Ils se font par transport actif consommant de l'ATP", "Ils se font par diffusion", "Ils ont lieu dans la trachée"], "answer": [0, 1, 3], "explication": "Diffusion passive selon les différences de pression partielle, au niveau des alvéoles." },
-    { "id": "q3", "q": "Lors de l'inspiration :", "options": ["Le diaphragme se contracte et s'abaisse", "Le volume du thorax augmente", "La pression dans les poumons augmente", "L'air entre"], "answer": [0, 1, 3], "explication": "Le volume augmente donc la pression baisse dans les poumons : l'air entre." },
-    { "id": "q4", "q": "Un patient a une SpO₂ à 84 % et des lèvres bleues. Quelles propositions sont justes ?", "options": ["Il est en hypoxémie (manque d'O₂ dans le sang)", "Il présente une cyanose", "C'est une valeur normale", "C'est une situation urgente"], "answer": [0, 1, 3], "explication": "Normale : 95 à 100 %. La cyanose traduit un manque d'oxygène important." },
-    { "id": "q5", "q": "Quels médicaments sont des **bronchodilatateurs** ?", "options": ["Salbutamol", "Formotérol", "Tiotropium", "Budésonide", "Amoxicilline"], "answer": [0, 1, 2], "explication": "Le budésonide est un corticoïde (anti-inflammatoire), l'amoxicilline un antibiotique." },
-    { "id": "q6", "q": "Différence entre asthme et BPCO :", "options": ["L'obstruction de l'asthme est réversible", "La BPCO est surtout due au tabac", "L'obstruction de la BPCO est peu réversible", "L'asthme ne touche que les fumeurs"], "answer": [0, 1, 2], "explication": "L'asthme touche souvent des personnes jeunes, allergiques, non-fumeuses." },
-    { "id": "q7", "q": "Pourquoi un patient asthmatique doit-il se rincer la bouche après son corticoïde inhalé ?", "options": ["Pour éviter une mycose de la bouche (candidose)", "Pour que le médicament agisse plus vite", "Pour éviter une toux", "Ce n'est pas nécessaire"], "answer": [0], "explication": "Le corticoïde déposé dans la bouche diminue les défenses locales et favorise les champignons (candidose)." }
+    { "id": "q1", "q": "Dans quel ordre l'air traverse-t-il les voies aériennes ?", "options": ["Fosses nasales → trachée → pharynx → bronches → alvéoles", "Fosses nasales → pharynx → larynx → trachée → bronches → alvéoles", "Fosses nasales → larynx → pharynx → bronches → trachée → alvéoles", "Pharynx → fosses nasales → trachée → larynx → alvéoles"], "answer": [1], "explication": "Fosses nasales, pharynx (carrefour), larynx (cordes vocales), trachée, bronches, bronchioles, alvéoles." },
+    { "id": "q2", "q": "Concernant les échanges gazeux :", "options": ["Le CO₂ passe du sang vers l'alvéole", "Ils se font par diffusion", "Ils se font par transport actif consommant de l'ATP", "Ils ont lieu dans la trachée", "L'O₂ passe de l'alvéole vers le sang"], "answer": [0, 1, 4], "explication": "Diffusion passive selon les différences de pression partielle, au niveau des alvéoles." },
+    { "id": "q3", "q": "Lors de l'inspiration :", "options": ["L'air entre", "Le volume du thorax augmente", "Le diaphragme se contracte et s'abaisse", "La pression dans les poumons augmente"], "answer": [0, 1, 2], "explication": "Le volume augmente donc la pression baisse dans les poumons : l'air entre." },
+    { "id": "q4", "q": "Un patient a une SpO₂ à 84 % et des lèvres bleues. Quelles propositions sont justes ?", "options": ["Il est en hypoxémie (manque d'O₂ dans le sang)", "C'est une valeur normale", "Il présente une cyanose", "C'est une situation urgente"], "answer": [0, 2, 3], "explication": "Normale : 95 à 100 %. La cyanose traduit un manque d'oxygène important." },
+    { "id": "q5", "q": "Quels médicaments sont des **bronchodilatateurs** ?", "options": ["Tiotropium", "Formotérol", "Salbutamol", "Amoxicilline", "Budésonide"], "answer": [0, 1, 2], "explication": "Le budésonide est un corticoïde (anti-inflammatoire), l'amoxicilline un antibiotique." },
+    { "id": "q6", "q": "Différence entre asthme et BPCO :", "options": ["L'asthme ne touche que les fumeurs", "L'obstruction de l'asthme est réversible", "La BPCO est surtout due au tabac", "L'obstruction de la BPCO est peu réversible"], "answer": [1, 2, 3], "explication": "L'asthme touche souvent des personnes jeunes, allergiques, non-fumeuses." },
+    { "id": "q7", "q": "Pourquoi un patient asthmatique doit-il se rincer la bouche après son corticoïde inhalé ?", "options": ["Pour que le médicament agisse plus vite", "Ce n'est pas nécessaire", "Pour éviter une mycose de la bouche (candidose)", "Pour éviter une toux"], "answer": [2], "explication": "Le corticoïde déposé dans la bouche diminue les défenses locales et favorise les champignons (candidose)." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Une crise qui siffle",
       "contexte": "Léa, 19 ans, allergique aux acariens, arrive aux urgences : elle est **essoufflée**, on entend des **sifflements** à l'expiration, elle a du mal à finir ses phrases. SpO₂ : 92 %. Elle a fait un footing dans le froid.",
       "etapes": [
-        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une crise d'asthme", "Un infarctus", "Une BPCO", "Une pneumonie"], "answer": [0], "explication": "Jeune patiente allergique, sifflements expiratoires, déclenchement par l'effort et le froid : crise d'asthme." },
-        { "q": "Que se passe-t-il dans ses bronches ?", "options": ["Le muscle bronchique se contracte (bronchospasme)", "La paroi est inflammatoire et produit du mucus", "Les alvéoles sont remplies de pus", "Un caillot bouche une artère pulmonaire"], "answer": [0, 1], "explication": "Bronchospasme + inflammation + mucus : les bronches sont rétrécies, l'air sort difficilement (sifflements)." },
-        { "q": "Quel traitement d'urgence soulage rapidement ?", "options": ["Salbutamol inhalé (bêta-2 agoniste de courte durée)", "Un bêtabloquant", "Un antibiotique", "Un antitussif"], "answer": [0], "explication": "Le salbutamol relâche le muscle bronchique en quelques minutes. Selon la gravité on ajoute des corticoïdes et de l'oxygène. Les bêtabloquants aggraveraient le bronchospasme !" },
-        { "q": "Pour éviter les crises, quel traitement de fond est logique ?", "options": ["Un corticoïde inhalé (éventuellement associé au formotérol)", "Du salbutamol seulement, à chaque crise", "Un antibiotique au long cours", "Rien"], "answer": [0], "explication": "L'asthme est une maladie inflammatoire : le traitement de fond repose sur les corticoïdes inhalés." }
+        { "q": "Quel est le diagnostic le plus probable ?", "options": ["Une crise d'asthme", "Une pneumonie", "Une BPCO", "Un infarctus"], "answer": [0], "explication": "Jeune patiente allergique, sifflements expiratoires, déclenchement par l'effort et le froid : crise d'asthme." },
+        { "q": "Que se passe-t-il dans ses bronches ?", "options": ["Le muscle bronchique se contracte (bronchospasme)", "Un caillot bouche une artère pulmonaire", "Les alvéoles sont remplies de pus", "La paroi est inflammatoire et produit du mucus"], "answer": [0, 3], "explication": "Bronchospasme + inflammation + mucus : les bronches sont rétrécies, l'air sort difficilement (sifflements)." },
+        { "q": "Quel traitement d'urgence soulage rapidement ?", "options": ["Un bêtabloquant", "Un antibiotique", "Salbutamol inhalé (bêta-2 agoniste de courte durée)", "Un antitussif"], "answer": [2], "explication": "Le salbutamol relâche le muscle bronchique en quelques minutes. Selon la gravité on ajoute des corticoïdes et de l'oxygène. Les bêtabloquants aggraveraient le bronchospasme !" },
+        { "q": "Pour éviter les crises, quel traitement de fond est logique ?", "options": ["Du salbutamol seulement, à chaque crise", "Un antibiotique au long cours", "Un corticoïde inhalé (éventuellement associé au formotérol)", "Rien"], "answer": [2], "explication": "L'asthme est une maladie inflammatoire : le traitement de fond repose sur les corticoïdes inhalés." }
       ],
       "conclusion": "Asthme = inflammation chronique + bronchospasme réversible. Crise : bronchodilatateur rapide. Fond : corticoïde inhalé. Éviter les bêtabloquants."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "Un fumeur qui « tousse comme tout le monde »",
+      "contexte": "Bernard, 59 ans, fume **un paquet par jour depuis 40 ans**. Il tousse et crache chaque matin depuis des années, et s'essouffle maintenant en marchant à plat.",
+      "etapes": [
+        { "q": "Combien de « paquets-années » a-t-il ?", "options": ["20", "40", "80"], "answer": [1], "explication": "Nombre de paquets par jour × nombre d'années." },
+        { "q": "Quel examen confirme la maladie suspectée ?", "options": ["Une prise de sang", "Une spirométrie avant et après bronchodilatateur", "Une radiographie seule"], "answer": [1], "explication": "La BPCO se définit par une obstruction qui **persiste** après bronchodilatateur." },
+        { "contexte": "VEMS/CV à **0,58** après salbutamol.", "q": "Quelle mesure change le plus l'évolution ?", "options": ["Le salbutamol quatre fois par jour", "L'arrêt du tabac, avec substituts nicotiniques et accompagnement", "Un sirop pour la toux"], "answer": [1], "explication": "C'est la seule qui ralentit nettement la perte de souffle." },
+        { "q": "Que proposer d'autre ?", "options": ["Un bronchodilatateur de longue durée", "Les vaccins contre la grippe et le pneumocoque", "Une réhabilitation respiratoire (activité physique encadrée)", "Un antibiotique à vie"], "answer": [0, 1, 2], "explication": "Bouger réduit l'essoufflement, même si le souffle mesuré ne change pas." },
+        { "contexte": "Un mois plus tard, il crache un peu de **sang**.", "q": "Que faut-il rechercher ?", "options": ["Rien, c'est la toux", "Un cancer du poumon, par un scanner", "Une allergie"], "answer": [1], "explication": "Du sang dans les crachats chez un fumeur n'est jamais banal." }
+      ],
+      "conclusion": "Tousser tous les matins n'est pas normal. BPCO = obstruction **persistante** à la spirométrie. L'arrêt du tabac est le premier traitement."
+    },
+    {
+      "id": "c3",
+      "niveau": 3,
+      "titre": "La pneumonie qui ne disait pas son nom",
+      "contexte": "Mme F., 79 ans, est **confuse** depuis hier. Sa fille la trouve « fatiguée, elle ne mange plus ». Température **37,9 °C**, pas de toux. Fréquence respiratoire **32/min**, tension **88/54**, SpO₂ 87 %.",
+      "etapes": [
+        { "q": "Quel signe est le plus alarmant et souvent négligé ?", "options": ["L'absence de toux", "La fréquence respiratoire à 32/min", "La température à 37,9 °C"], "answer": [1], "explication": "Une respiration rapide est l'un des signes les plus précoces de gravité." },
+        { "q": "Pourquoi les signes sont-ils si peu typiques ?", "options": ["La personne âgée fait souvent moins de fièvre et de toux", "Il ne peut pas s'agir d'une infection", "La confusion peut être le premier signe d'une infection"], "answer": [0, 2], "explication": "Une confusion aiguë chez une personne âgée est une urgence médicale, pas « l'âge »." },
+        { "contexte": "Radiographie : **opacité du lobe inférieur droit**.", "q": "Quel est son score CRB-65 ?", "options": ["1", "2", "4"], "answer": [2], "explication": "Confusion, Respiration ≥ 30, Basse pression, âge ≥ 65 : les quatre." },
+        { "q": "Quel est le diagnostic complet ?", "options": ["Une bronchite", "Une pneumonie", "Avec sepsis : la tension est basse et le cerveau souffre", "Un simple rhume"], "answer": [1, 2], "explication": "Infection plus défaillance d'organes = **sepsis**." },
+        { "q": "Quelles mesures dans l'heure ?", "options": ["De l'oxygène", "Des hémocultures puis un antibiotique intraveineux", "Une perfusion pour remonter la tension", "Attendre le résultat des hémocultures pour traiter", "Un somnifère pour l'agitation"], "answer": [0, 1, 2], "explication": "Un sédatif aggraverait la confusion et la respiration." },
+        { "contexte": "Après 3 jours, elle va mieux. Sa fille précise qu'elle « avale souvent de travers ».", "q": "Que faut-il explorer pour éviter la récidive ?", "options": ["Un trouble de la déglutition (fausses routes)", "Une allergie au pollen", "Une hypertension"], "answer": [0], "explication": "La bronche droite est plus verticale : les fausses routes vont souvent dans le lobe **inférieur droit**." }
+      ],
+      "conclusion": "Chez la personne âgée, une pneumonie peut se résumer à une **confusion** et une **respiration rapide**. Compter la fréquence respiratoire sauve des vies."
     }
   ]
 }

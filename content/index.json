@@ -12,6 +12,11 @@
       "title": "Partie 2 · Tour des grands appareils",
       "description": "Chaque module : anatomie, physiologie, puis les médicaments courants qui agissent sur cet appareil.",
       "modules": ["cardio", "respiratoire", "renal", "nerveux", "digestif", "endocrinien", "locomoteur"]
+    },
+    {
+      "title": "Partie 3 · Pour aller plus loin",
+      "description": "Des sujets qui traversent tous les appareils. À aborder quand les deux premières parties te sont familières.",
+      "modules": ["immunologie", "hematologie", "dermatologie", "pharmacologie"]
     }
   ],
   "modules": [
@@ -24,6 +29,10 @@
     { "id": "nerveux", "emoji": "🧠", "title": "Système nerveux", "summary": "Neurone, potentiel d'action, synapse, organisation du système nerveux, et médicaments du système nerveux.", "cursus": ["UE Neurosciences", "R2C · Neurologie"] },
     { "id": "digestif", "emoji": "🍽️", "title": "Appareil digestif", "summary": "Du tube digestif aux glandes annexes (foie, pancréas) : digestion, absorption et médicaments digestifs.", "cursus": ["UE Hépato-gastro-entérologie", "R2C · Digestif"] },
     { "id": "endocrinien", "emoji": "🧪", "title": "Système endocrinien", "summary": "Les hormones et leurs glandes : axe hypothalamo-hypophysaire, thyroïde, surrénales, pancréas et glycémie.", "cursus": ["UE Endocrinologie", "R2C · Endocrinologie"] },
-    { "id": "locomoteur", "emoji": "🦴", "title": "Appareil locomoteur", "summary": "Os, articulations et muscles : structure, contraction musculaire, et médicaments de la douleur et de l'inflammation.", "cursus": ["UE Appareil locomoteur", "R2C · Rhumatologie / Orthopédie"] }
+    { "id": "locomoteur", "emoji": "🦴", "title": "Appareil locomoteur", "summary": "Os, articulations et muscles : structure, contraction musculaire, et médicaments de la douleur et de l'inflammation.", "cursus": ["UE Appareil locomoteur", "R2C · Rhumatologie / Orthopédie"] },
+    { "id": "immunologie", "emoji": "🛡️", "title": "Immunologie", "summary": "Comment le corps reconnaît et combat les microbes, puis ce qui se passe quand il se trompe : allergies, maladies auto-immunes, déficits.", "cursus": ["UE Immunologie", "R2C · Immunopathologie"] },
+    { "id": "hematologie", "emoji": "🩸", "title": "Hématologie", "summary": "Le sang et sa fabrication, lire une prise de sang, les anémies, les groupes sanguins, la coagulation et les cancers du sang.", "cursus": ["UE Hématologie", "R2C · Hématologie"] },
+    { "id": "dermatologie", "emoji": "🧴", "title": "Dermatologie", "summary": "La structure de la peau, le vocabulaire pour décrire une lésion, les maladies courantes et les signes d'alerte.", "cursus": ["UE Dermatologie", "R2C · Dermatologie"] },
+    { "id": "pharmacologie", "emoji": "💊", "title": "Pharmacologie approfondie", "summary": "Doses, marge thérapeutique, interactions, effets indésirables et antibiotiques : comprendre une ordonnance.", "cursus": ["UE Pharmacologie", "R2C · Thérapeutique"] }
   ]
 }

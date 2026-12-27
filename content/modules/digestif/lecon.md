@@ -25,6 +25,9 @@ Le **{{duodénum::Première partie de l'intestin grêle (environ 25 cm), juste a
 
 @figure: https://commons.wikimedia.org/wiki/Special:FilePath/Gray1034.png | Vue de face des viscères du thorax et de l'abdomen, planche du Gray's Anatomy (1918). | Henry Vandyke Carter, domaine public | https://commons.wikimedia.org/wiki/File:Gray1034.png
 
+> [!memo] L'intestin grêle
+> « **DJI** » : **D**uodénum, **J**éjunum, **I**léon, dans l'ordre du trajet.
+
 ## La paroi digestive et l'absorption
 
 La paroi du tube digestif a la même structure tout du long : une **muqueuse** à l'intérieur, une couche de **muscle lisse** (qui assure le péristaltisme), et à l'extérieur, pour les organes de l'abdomen, le **{{péritoine::Membrane séreuse qui tapisse la cavité abdominale et enveloppe la plupart des organes digestifs. Son inflammation est la péritonite.}}**.
@@ -83,11 +86,11 @@ Le côlon abrite des dizaines de milliers de milliards de bactéries : le **{{mi
 |---|---|---|---|---|
 | **IPP** (inhibiteurs de la pompe à protons, -prazole) | oméprazole, ésoméprazole, pantoprazole | Bloquent la pompe à protons → **moins d'acide** | RGO, ulcère, protection de l'estomac sous AINS | Très prescrits, souvent trop longtemps |
 | **Antiacides / alginates** | Gaviscon® (alginate), hydroxyde d'aluminium et de magnésium | Neutralisent l'acide ou forment un « radeau » sur le contenu gastrique | Brûlures ponctuelles | Décalent l'absorption d'autres médicaments |
-| **Antiémétiques** (contre les vomissements) | métoclopramide, dompéridone, ondansétron | Bloquent les récepteurs de la dopamine ou de la sérotonine impliqués dans le vomissement | Nausées, vomissements (dont chimiothérapie) | Durée courte |
+| **Antiémétiques** (contre les vomissements) | métoclopramide, dompéridone, ondansétron | Bloquent les récepteurs de la dopamine ou de la sérotonine impliqués dans le vomissement | Nausées, vomissements (dont chimiothérapie) | Durée courte ; troubles du rythme possibles avec la dompéridone |
 | **Antidiarrhéiques** | lopéramide, racécadotril | Ralentissent le transit ou diminuent les sécrétions | Diarrhée aiguë | Le plus important reste la **réhydratation** (soluté de réhydratation orale) |
 | **Laxatifs** | macrogol, lactulose | Retiennent l'eau dans l'intestin | Constipation (notamment sous opioïdes) | — |
 | **Antispasmodiques** | phloroglucinol (Spasfon®) | Relâchent le muscle lisse digestif | Douleurs spasmodiques | — |
-| **Éradication d'H. pylori** | IPP + plusieurs antibiotiques (amoxicilline, clarithromycine, métronidazole…) | Tuer la bactérie | Ulcère lié à *H. pylori* | Traitement de 10 à 14 jours |
+| **Éradication d'H. pylori** | **Quadrithérapie** : IPP + 3 antibiotiques (amoxicilline, clarithromycine, métronidazole), ou IPP + bismuth + 2 antibiotiques (tétracycline, métronidazole) | Tuer la bactérie | Ulcère lié à *H. pylori* | 14 jours (ou 10 jours avec le bismuth) ; on vérifie ensuite que la bactérie a disparu |
 
 > [!attention] Le paracétamol et le foie
 > Le paracétamol est un antalgique sûr **aux doses recommandées** (en général jusqu'à 3 à 4 g par jour chez l'adulte, moins en cas de petit poids, d'alcoolisme ou de maladie du foie). Au-delà, il est **toxique pour le foie** : un surdosage peut provoquer une hépatite grave, parfois mortelle. Attention aux associations : de nombreux médicaments en contiennent.

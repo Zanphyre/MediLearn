@@ -10,7 +10,7 @@ Le cerveau ne représente qu'environ 2 % du poids du corps mais consomme environ
 |---|---|---|
 | Mécanisme | Une artère cérébrale est **bouchée** | Une artère cérébrale **se rompt** : le sang s'épanche dans le cerveau |
 | Causes principales | **Athérosclérose** (des carotides notamment), **embolie** d'un caillot venu du cœur (fibrillation atriale), maladie des petites artères (HTA, diabète) | **Hypertension artérielle**, anticoagulants, malformation vasculaire |
-| Traitement urgent | Déboucher l'artère : **thrombolyse** (médicament qui dissout le caillot) et/ou **thrombectomie** (on retire le caillot par un cathéter) | Contrôler la pression, corriger un traitement anticoagulant, parfois chirurgie |
+| Traitement urgent | Déboucher l'artère : **thrombolyse** (médicament qui dissout le caillot, en général dans les 4 h 30) et/ou **thrombectomie** (on retire le caillot par un cathéter) | Contrôler la pression, corriger un traitement anticoagulant, parfois chirurgie |
 
 Les deux donnent les mêmes signes brutaux : seul le **scanner ou l'IRM** les distingue. C'est indispensable avant de donner un thrombolytique, qui serait catastrophique en cas d'hémorragie.
 
@@ -51,7 +51,7 @@ C'est la première cause de **démence** (déclin intellectuel qui retentit sur 
 - des **plaques amyloïdes**, dépôts de protéine bêta-amyloïde **entre** les neurones ;
 - des **dégénérescences neurofibrillaires**, amas de protéine **tau** anormale **dans** les neurones.
 
-Les neurones meurent, d'abord dans l'**hippocampe** (lobe temporal), essentiel à la mémoire récente : les premiers signes sont des **oublis des faits récents**. Puis l'atteinte s'étend (langage, orientation, gestes). La perte des neurones à **acétylcholine** a conduit à développer des inhibiteurs de l'enzyme qui la dégrade (donépézil…), d'efficacité modeste (ils ne sont plus remboursés en France depuis 2018). Des anticorps dirigés contre l'amyloïde sont à l'étude ou disponibles dans certains pays, avec un bénéfice limité et des effets indésirables.
+Les neurones meurent, d'abord dans l'**hippocampe** (lobe temporal), essentiel à la mémoire récente : les premiers signes sont des **oublis des faits récents**. Puis l'atteinte s'étend (langage, orientation, gestes). La perte des neurones à **acétylcholine** a conduit à développer des inhibiteurs de l'enzyme qui la dégrade (donépézil…), d'efficacité modeste (ils ne sont plus remboursés en France depuis 2018). Des anticorps dirigés contre l'amyloïde (lécanémab, donanémab) ralentissent légèrement le déclin au stade précoce, au prix d'un risque d'œdèmes et de petits saignements du cerveau. En France, la HAS a jugé en 2025 le bénéfice du lécanémab insuffisant pour qu'il soit remboursé.
 
 ## La sclérose en plaques
 

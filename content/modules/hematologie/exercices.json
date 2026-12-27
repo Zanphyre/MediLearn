@@ -1,0 +1,44 @@
+{
+  "flashcards": [
+    { "id": "f1", "q": "Quel signe donne chaque manque : globules rouges, neutrophiles, plaquettes ?", "a": "Globules rouges : **fatigue, essoufflement**. Neutrophiles : **infections**. Plaquettes : **saignements**." },
+    { "id": "f2", "q": "Qu'est-ce qu'une **pancytopénie** ?", "a": "La baisse des **trois lignées** du sang. Elle fait rechercher une maladie de la **moelle osseuse**." },
+    { "id": "f3", "q": "Durée de vie d'un **globule rouge** ? D'une **plaquette** ?", "a": "**120 jours** ; **7 à 10 jours**." },
+    { "id": "f4", "q": "De quoi a-t-on besoin pour fabriquer des globules rouges ?", "a": "**Fer**, **vitamine B12**, **folates** et **EPO**." },
+    { "id": "f5", "q": "Où sont détruits les vieux globules rouges ? Que devient l'hème ?", "a": "Surtout dans la **rate**. Le fer est recyclé, le reste devient la **bilirubine**." },
+    { "id": "f6", "q": "Seuils d'**anémie** chez l'adulte ?", "a": "Hémoglobine **< 13 g/dL** (homme), **< 12** (femme), **< 11** (femme enceinte ; un peu moins au 2e trimestre)." },
+    { "id": "f7", "q": "Que mesure le **VGM** ? Normale ?", "a": "La **taille** des globules rouges : **80 à 100 fL**." },
+    { "id": "f8", "q": "À quoi servent les **réticulocytes** ?", "a": "À savoir si la **moelle réagit** : élevés = hémorragie ou hémolyse ; bas = production insuffisante." },
+    { "id": "f9", "q": "Que vaut 1 **G/L** ?", "a": "1 000/mm³. Exemple : 150 G/L de plaquettes = 150 000/mm³." },
+    { "id": "f10", "q": "Quels globules rouges peut recevoir une personne du groupe **O** ?", "a": "Uniquement du **O**, car elle a des anti-A et des anti-B." },
+    { "id": "f11", "q": "Pourquoi le groupe **AB** est-il « receveur universel » de globules rouges ?", "a": "Il n'a **ni anti-A ni anti-B** dans son plasma." },
+    { "id": "f12", "q": "Qu'est-ce que le **contrôle ultime** ?", "a": "La vérification de la compatibilité **au lit du patient**, juste avant chaque poche transfusée." },
+    { "id": "f13", "q": "Pourquoi injecter des **anti-D** à une mère Rh− ?", "a": "Pour l'empêcher de s'immuniser contre un enfant Rh+, ce qui menacerait la grossesse suivante." },
+    { "id": "f14", "q": "Saignement de la **peau et des muqueuses** : quelle étape est en cause ? Saignement **articulaire** ?", "a": "Peau et muqueuses : **hémostase primaire** (plaquettes, Willebrand). Articulations : **coagulation** (hémophilie)." },
+    { "id": "f15", "q": "Quel examen surveille un traitement par **AVK** ?", "a": "L'**INR**, calculé à partir du TP." },
+    { "id": "f16", "q": "Pourquoi poursuivre le **fer** plusieurs mois après correction de l'anémie ?", "a": "Pour reconstituer les **réserves** (ferritine)." },
+    { "id": "f17", "q": "🧠 Mnémo : où sont absorbés fer, folates et B12 ?", "a": "**Duodénum-Fer, Jéjunum-Folates, Iléon-B12** : « Du Fer, J'ai Faim, Il est Bientôt 12 h »." }
+  ],
+  "qcm": [
+    { "id": "q1", "q": "Une personne du groupe **A négatif** peut recevoir des globules rouges :", "options": ["AB négatif", "A négatif", "O négatif", "B négatif"], "answer": [1, 2], "explication": "Elle possède des anti-B : pas de B ni d'AB. Le O n'a ni A ni B." },
+    { "id": "q2", "q": "Quelques jours après une chimiothérapie, quelle lignée baisse en premier ?", "options": ["Les globules rouges", "Les neutrophiles", "Les cellules de la peau du dos", "Toutes exactement en même temps"], "answer": [1], "explication": "Leur durée de vie est la plus courte. Les globules rouges vivent 120 jours : l'anémie est plus tardive." },
+    { "id": "q3", "q": "Un patient a une anémie avec des réticulocytes **élevés**. Quelles causes sont compatibles ?", "options": ["Une hémorragie récente", "Une hémolyse", "Une carence en fer non traitée", "Une insuffisance rénale chronique"], "answer": [0, 1], "explication": "La moelle répond : le problème est la perte ou la destruction, pas la production." },
+    { "id": "q4", "q": "Concernant la vitamine **B12** :", "options": ["On la trouve dans les légumes verts", "Son absorption nécessite le facteur intrinsèque de l'estomac", "Elle est absorbée dans l'iléon", "Sa carence peut abîmer les nerfs", "Sa carence donne des globules rouges petits"], "answer": [1, 2, 3], "explication": "Sa carence donne de **gros** globules rouges. Les légumes verts apportent des folates." },
+    { "id": "q5", "q": "Un garçon de 4 ans a des saignements répétés dans le **genou** après des chocs minimes. Ses plaquettes sont normales. On évoque :", "options": ["Une thrombopénie", "Une hémophilie", "Un TCA allongé", "Une leucémie aiguë en premier lieu"], "answer": [1, 2], "explication": "Saignement articulaire, garçon, plaquettes normales : déficit en facteur VIII ou IX." },
+    { "id": "q6", "q": "Quels traitements demandent une surveillance par l'**INR** ?", "options": ["Apixaban", "Warfarine", "Fluindione", "Énoxaparine"], "answer": [1, 2], "explication": "L'INR ne concerne que les AVK." }
+  ],
+  "cas": [
+    {
+      "id": "c1",
+      "niveau": 1,
+      "titre": "Lire sa première NFS",
+      "contexte": "Tu reçois ta prise de sang : hémoglobine **14,2 g/dL**, VGM **88 fL**, leucocytes **11,8 G/L** dont neutrophiles **8,9 G/L**, plaquettes **240 G/L**. Tu as une angine depuis deux jours.",
+      "etapes": [
+        { "q": "Y a-t-il une anémie ?", "options": ["Oui", "Non"], "answer": [1], "explication": "L'hémoglobine est au-dessus de 13 g/dL (et de 12) : pas d'anémie, quel que soit le sexe." },
+        { "q": "Que signifie un VGM à 88 fL ?", "options": ["Les globules rouges sont trop petits", "Leur taille est normale", "Il y en a trop"], "answer": [1], "explication": "La normale va de 80 à 100 fL." },
+        { "q": "Comment expliquer l'augmentation des neutrophiles ?", "options": ["Une leucémie très probable", "Une réponse à l'infection", "Un manque de fer"], "answer": [1], "explication": "La moelle libère des neutrophiles lors d'une infection ou d'une inflammation. On interprète toujours une valeur avec le **contexte**." },
+        { "q": "Que faire de ce résultat ?", "options": ["Consulter un hématologue en urgence", "Traiter l'angine, et recontrôler seulement si le médecin le juge utile", "Prendre du fer"], "answer": [1], "explication": "Une valeur légèrement hors norme, expliquée et passagère, n'est pas une maladie." }
+      ],
+      "conclusion": "On lit une NFS lignée par lignée : hémoglobine et VGM, leucocytes et leur détail, plaquettes. Puis on confronte au patient."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "flashcards": [
+    { "id": "p1", "q": "Effet indésirable de **type A** vs **type B** ?", "a": "**A** : prévisible, lié à la dose, fréquent. **B** : imprévisible (allergie, génétique), rare, impose l'**arrêt**." },
+    { "id": "p2", "q": "Signes de gravité d'une éruption due à un médicament ?", "a": "**Fièvre**, visage gonflé, atteinte des **muqueuses**, peau **douloureuse**, bulles ou décollement." },
+    { "id": "p3", "q": "Médicaments souvent en cause dans le syndrome de **Stevens-Johnson** ?", "a": "**Allopurinol**, carbamazépine, lamotrigine, **sulfamides** antibactériens." },
+    { "id": "p4", "q": "Qui peut déclarer un effet indésirable en France ?", "a": "**Tout le monde**, patients compris, sur signalement.social-sante.gouv.fr." },
+    { "id": "p5", "q": "Antidote du **paracétamol** ? Dans quel délai ?", "a": "La **N-acétylcystéine**, idéalement **dans les 8 heures**." },
+    { "id": "p6", "q": "Pourquoi un surdosage en paracétamol est-il trompeur ?", "a": "Presque **aucun symptôme** pendant 24 heures, alors que le foie est déjà menacé." },
+    { "id": "p7", "q": "Comment le paracétamol détruit-il le foie ?", "a": "Le **glutathion** s'épuise et un dérivé toxique (**NAPQI**) détruit les cellules." },
+    { "id": "p8", "q": "Antidote des **AVK** ? De l'**héparine** ?", "a": "AVK : **vitamine K** (et concentré de facteurs). Héparine : **protamine**." },
+    { "id": "p9", "q": "Que ciblent les **bêtalactamines** ?", "a": "La **paroi** des bactéries, que nos cellules n'ont pas." },
+    { "id": "p10", "q": "Pourquoi les antibiotiques n'agissent-ils pas sur les virus ?", "a": "Un virus n'a **ni paroi ni ribosome** : aucune des cibles." },
+    { "id": "p11", "q": "Rôle de l'**acide clavulanique** ?", "a": "Bloquer les **bêtalactamases** pour protéger l'amoxicilline." },
+    { "id": "p12", "q": "Les 4 mécanismes de **résistance** ?", "a": "**Détruire** l'antibiotique, **modifier** la cible, **fermer** la porte, le **rejeter** par une pompe." },
+    { "id": "p13", "q": "Une durée d'antibiotique plus longue évite-t-elle les résistances ?", "a": "**Non** : elle en sélectionne davantage. On suit la durée prescrite." },
+    { "id": "p14", "q": "Tolérance, dépendance physique, addiction ?", "a": "**Tolérance** : il faut plus de dose. **Dépendance** : sevrage à l'arrêt. **Addiction** : perte de contrôle malgré les dommages." },
+    { "id": "p15", "q": "Quel médicament associer d'emblée à un opioïde ?", "a": "Un **laxatif** : la constipation ne s'atténue pas avec le temps." },
+    { "id": "p16", "q": "Signes du **syndrome sérotoninergique** ?", "a": "Agitation, **sueurs**, **tremblements**, fièvre, après une association comme **ISRS + tramadol**." },
+    { "id": "p17", "q": "🧠 Mnémo : lire une ordonnance en 5 questions ?", "a": "**PRDIS** : Pour quoi, Rein, Doublons, Interactions, Symptôme récent." }
+  ],
+  "qcm": [
+    { "id": "pq1", "q": "Quels effets indésirables sont de **type A** (prévisibles) ?", "options": ["Une hypoglycémie sous insuline", "Une anaphylaxie à l'amoxicilline", "Une constipation sous morphine", "Un saignement sous anticoagulant", "Un syndrome de Stevens-Johnson"], "answer": [0, 2, 3], "explication": "Le type A prolonge l'action normale du médicament." },
+    { "id": "pq2", "q": "Une personne a pris beaucoup trop de paracétamol par erreur il y a 3 heures. Elle se sent bien. Que faire ?", "options": ["Attendre l'apparition de signes", "Appeler le 15 ou un centre antipoison tout de suite", "La faire vomir", "L'antidote est d'autant plus efficace qu'il est donné tôt"], "answer": [1, 3], "explication": "Le dosage sanguin est interprétable à partir de la 4e heure, et l'antidote protège au mieux avant la 8e." },
+    { "id": "pq3", "q": "Dix jours après avoir commencé l'**allopurinol**, un patient a de la fièvre, des plaies dans la bouche et une peau douloureuse. Quelles propositions sont justes ?", "options": ["Arrêter l'allopurinol immédiatement", "Se rendre aux urgences", "Diminuer la dose de moitié", "Reprendre le médicament après guérison"], "answer": [0, 1], "explication": "Les muqueuses atteintes et la douleur signent une toxidermie grave. Le médicament est interdit à vie." },
+    { "id": "pq4", "q": "Pourquoi préférer l'amoxicilline **seule** à l'association avec l'acide clavulanique quand c'est possible ?", "options": ["Son spectre plus étroit sélectionne moins de résistances", "Elle donne moins de diarrhées", "Elle agit aussi sur les virus", "Elle ne provoque jamais d'allergie"], "answer": [0, 1], "explication": "L'antibiotique idéal est le plus **étroit** qui suffit." },
+    { "id": "pq5", "q": "Un patient sous sertraline (ISRS) reçoit du **tramadol**. Le lendemain : agitation, sueurs, tremblements. On évoque :", "options": ["Un manque de tramadol", "Un syndrome sérotoninergique", "Une interaction par addition d'effets", "Une hypothyroïdie"], "answer": [1, 2], "explication": "Les deux augmentent la sérotonine. On arrête, et on surveille à l'hôpital si les signes sont marqués." }
+  ],
+  "cas": [
+    {
+      "id": "pc1",
+      "niveau": 2,
+      "titre": "Une rage de dents",
+      "contexte": "Samir, 29 ans, a une rage de dents depuis trois jours. Il prend du **Doliprane®**, un médicament contre le **rhume** et un antalgique associant **codéine et paracétamol**. En additionnant, sa pharmacienne découvre qu'il a largement dépassé la dose maximale. Il a juste un peu la nausée.",
+      "etapes": [
+        { "q": "Quelle erreur a-t-il commise ?", "options": ["Il a pris trois molécules sans rapport", "Les trois produits contiennent du paracétamol", "Il aurait dû prendre un antibiotique"], "answer": [1], "explication": "Les doublons cachés sont une cause classique de surdosage **involontaire**. On lit toujours la DCI." },
+        { "q": "Il se sent presque bien. Est-ce rassurant ?", "options": ["Oui, le danger est passé", "Non, l'atteinte du foie peut apparaître après 24 à 72 heures", "Oui, car il est jeune"], "answer": [1], "explication": "La phase silencieuse est le grand piège de cette intoxication." },
+        { "q": "Que doit faire la pharmacienne ?", "options": ["Lui conseiller de boire beaucoup et de se reposer", "L'orienter immédiatement vers les urgences ou le centre antipoison", "Lui vendre des plantes pour le foie"], "answer": [1], "explication": "Il faut un dosage sanguin et un bilan du foie sans délai." },
+        { "contexte": "Aux urgences, les **transaminases** (enzymes du foie) commencent à monter.", "q": "Quel est l'antidote, et comment agit-il ?", "options": ["La naloxone, qui bloque les récepteurs", "La N-acétylcystéine, qui reconstitue le glutathion", "La vitamine K, qui détruit le paracétamol"], "answer": [1], "explication": "Lors de prises répétées sur plusieurs jours, on n'attend pas un dosage « parfait » : on traite au moindre doute." },
+        { "q": "Pourquoi surveiller aussi le **TP** ?", "options": ["Il montre si le foie fabrique encore les facteurs de coagulation", "Pour adapter l'antibiotique", "Pour vérifier le groupe sanguin"], "answer": [0], "explication": "Un TP qui s'effondre annonce une hépatite grave, qui peut nécessiter une greffe." }
+      ],
+      "conclusion": "Toujours additionner le paracétamol **caché**. Silence n'est pas sécurité : l'antidote doit précéder les symptômes."
+    },
+    {
+      "id": "pc2",
+      "niveau": 3,
+      "titre": "Dix médicaments et une chute",
+      "contexte": "Mme O., 84 ans, 47 kg, est tombée cette nuit. Son ordonnance : bisoprolol, ramipril, **furosémide**, **amlodipine**, apixaban, **bromazépam**, **ibuprofène** (depuis dix jours), oméprazole, escitalopram, paracétamol. Elle est somnolente. Tension debout : **88/50**.",
+      "etapes": [
+        { "q": "Quels médicaments ont pu favoriser la chute ?", "options": ["Le bromazépam (somnolence)", "Les antihypertenseurs associés (tension basse debout)", "L'oméprazole avant tout", "Le furosémide (déshydratation)"], "answer": [0, 1, 3], "explication": "Une chute est rarement due au hasard : on relit l'ordonnance avant tout." },
+        { "q": "Quelle association menace ses reins ?", "options": ["Paracétamol et oméprazole", "Ibuprofène, ramipril et furosémide", "Bisoprolol et escitalopram"], "answer": [1], "explication": "AINS + IEC + diurétique : la « triple association »." },
+        { "q": "Quelle association menace de la faire saigner ?", "options": ["Apixaban et ibuprofène", "Apixaban et escitalopram, dans une moindre mesure", "Paracétamol et amlodipine"], "answer": [0, 1], "explication": "Un ISRS diminue la sérotonine des plaquettes et ajoute un risque modéré. Une chute sous anticoagulant impose de chercher une **hémorragie du crâne**." },
+        { "contexte": "Scanner cérébral normal. Créatinine à **165 µmol/L** (90 il y a trois mois), sodium **127 mmol/L**, potassium **5,8 mmol/L**.", "q": "Quels médicaments peuvent expliquer le sodium bas ?", "options": ["L'escitalopram", "Le furosémide", "Le paracétamol", "L'amlodipine"], "answer": [0, 1], "explication": "Les ISRS favorisent une sécrétion inappropriée d'ADH, surtout chez la femme âgée." },
+        { "q": "L'amlodipine lui faisait gonfler les chevilles : on avait alors ajouté le furosémide. Comment s'appelle cet enchaînement ?", "options": ["Une tolérance", "Une cascade médicamenteuse", "Une induction enzymatique"], "answer": [1], "explication": "Il aurait fallu changer d'antihypertenseur plutôt que d'ajouter un diurétique." },
+        { "q": "Quelles décisions sont raisonnables ?", "options": ["Arrêter l'ibuprofène", "Suspendre ramipril et furosémide le temps que le rein récupère", "Diminuer progressivement le bromazépam", "Arrêter le bromazépam et le bisoprolol d'un coup", "Vérifier si la dose d'apixaban reste adaptée"], "answer": [0, 1, 2, 4], "explication": "Arrêter brutalement une benzodiazépine expose au sevrage, un bêtabloquant à un rebond. La dose d'apixaban dépend de l'âge, du poids et de la créatinine." }
+      ],
+      "conclusion": "Chez la personne âgée, une chute se lit d'abord sur l'**ordonnance**. On cherche ce que l'on peut **enlever** avant d'ajouter."
+    }
+  ]
+}

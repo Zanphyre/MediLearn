@@ -24,28 +24,60 @@
     { "id": "f22", "q": "Signes d'alerte d'un **AVC** ?", "a": "Brutalement : **bouche déformée**, **faiblesse d'un bras**, **trouble de la parole**. Appeler le **15**." },
     { "id": "f23", "q": "Principaux risques des **opioïdes** ? Antidote ?", "a": "Constipation, somnolence, **dépression respiratoire**, dépendance. Antidote : **naloxone**." },
     { "id": "f24", "q": "Pourquoi le **valproate** est-il particulièrement surveillé ?", "a": "Il est **dangereux pendant la grossesse** (malformations, troubles du développement de l'enfant)." },
-    { "id": "f25", "q": "Comment fonctionne le **réflexe rotulien** ?", "a": "Étirement du muscle → message à la **moelle** → ordre direct de contraction, **sans passer par le cerveau**." }
+    { "id": "f25", "q": "Comment fonctionne le **réflexe rotulien** ?", "a": "Étirement du muscle → message à la **moelle** → ordre direct de contraction, **sans passer par le cerveau**." },
+    { "id": "m1", "q": "🧠 Mnémo : reconnaître un **AVC** ?", "a": "**VITE** : **V**isage paralysé, **I**mpossible de bouger un bras ou une jambe, **T**rouble de la parole, **E**n urgence, appeler le **15**." },
+    { "id": "m2", "q": "🧠 Mnémo : les 12 **nerfs crâniens**, dans l'ordre ?", "a": "« **O**h **O**scar, **m**a **p**etite **T**hérèse **m**e **f**ait **à** **g**rand-**p**eine **s**ix **g**osses » (anciens noms) : Olfactif, Optique, Oculomoteur, Trochléaire, Trijumeau, Abducens, Facial, Vestibulocochléaire (auditif), Glossopharyngien, Vague (pneumogastrique), Accessoire (spinal), Hypoglosse." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Quels effets sont dus au système **parasympathique** ?", "options": ["Ralentissement du cœur", "Dilatation des bronches", "Stimulation de la digestion", "Contraction de la pupille (myosis)", "Dilatation de la pupille"], "answer": [0, 2, 3], "explication": "La dilatation des bronches et des pupilles est un effet sympathique." },
-    { "id": "q2", "q": "Concernant le potentiel d'action :", "options": ["Il débute quand le seuil est atteint", "La dépolarisation est due à l'entrée de sodium", "La repolarisation est due à la sortie de potassium", "Son amplitude augmente avec l'intensité du stimulus", "Il se propage plus vite sur un axone myélinisé"], "answer": [0, 1, 2, 4], "explication": "C'est une réponse en tout ou rien : l'amplitude est constante, c'est la fréquence qui code l'intensité." },
-    { "id": "q3", "q": "Un patient présente brutalement une paralysie du bras et de la jambe **droits** et ne trouve plus ses mots. Quelles propositions sont justes ?", "options": ["Il faut évoquer un AVC", "La lésion est probablement dans l'hémisphère gauche", "Il faut appeler le 15 immédiatement", "Il peut attendre le lendemain pour consulter"], "answer": [0, 1, 2], "explication": "Paralysie droite = hémisphère gauche, où se trouvent aussi le plus souvent les aires du langage. Le traitement (déboucher l'artère) doit se faire en quelques heures." },
-    { "id": "q4", "q": "Associe : quel médicament renforce l'effet du GABA ?", "options": ["Sertraline", "Diazépam", "Lévodopa", "Morphine"], "answer": [1], "explication": "Le diazépam est une benzodiazépine. Sertraline = ISRS, lévodopa = précurseur de dopamine, morphine = opioïde." },
-    { "id": "q5", "q": "Quelles associations augmentent le risque de dépression respiratoire ?", "options": ["Morphine + alcool", "Benzodiazépine + opioïde", "Paracétamol + eau", "Somnifère + alcool"], "answer": [0, 1, 3], "explication": "Tous ces produits dépriment le système nerveux central : leurs effets s'additionnent." },
-    { "id": "q6", "q": "Quel lobe du cerveau traite principalement la **vision** ?", "options": ["Frontal", "Pariétal", "Temporal", "Occipital"], "answer": [3], "explication": "Le lobe occipital, à l'arrière du crâne." },
-    { "id": "q7", "q": "Un patient commence un antidépresseur ISRS. Que lui dire ?", "options": ["L'effet sur l'humeur n'apparaît qu'après 2 à 4 semaines", "Des nausées peuvent survenir au début", "Il peut l'arrêter brutalement dès qu'il va mieux", "Il ne faut pas se décourager si rien ne change la première semaine"], "answer": [0, 1, 3], "explication": "L'arrêt doit être progressif et décidé avec le médecin." }
+    { "id": "q1", "q": "Quels effets sont dus au système **parasympathique** ?", "options": ["Dilatation de la pupille", "Dilatation des bronches", "Ralentissement du cœur", "Contraction de la pupille (myosis)", "Stimulation de la digestion"], "answer": [2, 3, 4], "explication": "La dilatation des bronches et des pupilles est un effet sympathique." },
+    { "id": "q2", "q": "Concernant le potentiel d'action :", "options": ["Il débute quand le seuil est atteint", "Son amplitude augmente avec l'intensité du stimulus", "Il se propage plus vite sur un axone myélinisé", "La repolarisation est due à la sortie de potassium", "La dépolarisation est due à l'entrée de sodium"], "answer": [0, 2, 3, 4], "explication": "C'est une réponse en tout ou rien : l'amplitude est constante, c'est la fréquence qui code l'intensité." },
+    { "id": "q3", "q": "Un patient présente brutalement une paralysie du bras et de la jambe **droits** et ne trouve plus ses mots. Quelles propositions sont justes ?", "options": ["Il peut attendre le lendemain pour consulter", "Il faut appeler le 15 immédiatement", "Il faut évoquer un AVC", "La lésion est probablement dans l'hémisphère gauche"], "answer": [1, 2, 3], "explication": "Paralysie droite = hémisphère gauche, où se trouvent aussi le plus souvent les aires du langage. Le traitement (déboucher l'artère) doit se faire en quelques heures." },
+    { "id": "q4", "q": "Associe : quel médicament renforce l'effet du GABA ?", "options": ["Diazépam", "Sertraline", "Morphine", "Lévodopa"], "answer": [0], "explication": "Le diazépam est une benzodiazépine. Sertraline = ISRS, lévodopa = précurseur de dopamine, morphine = opioïde." },
+    { "id": "q5", "q": "Quelles associations augmentent le risque de dépression respiratoire ?", "options": ["Somnifère + alcool", "Paracétamol + eau", "Morphine + alcool", "Benzodiazépine + opioïde"], "answer": [0, 2, 3], "explication": "Tous ces produits dépriment le système nerveux central : leurs effets s'additionnent." },
+    { "id": "q6", "q": "Quel lobe du cerveau traite principalement la **vision** ?", "options": ["Pariétal", "Temporal", "Frontal", "Occipital"], "answer": [3], "explication": "Le lobe occipital, à l'arrière du crâne." },
+    { "id": "q7", "q": "Un patient commence un antidépresseur ISRS. Que lui dire ?", "options": ["Il ne faut pas se décourager si rien ne change la première semaine", "L'effet sur l'humeur n'apparaît qu'après 2 à 4 semaines", "Il peut l'arrêter brutalement dès qu'il va mieux", "Des nausées peuvent survenir au début"], "answer": [0, 1, 3], "explication": "L'arrêt doit être progressif et décidé avec le médecin." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Une main qui tremble au repos",
       "contexte": "M. R., 67 ans, consulte car sa **main droite tremble quand elle est au repos** (le tremblement disparaît quand il attrape un objet). Sa femme trouve qu'il est devenu **lent**, qu'il marche à petits pas, et son écriture rapetisse.",
       "etapes": [
-        { "q": "Quelle maladie évoquer ?", "options": ["La maladie de Parkinson", "La maladie d'Alzheimer", "La sclérose en plaques", "Une méningite"], "answer": [0], "explication": "Tremblement de repos + lenteur (akinésie) + raideur : triade de la maladie de Parkinson." },
-        { "q": "Quel est le mécanisme de la maladie ?", "options": ["Perte des neurones produisant la dopamine", "Excès de dopamine", "Destruction de la myéline", "Infection des méninges"], "answer": [0], "explication": "Les neurones dopaminergiques d'une petite région du tronc cérébral (la substance noire) dégénèrent." },
-        { "q": "Quel médicament est logique ?", "options": ["La lévodopa (précurseur de la dopamine)", "Un antipsychotique qui bloque la dopamine", "Une benzodiazépine", "Un antibiotique"], "answer": [0], "explication": "La L-dopa est transformée en dopamine dans le cerveau. Les antipsychotiques, qui bloquent la dopamine, aggraveraient les symptômes : ils peuvent même provoquer un « syndrome parkinsonien »." }
+        { "q": "Quelle maladie évoquer ?", "options": ["La sclérose en plaques", "La maladie d'Alzheimer", "Une méningite", "La maladie de Parkinson"], "answer": [3], "explication": "Tremblement de repos + lenteur (akinésie) + raideur : triade de la maladie de Parkinson." },
+        { "q": "Quel est le mécanisme de la maladie ?", "options": ["Destruction de la myéline", "Excès de dopamine", "Infection des méninges", "Perte des neurones produisant la dopamine"], "answer": [3], "explication": "Les neurones dopaminergiques d'une petite région du tronc cérébral (la substance noire) dégénèrent." },
+        { "q": "Quel médicament est logique ?", "options": ["Un antipsychotique qui bloque la dopamine", "Une benzodiazépine", "La lévodopa (précurseur de la dopamine)", "Un antibiotique"], "answer": [2], "explication": "La L-dopa est transformée en dopamine dans le cerveau. Les antipsychotiques, qui bloquent la dopamine, aggraveraient les symptômes : ils peuvent même provoquer un « syndrome parkinsonien »." }
       ],
       "conclusion": "Parkinson = déficit en dopamine → tremblement de repos, lenteur, raideur. Traitement : apporter de la dopamine (lévodopa) ou des molécules qui l'imitent."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "Le pire mal de tête de sa vie",
+      "contexte": "Nadia, 46 ans, fumeuse, ressent en portant un carton un mal de tête **explosif**, maximal en quelques secondes. Elle vomit. La lumière la gêne.",
+      "etapes": [
+        { "q": "Quel est le détail le plus inquiétant ?", "options": ["Les vomissements", "Le début brutal, en « coup de tonnerre »", "La gêne à la lumière"], "answer": [1], "explication": "Une migraine monte progressivement. Un maximum atteint en moins d'une minute est une urgence." },
+        { "q": "Quel diagnostic redouter ?", "options": ["Une migraine", "Une hémorragie méningée", "Une sinusite"], "answer": [1], "explication": "Le plus souvent, un **anévrisme** d'une artère du cerveau s'est rompu dans l'espace qui entoure le cerveau." },
+        { "q": "Quel examen en premier ?", "options": ["Une ponction lombaire", "Un scanner cérébral, sans attendre", "Un fond d'œil la semaine suivante"], "answer": [1], "explication": "Il est presque toujours positif dans les 6 premières heures. S'il est normal et que le doute persiste, on fait la ponction lombaire." },
+        { "contexte": "Le scanner confirme. Un **anévrisme** de 6 mm est visible.", "q": "Quel est le risque immédiat ?", "options": ["Un nouveau saignement", "Une hypothyroïdie", "Une épilepsie bénigne sans conséquence"], "answer": [0], "explication": "On ferme l'anévrisme en urgence, le plus souvent par l'intérieur de l'artère (**embolisation**)." },
+        { "q": "Quels facteurs corriger ensuite ?", "options": ["Le tabac", "L'hypertension", "Le café du matin uniquement"], "answer": [0, 1], "explication": "Ce sont les deux facteurs modifiables majeurs." }
+      ],
+      "conclusion": "Mal de tête **brutal, maximal d'emblée, inhabituel** : appeler le 15."
+    },
+    {
+      "id": "c3",
+      "niveau": 3,
+      "titre": "Fièvre, nuque raide et lumière",
+      "contexte": "Hugo, 19 ans, en résidence universitaire, a depuis ce matin **39,8 °C**, un violent mal de tête, des vomissements. Il garde les volets fermés. Sa **nuque est raide**.",
+      "etapes": [
+        { "q": "Quel syndrome reconnaît-on ?", "options": ["Un syndrome grippal simple", "Un syndrome méningé fébrile", "Un syndrome parkinsonien"], "answer": [1], "explication": "Mal de tête, vomissements, gêne à la lumière et raideur de nuque : les méninges sont irritées." },
+        { "q": "Avant tout, que cherche-t-on sur toute la peau ?", "options": ["Un eczéma", "Un purpura", "Des grains de beauté"], "answer": [1], "explication": "Un purpura fébrile impose un antibiotique **immédiat**, avant même le transport." },
+        { "contexte": "Pas de purpura. Il est conscient, sans paralysie ni convulsion.", "q": "Quel examen fait le diagnostic ?", "options": ["Une ponction lombaire", "Un électroencéphalogramme", "Une radiographie du crâne"], "answer": [0], "explication": "Un scanner préalable n'est nécessaire que devant certains signes (déficit, trouble de conscience, convulsions)." },
+        { "contexte": "Liquide **trouble**, nombreux **neutrophiles**, glucose **effondré**, protéines élevées.", "q": "Comment l'interpréter ?", "options": ["Une méningite virale", "Une méningite bactérienne", "Un liquide normal"], "answer": [1], "explication": "Les bactéries attirent les neutrophiles et consomment le glucose. Une méningite virale donne un liquide clair, des lymphocytes et un glucose normal." },
+        { "q": "Quel traitement ?", "options": ["Une céphalosporine de 3e génération en intraveineux, tout de suite", "De la dexaméthasone, avant ou avec l'antibiotique", "De l'amoxicilline en comprimés à domicile", "Un antiviral seul"], "answer": [0, 1], "explication": "Le corticoïde limite l'inflammation, donc les séquelles comme la surdité." },
+        { "contexte": "La bactérie est un **méningocoque**.", "q": "Que faire pour son entourage ?", "options": ["Un antibiotique préventif aux contacts proches", "Une vaccination des contacts selon le type de méningocoque", "Rien, il n'est pas contagieux", "Fermer l'université un mois"], "answer": [0, 1], "explication": "La maladie est à déclaration obligatoire : l'agence régionale de santé organise la prévention." }
+      ],
+      "conclusion": "Fièvre + nuque raide = méningite jusqu'à preuve du contraire. **Purpura d'abord**, puis ponction lombaire et antibiotique sans délai."
     }
   ]
 }

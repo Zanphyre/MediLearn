@@ -21,29 +21,45 @@
     { "id": "f19", "q": "Que signifie **étiologie** ?", "a": "La **cause** d'une maladie." },
     { "id": "f20", "q": "Que signifient **leuco-** et **érythro-** ?", "a": "**Leuco-** = blanc (leucocyte = globule blanc) ; **érythro-** = rouge (érythrocyte = globule rouge)." },
     { "id": "f21", "q": "Que signifie **-urie** ? Donne deux exemples.", "a": "**Dans les urines** / relatif aux urines. Ex. : hématurie (sang dans les urines), polyurie (urines abondantes), anurie (absence d'urine)." },
-    { "id": "f22", "q": "**Controlatéral** signifie… ?", "a": "**Du côté opposé**. (Contraire : homolatéral ou ipsilatéral.)" }
+    { "id": "f22", "q": "**Controlatéral** signifie… ?", "a": "**Du côté opposé**. (Contraire : homolatéral ou ipsilatéral.)" },
+    { "id": "m1", "q": "🧠 Mnémo : **sagittal**, **frontal**, **transversal** ?", "a": "**Sagittal** : la flèche (*sagitta*) de l'archer traverse d'avant en arrière et sépare droite et gauche. **Frontal** : parallèle au **front**. **Transversal** : à **travers** le tronc, à l'horizontale." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Une **hypokaliémie** désigne :", "options": ["Un excès de potassium dans le sang", "Un manque de potassium dans le sang", "Un manque de potassium dans les urines", "Un manque de sodium dans le sang", "Une inflammation du rein"], "answer": [1], "explication": "hypo- = en dessous, kali- = potassium (du latin *kalium*), -émie = dans le sang." },
-    { "id": "q2", "q": "Parmi ces termes, lesquels désignent une **inflammation** ?", "options": ["Hépatite", "Arthrose", "Bronchite", "Lipome", "Colite"], "answer": [0, 2, 4], "explication": "Le suffixe **-ite** désigne une inflammation. L'arthrose (-ose) est une usure ; le lipome (-ome) est une tumeur bénigne de graisse." },
-    { "id": "q3", "q": "En position anatomique, la **main** est, par rapport au **coude** :", "options": ["Proximale", "Distale", "Médiale", "Crâniale", "Postérieure"], "answer": [1], "explication": "La main est plus éloignée de la racine du membre supérieur (l'épaule) : elle est distale." },
-    { "id": "q4", "q": "Le plan qui sépare le corps en une moitié droite et une moitié gauche est :", "options": ["Le plan frontal", "Le plan transversal", "Le plan sagittal", "Le plan coronal", "Le plan axial"], "answer": [2], "explication": "Le plan **sagittal** (de *sagitta*, la flèche, qui traverse le corps d'avant en arrière). Frontal et coronal sont synonymes, comme transversal et axial." },
-    { "id": "q5", "q": "Que signifie **bradycardie** ?", "options": ["Cœur trop rapide", "Cœur trop lent", "Douleur cardiaque", "Inflammation du cœur", "Cœur trop gros"], "answer": [1], "explication": "brady- = lent, card- = cœur. Chez l'adulte, on parle en général de bradycardie en dessous de 60 battements/min au repos." },
-    { "id": "q6", "q": "Quels termes désignent un **acte ou un examen** (et non une maladie) ?", "options": ["Coloscopie", "Néphropathie", "Appendicectomie", "Échographie", "Myalgie"], "answer": [0, 2, 3], "explication": "-scopie, -ectomie et -graphie désignent des actes ou examens. -pathie = maladie, -algie = douleur." },
-    { "id": "q7", "q": "Un patient décrit une douleur thoracique. Le médecin mesure une fièvre à 39 °C. Quelles affirmations sont justes ?", "options": ["La douleur est un symptôme", "La fièvre mesurée est un signe clinique", "La douleur est un signe clinique", "La fièvre mesurée est un symptôme", "La cause de la maladie s'appelle l'étiologie"], "answer": [0, 1, 4], "explication": "Le symptôme est rapporté par le patient ; le signe est constaté par le médecin. La cause s'appelle l'étiologie." },
-    { "id": "q8", "q": "**Polyurie** signifie :", "options": ["Absence d'urines", "Urines peu abondantes", "Urines abondantes", "Sang dans les urines", "Douleur en urinant"], "answer": [2], "explication": "poly- = beaucoup. Absence d'urines = anurie ; urines peu abondantes = oligurie ; sang = hématurie." }
+    { "id": "q1", "q": "Une **hypokaliémie** désigne :", "options": ["Un excès de potassium dans le sang", "Un manque de sodium dans le sang", "Un manque de potassium dans le sang", "Un manque de potassium dans les urines", "Une inflammation du rein"], "answer": [2], "explication": "hypo- = en dessous, kali- = potassium (du latin *kalium*), -émie = dans le sang." },
+    { "id": "q2", "q": "Parmi ces termes, lesquels désignent une **inflammation** ?", "options": ["Bronchite", "Colite", "Lipome", "Arthrose", "Hépatite"], "answer": [0, 1, 4], "explication": "Le suffixe **-ite** désigne une inflammation. L'arthrose (-ose) est une usure ; le lipome (-ome) est une tumeur bénigne de graisse." },
+    { "id": "q3", "q": "En position anatomique, la **main** est, par rapport au **coude** :", "options": ["Proximale", "Postérieure", "Crâniale", "Distale", "Médiale"], "answer": [3], "explication": "La main est plus éloignée de la racine du membre supérieur (l'épaule) : elle est distale." },
+    { "id": "q4", "q": "Le plan qui sépare le corps en une moitié droite et une moitié gauche est :", "options": ["Le plan frontal", "Le plan sagittal", "Le plan transversal", "Le plan axial", "Le plan coronal"], "answer": [1], "explication": "Le plan **sagittal** (de *sagitta*, la flèche, qui traverse le corps d'avant en arrière). Frontal et coronal sont synonymes, comme transversal et axial." },
+    { "id": "q5", "q": "Que signifie **bradycardie** ?", "options": ["Inflammation du cœur", "Cœur trop gros", "Douleur cardiaque", "Cœur trop lent", "Cœur trop rapide"], "answer": [3], "explication": "brady- = lent, card- = cœur. Chez l'adulte, on parle en général de bradycardie en dessous de 60 battements/min au repos." },
+    { "id": "q6", "q": "Quels termes désignent un **acte ou un examen** (et non une maladie) ?", "options": ["Néphropathie", "Myalgie", "Appendicectomie", "Échographie", "Coloscopie"], "answer": [2, 3, 4], "explication": "-scopie, -ectomie et -graphie désignent des actes ou examens. -pathie = maladie, -algie = douleur." },
+    { "id": "q7", "q": "Un patient décrit une douleur thoracique. Le médecin mesure une fièvre à 39 °C. Quelles affirmations sont justes ?", "options": ["La fièvre mesurée est un symptôme", "La cause de la maladie s'appelle l'étiologie", "La fièvre mesurée est un signe clinique", "La douleur est un signe clinique", "La douleur est un symptôme"], "answer": [1, 2, 4], "explication": "Le symptôme est rapporté par le patient ; le signe est constaté par le médecin. La cause s'appelle l'étiologie." },
+    { "id": "q8", "q": "**Polyurie** signifie :", "options": ["Absence d'urines", "Urines peu abondantes", "Sang dans les urines", "Douleur en urinant", "Urines abondantes"], "answer": [4], "explication": "poly- = beaucoup. Absence d'urines = anurie ; urines peu abondantes = oligurie ; sang = hématurie." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Décrypter un compte rendu médical",
       "contexte": "Tu lis le compte rendu d'hospitalisation d'un proche : « Patiente de 72 ans, admise pour **dyspnée** et **œdèmes des membres inférieurs**. **Tachycardie** à 115/min. Antécédent d'**hypertension artérielle**. **Hyponatrémie** à 128 mmol/L. »",
       "etapes": [
-        { "q": "Que signifie « dyspnée » ?", "options": ["Une toux", "Une gêne respiratoire", "Une douleur thoracique", "Une absence de respiration"], "answer": [1], "explication": "dys- (difficulté) + -pnée (respiration). L'absence de respiration serait une apnée." },
-        { "q": "La tachycardie à 115/min signifie que :", "options": ["Le cœur bat trop lentement", "Le cœur bat trop vite", "La tension est trop élevée", "Le rythme est normal"], "answer": [1], "explication": "Chez l'adulte au repos, la fréquence cardiaque normale est d'environ 60 à 100/min. Au-delà de 100, on parle de tachycardie." },
-        { "q": "« Hyponatrémie » veut dire :", "options": ["Trop de sodium dans le sang", "Pas assez de sodium dans le sang", "Pas assez de potassium dans le sang", "Pas assez de sodium dans les urines"], "answer": [1], "explication": "hypo- (en dessous) + natr- (sodium, du latin *natrium*) + -émie (dans le sang). La normale est d'environ 135 à 145 mmol/L." }
+        { "q": "Que signifie « dyspnée » ?", "options": ["Une toux", "Une gêne respiratoire", "Une absence de respiration", "Une douleur thoracique"], "answer": [1], "explication": "dys- (difficulté) + -pnée (respiration). L'absence de respiration serait une apnée." },
+        { "q": "La tachycardie à 115/min signifie que :", "options": ["Le rythme est normal", "Le cœur bat trop lentement", "Le cœur bat trop vite", "La tension est trop élevée"], "answer": [2], "explication": "Chez l'adulte au repos, la fréquence cardiaque normale est d'environ 60 à 100/min. Au-delà de 100, on parle de tachycardie." },
+        { "q": "« Hyponatrémie » veut dire :", "options": ["Pas assez de sodium dans le sang", "Pas assez de potassium dans le sang", "Trop de sodium dans le sang", "Pas assez de sodium dans les urines"], "answer": [0], "explication": "hypo- (en dessous) + natr- (sodium, du latin *natrium*) + -émie (dans le sang). La normale est d'environ 135 à 145 mmol/L." }
       ],
       "conclusion": "Découpe toujours un mot inconnu en partant de la fin : suffixe (ce qui se passe), racine (où), préfixe (précision). Ces symptômes (essoufflement, jambes gonflées, cœur rapide) évoquent une **insuffisance cardiaque**, que tu verras dans le module cardiovasculaire."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "L'interne parle trop vite",
+      "contexte": "Aux urgences, tu entends : « Homme de 70 ans, **hémiplégie** droite et **aphasie** brutales. **Hypertendu**, **polyarthralgies** anciennes. TDM : pas d'**hématome**. »",
+      "etapes": [
+        { "q": "« Hémiplégie droite » signifie :", "options": ["Une douleur de la moitié droite du corps", "Une paralysie de la moitié droite du corps", "Une paralysie des deux jambes", "Un saignement à droite"], "answer": [1], "explication": "hémi- (moitié) + -plégie (paralysie). Les deux jambes : paraplégie." },
+        { "q": "« Aphasie » se décompose en a- (absence) et *phasis* (parole). C'est donc :", "options": ["Une perte de la voix due au larynx", "Un trouble du langage d'origine cérébrale", "Une difficulté à avaler"], "answer": [1], "explication": "Avaler difficilement se dit **dysphagie** : une seule lettre change, et le sens aussi." },
+        { "q": "« Polyarthralgies » veut dire :", "options": ["Des douleurs de plusieurs articulations", "Une inflammation prouvée de plusieurs articulations", "Une usure d'une articulation"], "answer": [0], "explication": "poly- (plusieurs) + arthr- + -algie (douleur). Avec inflammation constatée, on dirait **polyarthrite**." },
+        { "q": "La lésion est probablement :", "options": ["Dans la moitié droite du cerveau", "Controlatérale, donc à gauche", "Dans la moelle épinière"], "answer": [1], "explication": "Les voies se croisent, et le langage est le plus souvent à gauche." },
+        { "q": "« Pas d'hématome » au scanner. Que désigne ce mot en -ome ?", "options": ["Une tumeur", "Une collection de sang", "Une infection"], "answer": [1], "explication": "Exception à la règle : ici, -ome ne désigne pas une tumeur." }
+      ],
+      "conclusion": "Cinq mots décodés suffisent à comprendre l'essentiel : un **AVC** probablement ischémique de l'hémisphère gauche."
     }
   ]
 }

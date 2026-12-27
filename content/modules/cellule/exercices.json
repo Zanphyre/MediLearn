@@ -20,29 +20,44 @@
     { "id": "f18", "q": "Qu'est-ce qu'une **NFS** ?", "a": "La **numération formule sanguine** : l'analyse qui compte les globules rouges, blancs, les plaquettes et dose l'hémoglobine." },
     { "id": "f19", "q": "Définition de l'**anémie** ? Cause fréquente ?", "a": "Baisse de l'**hémoglobine** sous la normale. Cause fréquente : **carence en fer**." },
     { "id": "f20", "q": "Taux normal de **plaquettes** (ordre de grandeur) ?", "a": "**150 000 à 400 000 /mm³**." },
-    { "id": "f21", "q": "Le sang est quel type de tissu ?", "a": "Un **tissu conjonctif** (cellules dans une matrice liquide, le plasma)." }
+    { "id": "f21", "q": "Le sang est quel type de tissu ?", "a": "Un **tissu conjonctif** (cellules dans une matrice liquide, le plasma)." },
+    { "id": "m1", "q": "🧠 Mnémo : les phases de la **mitose** ?", "a": "**P**rophase, **M**étaphase, **A**naphase, **T**élophase : « **P**apa **M**ange **À** **T**able »." }
   ],
   "qcm": [
-    { "id": "q1", "q": "Quelles affirmations sur la mitochondrie sont exactes ?", "options": ["Elle produit l'ATP", "Elle utilise l'oxygène", "Elle contient un peu d'ADN", "Elle fabrique les protéines à partir de l'ARN", "Elle rejette du CO₂"], "answer": [0, 1, 2, 4], "explication": "La fabrication des protéines (traduction) est le rôle des ribosomes." },
-    { "id": "q2", "q": "Un globule rouge est placé dans de l'eau pure (sans sel). Que se passe-t-il ?", "options": ["Il se ratatine", "Il gonfle et peut éclater", "Rien", "Il se divise"], "answer": [1], "explication": "L'intérieur du globule est plus concentré que l'eau pure : l'eau entre par osmose, le globule gonfle et éclate (hémolyse)." },
-    { "id": "q3", "q": "Concernant la pompe Na⁺/K⁺-ATPase :", "options": ["Elle consomme de l'ATP", "Elle fait sortir 3 Na⁺", "Elle fait entrer 2 K⁺", "C'est un transport passif", "Elle maintient beaucoup de K⁺ dans la cellule"], "answer": [0, 1, 2, 4], "explication": "Elle fonctionne contre les gradients : c'est un transport **actif**." },
-    { "id": "q4", "q": "Parmi ces tissus, lesquels sont des tissus **conjonctifs** ?", "options": ["L'os", "Le sang", "L'épiderme", "Le cartilage", "Le tissu adipeux (graisse)"], "answer": [0, 1, 3, 4], "explication": "L'épiderme est un épithélium." },
-    { "id": "q5", "q": "La thyroïde, qui libère ses hormones dans le sang, est une glande :", "options": ["Exocrine", "Endocrine", "Sudoripare", "Salivaire"], "answer": [1], "explication": "Endocrine = sécrétion dans le sang." },
-    { "id": "q6", "q": "Quelles cellules transportent l'oxygène ?", "options": ["Les leucocytes", "Les érythrocytes", "Les thrombocytes", "Les lymphocytes"], "answer": [1], "explication": "Les érythrocytes (globules rouges), grâce à l'hémoglobine." },
-    { "id": "q7", "q": "Pourquoi beaucoup de chimiothérapies font-elles perdre les cheveux ?", "options": ["Parce qu'elles bloquent la division cellulaire, y compris des cellules qui se renouvellent vite", "Parce qu'elles détruisent les mitochondries", "Parce qu'elles bloquent la pompe Na⁺/K⁺", "Parce qu'elles agissent uniquement sur la peau"], "answer": [0], "explication": "Les cellules des follicules pileux, du tube digestif et de la moelle osseuse se divisent vite : elles sont touchées comme les cellules cancéreuses." }
+    { "id": "q1", "q": "Quelles affirmations sur la mitochondrie sont exactes ?", "options": ["Elle contient un peu d'ADN", "Elle utilise l'oxygène", "Elle rejette du CO₂", "Elle produit l'ATP", "Elle fabrique les protéines à partir de l'ARN"], "answer": [0, 1, 2, 3], "explication": "La fabrication des protéines (traduction) est le rôle des ribosomes." },
+    { "id": "q2", "q": "Un globule rouge est placé dans de l'eau pure (sans sel). Que se passe-t-il ?", "options": ["Il se ratatine", "Il se divise", "Il gonfle et peut éclater", "Rien"], "answer": [2], "explication": "L'intérieur du globule est plus concentré que l'eau pure : l'eau entre par osmose, le globule gonfle et éclate (hémolyse)." },
+    { "id": "q3", "q": "Concernant la pompe Na⁺/K⁺-ATPase :", "options": ["C'est un transport passif", "Elle fait sortir 3 Na⁺", "Elle maintient beaucoup de K⁺ dans la cellule", "Elle consomme de l'ATP", "Elle fait entrer 2 K⁺"], "answer": [1, 2, 3, 4], "explication": "Elle fonctionne contre les gradients : c'est un transport **actif**." },
+    { "id": "q4", "q": "Parmi ces tissus, lesquels sont des tissus **conjonctifs** ?", "options": ["L'os", "L'épiderme", "Le cartilage", "Le sang", "Le tissu adipeux (graisse)"], "answer": [0, 2, 3, 4], "explication": "L'épiderme est un épithélium." },
+    { "id": "q5", "q": "La thyroïde, qui libère ses hormones dans le sang, est une glande :", "options": ["Endocrine", "Exocrine", "Salivaire", "Sudoripare"], "answer": [0], "explication": "Endocrine = sécrétion dans le sang." },
+    { "id": "q6", "q": "Quelles cellules transportent l'oxygène ?", "options": ["Les thrombocytes", "Les érythrocytes", "Les leucocytes", "Les lymphocytes"], "answer": [1], "explication": "Les érythrocytes (globules rouges), grâce à l'hémoglobine." },
+    { "id": "q7", "q": "Pourquoi beaucoup de chimiothérapies font-elles perdre les cheveux ?", "options": ["Parce qu'elles bloquent la division cellulaire, y compris des cellules qui se renouvellent vite", "Parce qu'elles bloquent la pompe Na⁺/K⁺", "Parce qu'elles agissent uniquement sur la peau", "Parce qu'elles détruisent les mitochondries"], "answer": [0], "explication": "Les cellules des follicules pileux, du tube digestif et de la moelle osseuse se divisent vite : elles sont touchées comme les cellules cancéreuses." }
   ],
   "cas": [
     {
       "id": "c1",
+      "niveau": 1,
       "titre": "Une fatigue qui traîne",
       "contexte": "Une femme de 32 ans consulte pour une **fatigue** depuis 3 mois, un essoufflement en montant les escaliers et une pâleur. Elle a des règles abondantes. Le médecin prescrit une **NFS**.",
       "etapes": [
-        { "q": "Que mesure la NFS ?", "options": ["Les globules rouges", "L'hémoglobine", "Les globules blancs", "Les plaquettes", "Le taux de sucre"], "answer": [0, 1, 2, 3], "explication": "La NFS compte les cellules du sang et dose l'hémoglobine. Le sucre (glycémie) n'en fait pas partie." },
-        { "contexte": "Résultat : **hémoglobine à 9 g/dL** (normale chez la femme ≥ 12), globules blancs et plaquettes normaux.", "q": "Comment s'appelle cette situation ?", "options": ["Une leucopénie", "Une anémie", "Une thrombopénie", "Une polyglobulie"], "answer": [1], "explication": "Une baisse de l'hémoglobine = anémie. Leucopénie = manque de globules blancs ; thrombopénie = manque de plaquettes." },
-        { "q": "Pourquoi cette anémie explique-t-elle l'essoufflement ?", "options": ["Le sang transporte moins d'oxygène vers les muscles", "Les poumons sont abîmés", "Le cœur bat moins vite", "Les plaquettes bouchent les vaisseaux"], "answer": [0], "explication": "Moins d'hémoglobine = moins d'O₂ transporté. Le corps compense en accélérant la respiration et le cœur." },
-        { "q": "Quelle est la cause la plus probable, et le traitement ?", "options": ["Carence en fer due aux règles abondantes, traitée par du fer", "Infection, traitée par antibiotique", "Cancer, traité par chimiothérapie", "Manque de potassium, traité par potassium"], "answer": [0], "explication": "Les pertes de sang répétées épuisent les réserves de fer, nécessaire à la fabrication de l'hémoglobine. On cherche aussi et traite la cause des saignements." }
+        { "q": "Que mesure la NFS ?", "options": ["Les globules rouges", "Les globules blancs", "Les plaquettes", "Le taux de sucre", "L'hémoglobine"], "answer": [0, 1, 2, 4], "explication": "La NFS compte les cellules du sang et dose l'hémoglobine. Le sucre (glycémie) n'en fait pas partie." },
+        { "contexte": "Résultat : **hémoglobine à 9 g/dL** (normale chez la femme ≥ 12), globules blancs et plaquettes normaux.", "q": "Comment s'appelle cette situation ?", "options": ["Une thrombopénie", "Une polyglobulie", "Une anémie", "Une leucopénie"], "answer": [2], "explication": "Une baisse de l'hémoglobine = anémie. Leucopénie = manque de globules blancs ; thrombopénie = manque de plaquettes." },
+        { "q": "Pourquoi cette anémie explique-t-elle l'essoufflement ?", "options": ["Le cœur bat moins vite", "Les poumons sont abîmés", "Les plaquettes bouchent les vaisseaux", "Le sang transporte moins d'oxygène vers les muscles"], "answer": [3], "explication": "Moins d'hémoglobine = moins d'O₂ transporté. Le corps compense en accélérant la respiration et le cœur." },
+        { "q": "Quelle est la cause la plus probable, et le traitement ?", "options": ["Carence en fer due aux règles abondantes, traitée par du fer", "Cancer, traité par chimiothérapie", "Manque de potassium, traité par potassium", "Infection, traitée par antibiotique"], "answer": [0], "explication": "Les pertes de sang répétées épuisent les réserves de fer, nécessaire à la fabrication de l'hémoglobine. On cherche aussi et traite la cause des saignements." }
       ],
       "conclusion": "Anémie = baisse de l'hémoglobine → moins d'O₂ transporté → fatigue, pâleur, essoufflement, tachycardie. La carence en fer (ou « carence martiale ») est la cause la plus fréquente."
+    },
+    {
+      "id": "c2",
+      "niveau": 2,
+      "titre": "La perfusion qui n'était pas la bonne",
+      "contexte": "Pendant un stage, on te montre deux poches : du **NaCl à 0,9 %** et de l'**eau pour préparation injectable**, qui sert uniquement à diluer des médicaments.",
+      "etapes": [
+        { "q": "Pourquoi peut-on perfuser du NaCl à 0,9 % ?", "options": ["Parce qu'il est stérile, cela suffit", "Parce qu'il a la même concentration en particules que le plasma", "Parce qu'il nourrit les cellules"], "answer": [1], "explication": "Il est **isotonique** : l'eau n'entre ni ne sort des globules rouges." },
+        { "q": "Que se passerait-il si l'on perfusait l'eau pure dans une veine ?", "options": ["Les globules rouges se ratatineraient", "L'eau entrerait dans les globules rouges, qui éclateraient", "Rien, l'eau est naturelle"], "answer": [1], "explication": "C'est l'**hémolyse** par osmose." },
+        { "q": "Quel ion serait alors libéré en grande quantité dans le sang ?", "options": ["Le sodium", "Le potassium", "Le calcium"], "answer": [1], "explication": "Le potassium est concentré **dans** les cellules, grâce à la pompe Na⁺/K⁺." },
+        { "q": "Quel organe serait le plus vite menacé par cette montée du potassium ?", "options": ["Le cœur", "L'intestin", "La peau"], "answer": [0], "explication": "Une hyperkaliémie provoque des troubles graves du rythme. Cette même raison interdit d'injecter du potassium pur en direct dans une veine." }
+      ],
+      "conclusion": "Osmose, pompe Na⁺/K⁺ et rythme cardiaque : un seul raisonnement, de la membrane au patient."
     }
   ]
 }
