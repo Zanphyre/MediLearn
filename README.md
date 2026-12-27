@@ -13,6 +13,9 @@ Application web (PWA) pour se construire une culture générale médicale solide
 - **Flashcards en répétition espacée avec FSRS** (l'algorithme récent d'Anki), rétention cible réglable (85/90/95 %), progression SM-2 migrée automatiquement.
 - **Révisions mélangées** : cartes de plusieurs modules entrelacées (jamais deux du même module d'affilée), modules au choix, ou révision bloc par bloc.
 - **16 animations pédagogiques** (cycle cardiaque, ECG, hémostase, ventilation, échanges gazeux, asthme, néphron, potentiel d'action, myéline, synapse, péristaltisme, glycémie, thermorégulation, pharmacocinétique, pompe Na⁺/K⁺, sarcomère) : lecture étape par étape, curseur, vitesse, comparaison normal / maladie / médicament, et deux questions de vérification à la fin. Elles respectent le réglage « réduire les animations » du système.
+- **Anatomie en 3D** : 9 modèles à faire tourner (squelette, cœur, poumons, digestif, urinaire, cerveau, glandes, vaisseaux, muscles), environ 150 structures expliquées, vue à travers les organes et quiz. 1,6 Mo au total, chargés un par un.
+- **Sémiologie** : 20 bruits du cœur et des poumons à écouter avec leur tracé, 3 vrais enregistrements, foyers d'auscultation, 12 signes visibles et 3 quiz.
+- **Carte des concepts** : 61 notions reliées par 124 liens de cause à effet entre les modules, avec un quiz.
 - **Schémas à compléter** (légendes masquées, en liste ou de mémoire) et **flux à remettre dans l'ordre** (circulation, trajet de l'urine, potentiel d'action…).
 - **QCM** au format EDN (plusieurs réponses justes possibles) et **cas cliniques** en dossiers progressifs.
 - **Tableau de bord** : cartes à réviser, série de jours, activité sur 30 jours, progression par module.
@@ -62,7 +65,10 @@ js/srs.js       algorithme de répétition espacée (FSRS-4.5)
 js/markdown.js  rendu Markdown + extensions
 js/content.js   chargement du contenu
 js/anim/        animations : engine.js (lecteur, outils de dessin), registry.js (liste), defs/ (une animation par fichier)
-content/        leçons et exercices
+js/explore/     anatomie 3D (viewer3d.js : moteur WebGL sans bibliothèque), sémiologie (sons.js : synthèse des sons), carte des concepts
+content/        leçons et exercices ; content/explore/ : textes des trois pages ci-dessus
+assets/3d/      modèles 3D (voir LICENCE.md) ; tools/build-3d.mjs et scenes3d.mjs les fabriquent
+assets/sons/    vrais enregistrements de cœur (voir LICENCE.md)
 assets/schemas/ schémas SVG interactifs
 ```
 
@@ -73,3 +79,5 @@ Toute la persistance passe par `js/store.js`, qui utilise un *adapter* (`load()`
 ## Crédits des images
 
 Les images proviennent de Wikimedia Commons (domaine public ou licences Creative Commons) ; l'auteur et la licence sont indiqués sous chaque image. Les schémas interactifs sont propres à MediLearn.
+
+Les modèles 3D (CC BY-SA 4.0, Z-Anatomy et BodyParts3D) et les sons du cœur enregistrés (ODC-By 1.0, CirCor DigiScope) ont leurs propres licences : voir `assets/3d/LICENCE.md` et `assets/sons/LICENCE.md`.

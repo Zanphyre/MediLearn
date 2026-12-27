@@ -24,12 +24,31 @@ const routes = [
   [/^\/flux\/([\w-]+)$/, viewFlux, 'schemas'],
   [/^\/animations$/, viewAnimationList, 'animations'],
   [/^\/animations\/([\w-]+)$/, viewAnimation, 'animations'],
+  // Pages « Explorer » (js/explore), chargées à la demande. Une vue peut renvoyer une fonction de nettoyage.
+  [/^\/anatomie(?:\/([\w-]+))?$/, explorer('anatomie', 'vueScene'), 'anatomie'],
+  [/^\/semiologie(?:\/([\w-]+))?$/, explorer('semiologie', 'vueSigne'), 'semiologie'],
+  [/^\/carte(?:\/([\w-]+))?$/, explorer('carte', 'vueConcept'), 'carte'],
   [/^\/glossaire$/, viewGlossaire, 'glossaire'],
   [/^\/methode$/, viewMethode, 'methode'],
   [/^\/reglages$/, viewReglages, 'reglages'],
 ];
 
+let visite = 0; // évite qu'une page lente à charger remplace la suivante
+function explorer(fichier, detail) {
+  return async (id) => {
+    const n = visite;
+    const page = document.createElement('div');
+    const mod = await import(`./explore/${fichier}.js`);
+    if (n !== visite) return;
+    app.replaceChildren(page);
+    const fin = await (id ? mod[detail](page, id) : mod.vueListe(page));
+    if (typeof fin !== 'function') return;
+    if (n === visite) cleanup = fin; else fin();
+  };
+}
+
 async function router() {
+  visite++;
   if (cleanup) { cleanup(); cleanup = null; }
   const path = location.hash.replace(/^#/, '') || '/';
   document.getElementById('sidebar').classList.remove('open');
@@ -146,6 +165,18 @@ async function viewParcours() {
 }
 
 /* ---------------- Module ---------------- */
+// Raccourcis vers les pages « Explorer » : [adresse, libellé]
+const EXPLORER = {
+  cardio: [['anatomie/coeur', '🧍 Le cœur en 3D'], ['anatomie/vaisseaux', '🧍 Les vaisseaux en 3D'], ['semiologie/coeur-normal', '👂 Écouter le cœur'], ['carte/pression-arterielle', '🕸️ Carte : pression artérielle']],
+  respiratoire: [['anatomie/respiratoire', '🧍 Les poumons en 3D'], ['semiologie/murmure-vesiculaire', '👂 Écouter les poumons'], ['carte/oxygene', '🕸️ Carte : oxygène']],
+  renal: [['anatomie/urinaire', '🧍 L\'appareil urinaire en 3D'], ['semiologie/godet', '👀 Signe du godet'], ['carte/rein', '🕸️ Carte : rein']],
+  nerveux: [['anatomie/cerveau', '🧍 Le cerveau en 3D'], ['semiologie/pupilles', '👀 Les pupilles'], ['carte/stress', '🕸️ Carte : stress']],
+  digestif: [['anatomie/digestif', '🧍 L\'appareil digestif en 3D'], ['semiologie/ictere', '👀 L\'ictère'], ['carte/foie', '🕸️ Carte : foie']],
+  endocrinien: [['anatomie/endocrinien', '🧍 Les glandes en 3D'], ['semiologie/exophtalmie', '👀 L\'exophtalmie'], ['carte/glycemie', '🕸️ Carte : glycémie']],
+  locomoteur: [['anatomie/squelette', '🧍 Le squelette en 3D'], ['anatomie/muscles', '🧍 Les muscles en 3D'], ['carte/calcium', '🕸️ Carte : calcium']],
+  homeostasie: [['carte/ph', '🕸️ Carte : pH du sang']],
+  cellule: [['carte/mitochondrie', '🕸️ Carte : mitochondrie']],
+};
 async function viewModule(id, tab = 'lecon') {
   const mod = await getModule(id);
   const s = moduleStats(mod);
@@ -155,6 +186,7 @@ async function viewModule(id, tab = 'lecon') {
     <h1>${mod.emoji} ${esc(mod.title)}</h1>
     <p class="subtitle">${esc(mod.summary)}</p>
     <div>${mod.cursus.map((c) => `<span class="pill a">${esc(c)}</span>`).join('')}</div>
+    ${EXPLORER[id] ? `<div class="select-row">${EXPLORER[id].map(([h, l]) => `<a class="chip" style="text-decoration:none" href="#/${h}">${l}</a>`).join('')}</div>` : ''}
     <nav class="tabs">${tabs.map(([k, l]) => `<a href="#/module/${id}/${k}" class="${k === tab ? 'active' : ''}">${l}</a>`).join('')}</nav>
     <div id="tab"></div>`;
   const el = document.getElementById('tab');
