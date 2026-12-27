@@ -78,7 +78,7 @@ assets/schemas/ schémas SVG interactifs
 
 ### Synchronisation entre appareils
 
-- Connexion par lien e-mail (Supabase Auth), dans Réglages. Dans l'app installée sur iPhone, copier le lien de l'e-mail et le coller dans l'app.
+- Premier appareil : connexion par lien e-mail (Supabase Auth), dans Réglages. Appareils suivants et app installée : code court affiché par un appareil connecté (fonction Edge `supabase/functions/pair`, valable 10 minutes, une seule fois).
 - L'app écrit d'abord en local (hors ligne compris). `js/sync.js` récupère à l'ouverture et envoie après chaque réponse ; ce qui n'est pas parti repart à la prochaine connexion.
 - Table `progress` : une ligne par élément (`cards/cardio:c1`, `activity/2026-12-27`…), protégée par RLS. Schéma et fonction dans `supabase/migrations/`.
 - `js/sync-merge.js` fusionne les deux appareils : les révisions d'une même carte sont rejouées dans l'ordre (champ `h` de la carte), les compteurs s'additionnent, le meilleur score est gardé. Une nouvelle section de `store.js` est synchronisée sans rien ajouter ; un objet avec `updatedAt` suit la règle « le plus récent gagne ».

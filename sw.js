@@ -1,7 +1,7 @@
 // Service worker : l'app et le contenu restent disponibles hors ligne.
 // Stratégie « réseau d'abord » : on récupère toujours la dernière version du contenu,
 // et on retombe sur le cache sans connexion.
-const CACHE = 'medilearn-v5';
+const CACHE = 'medilearn-v6';
 const CORE = ['./', 'index.html', 'css/style.css', 'css/learn.css', 'js/app.js', 'js/store.js', 'js/sync.js', 'js/sync-config.js', 'js/sync-merge.js', 'js/sync-ui.js', 'js/srs.js', 'js/markdown.js', 'js/content.js', 'js/ui.js',
   'js/learn/journal.js', 'js/learn/recall.js', 'js/learn/review.js', 'js/learn/quiz.js', 'js/learn/why.js', 'js/learn/seance.js', 'js/learn/stats.js',
   'js/anim/engine.js', 'js/anim/registry.js',

@@ -6,7 +6,7 @@ const FRIENDLY = {
   over_email_send_rate_limit: "Trop d'e-mails demandés. Réessaie dans une heure.",
   email_address_not_authorized: "Cette adresse n'est pas autorisée. Utilise celle de ton compte Supabase.",
   email_address_invalid: 'Cette adresse e-mail semble incorrecte.',
-  otp_expired: 'Ce lien a expiré ou a déjà servi. Demande un nouvel e-mail.',
+  code_invalid: "Ce code est incorrect, a expiré ou a déjà servi. Affiche un nouveau code sur l'appareil connecté.",
 };
 const explain = (e) => FRIENDLY[e.id] || (e instanceof TypeError ? 'Pas de connexion internet.' : e.message);
 
@@ -27,43 +27,49 @@ function describe(s) {
 
 /** Remplit la carte des réglages. */
 export function mountSyncCard(el) {
-  let sentTo = null; let signedIn = null;
-  const draw = (s) => {
-    signedIn = s.signedIn;
-    if (s.signedIn) {
-      el.innerHTML = `<h3>Synchronisation entre appareils</h3>
-        <p>Connecté avec <strong>${esc(s.email)}</strong>. Connecte-toi avec la même adresse sur tes autres appareils.</p>
-        <p data-state role="status"></p>
-        <div class="actions"><button class="btn primary" data-now>🔄 Synchroniser maintenant</button><button class="btn" data-out>Se déconnecter</button></div>`;
-      el.querySelector('[data-now]').addEventListener('click', () => sync.sync());
-      el.querySelector('[data-out]').addEventListener('click', () => sync.signOut());
-      return;
-    }
+  let signedIn = null;
+  // Exécute une action en désactivant son bouton, et affiche l'erreur éventuelle.
+  const attempt = async (button, state, run) => {
+    button.disabled = true; state.textContent = '…';
+    try { await run(); } catch (err) { state.textContent = `⚠️ ${explain(err)}`; }
+    button.disabled = false;
+  };
+  const drawSignedIn = (s) => {
     el.innerHTML = `<h3>Synchronisation entre appareils</h3>
-      <p>Retrouve ta progression sur ton Mac et ton téléphone. Pas de mot de passe : tu reçois un lien par e-mail. Ta progression actuelle est conservée et fusionnée.</p>
-      <form class="actions sync-form" data-mail><input type="email" required autocomplete="email" placeholder="ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn primary">Recevoir le lien</button></form>
-      <div data-paste ${sentTo ? '' : 'hidden'}>
-        <p><strong>Sur ordinateur</strong>, clique sur le lien reçu. <strong>Dans l'app installée sur iPhone</strong>, n'ouvre pas le lien : garde le doigt dessus dans l'e-mail, choisis « Copier le lien », puis colle-le ici.</p>
-        <form class="actions sync-form" data-link><input type="text" required autocomplete="off" placeholder="colle le lien ici" aria-label="Lien de connexion"><button class="btn">Me connecter</button></form>
-      </div>
-      <p data-have ${sentTo ? 'hidden' : ''}><button type="button" class="btn">J'ai déjà un lien</button></p>
+      <p>Connecté avec <strong>${esc(s.email)}</strong>.</p>
+      <p data-state role="status"></p>
+      <div class="actions"><button class="btn primary" data-code>📱 Connecter un autre appareil</button><button class="btn" data-now>🔄 Synchroniser</button><button class="btn" data-out>Se déconnecter</button></div>
+      <div data-code-box role="status"></div>`;
+    const box = el.querySelector('[data-code-box]');
+    const button = el.querySelector('[data-code]');
+    button.addEventListener('click', () => attempt(button, box, async () => {
+      const code = await sync.createCode();
+      box.innerHTML = `<p class="sync-code">${esc(code.slice(0, 4))} ${esc(code.slice(4))}</p>
+        <p>Sur l'autre appareil (ou dans l'app installée), ouvre MediLearn, va dans Réglages et tape ce code. Il est valable 10 minutes et ne sert qu'une fois.</p>`;
+    }));
+    el.querySelector('[data-now]').addEventListener('click', () => sync.sync());
+    el.querySelector('[data-out]').addEventListener('click', () => sync.signOut());
+  };
+  const drawSignedOut = () => {
+    el.innerHTML = `<h3>Synchronisation entre appareils</h3>
+      <p>Retrouve ta progression sur ton Mac et ton téléphone. Ta progression actuelle est conservée et fusionnée.</p>
+      <p><strong>Tu as déjà un appareil connecté ?</strong> Dans ses Réglages, choisis « Connecter un autre appareil », puis tape ici le code affiché.</p>
+      <form class="actions sync-form" data-with-code><input type="text" required maxlength="12" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="ABCD 2345" aria-label="Code de connexion"><button class="btn primary">Me connecter</button></form>
+      <p><strong>C'est ton premier appareil ?</strong> Reçois un lien par e-mail. Il connecte le navigateur où il s'ouvre. Si tu utilises l'app installée, affiche ensuite un code dans ce navigateur et tape-le ici.</p>
+      <form class="actions sync-form" data-mail><input type="email" required autocomplete="email" placeholder="ton adresse e-mail" aria-label="Adresse e-mail"><button class="btn">Recevoir le lien</button></form>
       <p data-state role="status"></p>`;
     const state = el.querySelector('[data-state]');
-    const submit = (form, run) => form.addEventListener('submit', async (e) => {
+    const onSubmit = (form, run) => form.addEventListener('submit', (e) => {
       e.preventDefault();
-      const button = form.querySelector('button'); button.disabled = true; state.textContent = '…';
-      try { await run(form.querySelector('input').value.trim()); } catch (err) { state.textContent = `⚠️ ${explain(err)}`; }
-      button.disabled = false;
+      attempt(form.querySelector('button'), state, () => run(form.querySelector('input').value.trim()));
     });
-    const showPaste = () => { el.querySelector('[data-paste]').hidden = false; el.querySelector('[data-have]').hidden = true; };
-    el.querySelector('[data-have]').addEventListener('click', showPaste);
-    submit(el.querySelector('[data-mail]'), async (email) => {
+    onSubmit(el.querySelector('[data-with-code]'), (code) => sync.signInWithCode(code));
+    onSubmit(el.querySelector('[data-mail]'), async (email) => {
       await sync.sendLink(email);
-      sentTo = email; showPaste();
       state.textContent = `📧 E-mail envoyé à ${email}. Pense à regarder dans les indésirables.`;
     });
-    submit(el.querySelector('[data-link]'), (link) => sync.signInWithLink(link));
   };
+  const draw = (s) => { signedIn = s.signedIn; if (signedIn) drawSignedIn(s); else drawSignedOut(); };
   const off = sync.onStatus((s) => {
     if (!el.isConnected && signedIn !== null) { queueMicrotask(() => off()); return; }
     if (s.signedIn !== signedIn) draw(s);

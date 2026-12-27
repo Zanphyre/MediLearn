@@ -59,25 +59,20 @@ export function sendLink(email) {
   return call(`/auth/v1/otp?redirect_to=${encodeURIComponent(back)}`, { email, create_user: true });
 }
 
-/** Extrait le jeton d'un lien de connexion collé, même réécrit par une messagerie. */
-export function parseLink(text) {
-  let t = String(text).trim();
-  for (let i = 0; i < 3; i++) { try { t = decodeURIComponent(t); } catch { break; } }
-  t = t.replace(/&amp;/g, '&');
-  const access = t.match(/access_token=([\w.-]+)/)?.[1]; const refresh = t.match(/refresh_token=([\w.-]+)/)?.[1];
-  if (access && refresh) return { access_token: access, refresh_token: refresh };
-  const token = t.match(/[?&]token(?:_hash)?=([\w-]+)/)?.[1];
-  return token ? { token_hash: token, type: t.match(/[?&]type=(\w+)/)?.[1] || 'email' } : null;
+/**
+ * Code court à taper sur un autre appareil (valable 10 minutes, une seule fois). Indispensable
+ * pour l'app installée : le lien de l'e-mail connecte le navigateur où il s'ouvre, et le stockage
+ * de l'app posée sur l'écran d'accueil ou dans le Dock est séparé de celui du navigateur.
+ */
+export async function createCode() {
+  const token = await (navigator.locks ? navigator.locks.request('medilearn-sync', accessToken) : accessToken());
+  return (await call('/functions/v1/pair', { action: 'create' }, token)).code;
 }
 
-/**
- * Connexion avec le lien collé dans l'app. Indispensable sur iPhone : le lien de l'e-mail
- * s'ouvre dans Safari, dont le stockage est séparé de l'app posée sur l'écran d'accueil.
- */
-export async function signInWithLink(text) {
-  const p = parseLink(text);
-  if (!p) throw new Error('Ce texte ne contient pas de lien de connexion.');
-  saveSession(p.access_token ? p : await call('/auth/v1/verify', p));
+/** Connexion avec le code affiché par un appareil déjà connecté. */
+export async function signInWithCode(code) {
+  const { token_hash } = await call('/functions/v1/pair', { action: 'redeem', code });
+  saveSession(await call('/auth/v1/verify', { type: 'email', token_hash }));
   await sync();
 }
 
@@ -101,6 +96,7 @@ function consumeRedirect() {
 
 async function accessToken() {
   const s = read(SESSION);
+  if (!s) throw new ApiError('Déconnecté', 0, 'signed_out');
   if (s.exp * 1000 > Date.now() + 60000) return s.access;
   try {
     const t = await call('/auth/v1/token?grant_type=refresh_token', { refresh_token: s.refresh });
