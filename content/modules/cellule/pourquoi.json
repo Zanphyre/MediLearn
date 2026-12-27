@@ -1,0 +1,50 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "les-organites", "q": "Pourquoi les cellules du muscle cardiaque contiennent-elles énormément de **mitochondries** ?", "a": "Parce que le cœur se contracte **sans jamais s'arrêter**, ce qui consomme beaucoup d'**ATP**. Or ce sont les mitochondries qui produisent l'essentiel de l'ATP, grâce à l'**oxygène**. C'est aussi pourquoi le cœur supporte si mal d'en être privé.",
+      "points": [
+        { "t": "Le cœur travaille en permanence", "k": ["permanence","arret","sans cesse","tout le temps","continu","jamais"] },
+        { "t": "Il consomme beaucoup d'énergie (ATP)", "k": ["atp","energie"] },
+        { "t": "Les mitochondries produisent l'ATP avec l'oxygène", "k": ["oxygene","o2","respiration cellulaire","centrale"] }
+      ] },
+    { "id": "w2", "section": "la-membrane-plasmique", "q": "Pourquoi la pompe Na⁺/K⁺ doit-elle consommer de l'**ATP**, alors que l'oxygène traverse la membrane gratuitement ?", "a": "L'oxygène **diffuse** : il va du côté le plus concentré vers le moins concentré, sans effort. La pompe fait l'inverse : elle déplace le sodium et le potassium **contre leur gradient**, vers le côté où il y en a déjà le plus. Comme pour remonter une pente, cela demande de l'**énergie**.",
+      "points": [
+        { "t": "L'O₂ diffuse du plus concentré vers le moins concentré", "k": ["diffus","moins concentre","descend"] },
+        { "t": "La pompe travaille contre le gradient", "k": ["contre","gradient","inverse","remont"] },
+        { "t": "Aller contre le gradient demande de l'énergie", "k": ["energie","atp","effort"] }
+      ] },
+    { "id": "w3", "section": "la-membrane-plasmique", "q": "Pourquoi ne perfuse-t-on jamais d'**eau pure** dans une veine ?", "a": "L'eau pure est beaucoup **moins concentrée** en particules que l'intérieur des globules rouges. Par **osmose**, l'eau entrerait dans les globules, qui **gonfleraient et éclateraient**. On utilise du NaCl à 0,9 %, de même concentration que le plasma.",
+      "points": [
+        { "t": "L'eau va vers le côté le plus concentré : osmose", "k": ["osmose","plus concentre","moins concentre"] },
+        { "t": "Les globules rouges gonflent et éclatent", "k": ["gonfl","eclat","explos"] },
+        { "t": "On perfuse un liquide de même concentration que le plasma", "k": ["meme concentration","serum phy","0 9","isotonique","sale","nacl"] }
+      ] },
+    { "id": "w4", "section": "la-division-cellulaire", "q": "Pourquoi une chimiothérapie fait-elle souvent tomber les **cheveux** ?", "a": "Beaucoup de chimiothérapies bloquent la **division** cellulaire. Elles visent les cellules cancéreuses, qui se divisent sans contrôle, mais touchent aussi les tissus sains qui se **renouvellent vite** : cheveux, tube digestif, moelle osseuse.",
+      "points": [
+        { "t": "Elle bloque la division des cellules", "k": ["divis","mitose","multipli"] },
+        { "t": "Les cellules cancéreuses se divisent beaucoup", "k": ["cancer","tumeur"] },
+        { "t": "Les tissus sains à renouvellement rapide sont touchés aussi", "k": ["renouvel","rapide","vite","sain"] }
+      ] },
+    { "id": "w5", "section": "le-sang-un-tissu-liquide", "q": "Pourquoi une personne **anémiée** est-elle essoufflée et a-t-elle le cœur qui s'accélère ?", "a": "Avec moins d'**hémoglobine**, chaque litre de sang transporte **moins d'oxygène**. Le corps **compense** : il respire plus et fait circuler le sang plus vite pour livrer assez d'oxygène aux organes.",
+      "points": [
+        { "t": "Moins d'hémoglobine", "k": ["hemoglobine","globules rouges"] },
+        { "t": "Le sang transporte moins d'oxygène", "k": ["oxygene","o2"] },
+        { "t": "Le corps compense en accélérant", "k": ["compens","accelere","plus vite","davantage"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "Du gène à la protéine", "consigne": "Explique avec tes mots comment une information contenue dans l'ADN devient une protéine qui travaille dans la cellule.", "a": "L'ADN, rangé dans le noyau, est la bibliothèque des plans. On n'en sort pas le livre : on en fait une copie, l'ARN messager (transcription). La copie quitte le noyau et arrive à un ribosome, l'atelier qui la lit et assemble la protéine (traduction). Le réticulum et l'appareil de Golgi la préparent et l'expédient. La protéine peut alors agir comme enzyme, récepteur, canal ou hormone.",
+      "points": [
+        { "t": "L'ADN est dans le noyau", "k": ["noyau","adn"] },
+        { "t": "Il est copié en ARN messager (transcription)", "k": ["arn","transcription","copie"] },
+        { "t": "Le ribosome assemble la protéine (traduction)", "k": ["ribosome","traduction"] },
+        { "t": "La protéine a un rôle concret (enzyme, récepteur, canal…)", "k": ["enzyme","recepteur","canal","hormone","anticorps","role"] }
+      ] },
+    { "id": "e2", "sujet": "Sodium dehors, potassium dedans", "consigne": "Explique pourquoi la répartition du sodium et du potassium de part et d'autre de la membrane est si importante, et ce qui la maintient.", "a": "Il y a beaucoup de sodium à l'extérieur des cellules et beaucoup de potassium à l'intérieur. Une pompe maintient cette différence : elle sort 3 sodium et fait entrer 2 potassium, en consommant de l'ATP. Cette différence est une réserve d'énergie, comme l'eau derrière un barrage : quand des canaux s'ouvrent, les ions passent d'un coup et créent un signal électrique. C'est la base de l'activité des nerfs et du cœur.",
+      "points": [
+        { "t": "Sodium dehors, potassium dedans", "k": ["sodium+dehors","sodium+exterieur","na+exterieur","na+dehors","potassium+interieur","potassium+dedans"] },
+        { "t": "La pompe Na⁺/K⁺ maintient la différence", "k": ["pompe"] },
+        { "t": "Elle consomme de l'ATP", "k": ["atp","energie"] },
+        { "t": "C'est la base du signal électrique des nerfs et du cœur", "k": ["electri","nerf","coeur","influx"] }
+      ] }
+  ]
+}

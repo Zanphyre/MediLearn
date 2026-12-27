@@ -1,0 +1,58 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "vue-d-ensemble", "q": "Pourquoi le rein filtre-t-il **180 litres** par jour pour n'en éliminer qu'un et demi ?", "a": "Filtrer beaucoup permet de **nettoyer** tout le plasma de nombreuses fois par jour. Ensuite, le tubule **récupère** ce qui est utile (99 % de l'eau, le sodium, le glucose) et laisse partir les déchets. Cela permet aussi un **réglage** très fin de l'eau et du sel.",
+      "points": [
+        { "t": "Filtrer beaucoup épure bien le sang", "k": ["epur","nettoy","plusieurs fois","dechet"] },
+        { "t": "Le tubule récupère ce qui est utile", "k": ["reabsor","recuper","tubule"] },
+        { "t": "Cela permet un réglage fin", "k": ["regl","ajust","fin","precis"] }
+      ] },
+    { "id": "w2", "section": "le-nephron-unite-fonctionnelle-du-rein", "q": "Pourquoi trouver des **protéines** dans les urines est-il anormal ?", "a": "Le filtre du **glomérule** retient les grosses molécules, comme l'**albumine** : elles sont **trop grosses** pour passer. Si on en trouve dans l'urine de façon persistante, c'est souvent que ce filtre est **abîmé**.",
+      "points": [
+        { "t": "Le glomérule est un filtre", "k": ["glomerul","filtre"] },
+        { "t": "Les protéines sont trop grosses pour passer", "k": ["gros","taille","passe"] },
+        { "t": "Leur présence signale un filtre abîmé", "k": ["abime","lese","maladie","endommag","trou"] }
+      ] },
+    { "id": "w3", "section": "le-nephron-unite-fonctionnelle-du-rein", "q": "Pourquoi un diabète déséquilibré fait-il **uriner beaucoup** ?", "a": "Quand la glycémie dépasse environ 1,8 g/L, le tubule est **débordé** et ne peut plus réabsorber tout le glucose. Le **glucose reste dans l'urine** et **entraîne de l'eau** avec lui, par osmose. D'où des urines abondantes, puis la **soif**.",
+      "points": [
+        { "t": "Le tubule est débordé et ne récupère plus tout le glucose", "k": ["debord","satur","reabsor","1 8","depass"] },
+        { "t": "Du glucose reste dans l'urine", "k": ["glucose","sucre","glycosurie"] },
+        { "t": "Il retient ou entraîne de l'eau", "k": ["eau","osmose"] }
+      ] },
+    { "id": "w4", "section": "les-hormones-qui-pilotent-le-rein", "q": "Pourquoi l'**alcool** fait-il uriner et donne-t-il soif ?", "a": "L'alcool **bloque l'ADH**, l'hormone qui fait réabsorber l'eau par le rein. Sans elle, l'eau **part dans l'urine**, qui est abondante et claire. On se **déshydrate**, d'où la soif.",
+      "points": [
+        { "t": "L'alcool bloque l'ADH", "k": ["adh","antidiuretique","vasopressine"] },
+        { "t": "Le rein ne réabsorbe plus assez d'eau", "k": ["reabsor","retien","eau"] },
+        { "t": "On se déshydrate", "k": ["deshydrat","perd"] }
+      ] },
+    { "id": "w5", "section": "les-hormones-qui-pilotent-le-rein", "q": "Pourquoi une maladie chronique du rein peut-elle provoquer une **anémie** ?", "a": "Le rein fabrique l'**EPO**, l'hormone qui stimule la production de **globules rouges** par la **moelle osseuse**. Un rein malade en produit moins, donc la moelle fabrique moins de globules rouges.",
+      "points": [
+        { "t": "Le rein fabrique l'EPO", "k": ["epo","erythropoietine"] },
+        { "t": "L'EPO stimule la moelle osseuse", "k": ["moelle","stimul"] },
+        { "t": "Moins d'EPO, moins de globules rouges", "k": ["globules rouges","erythrocyte"] }
+      ] },
+    { "id": "w6", "section": "les-medicaments-du-rein-les-diuretiques", "q": "Pourquoi le furosémide fait-il baisser le potassium, alors que la **spironolactone** le fait monter ?", "a": "Le furosémide agit sur l'anse de Henlé : plus de sodium arrive au **tube collecteur**, qui en récupère une partie **en échange de potassium**, perdu dans l'urine. La spironolactone bloque l'**aldostérone**, l'hormone qui commande cet échange : le potassium est **gardé**.",
+      "points": [
+        { "t": "Sous furosémide, du potassium est perdu dans l'urine", "k": ["perd","urine","elimin","fuite"] },
+        { "t": "La spironolactone bloque l'aldostérone", "k": ["aldosterone"] },
+        { "t": "L'aldostérone fait éliminer le potassium", "k": ["echange","garde","epargn","retien"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "Comment se fabrique l'urine", "consigne": "Explique en quelques phrases comment un néphron transforme du sang en urine.", "a": "Le sang arrive sous pression dans une pelote de capillaires, le glomérule. L'eau et les petites molécules traversent le filtre, tandis que les cellules et les grosses protéines restent dans le sang. Ce premier liquide parcourt un long tube où presque tout ce qui est utile est récupéré : 99 % de l'eau, le sodium, tout le glucose. Le tube ajoute aussi des substances à éliminer, comme du potassium, des acides et des médicaments. Les derniers réglages se font au bout, sous l'effet de deux hormones : l'aldostérone pour le sel et l'ADH pour l'eau.",
+      "points": [
+        { "t": "Filtration dans le glomérule", "k": ["filtr","glomerul"] },
+        { "t": "Cellules et protéines restent dans le sang", "k": ["proteine","cellule","globule"] },
+        { "t": "Réabsorption de presque tout l'utile", "k": ["reabsor","recuper"] },
+        { "t": "Sécrétion de substances à éliminer", "k": ["secret","ajout"] },
+        { "t": "Réglage final par l'aldostérone et l'ADH", "k": ["aldosterone","adh","hormone"] }
+      ] },
+    { "id": "e2", "sujet": "Le rein et la tension", "consigne": "Explique pourquoi un organe qui fabrique de l'urine joue un rôle majeur dans la pression artérielle.", "a": "Le rein décide de la quantité de sel, donc d'eau, qui reste dans les vaisseaux. Plus il garde de sel, plus le volume de sang est grand et plus la pression monte. Quand la pression baisse, il libère de la rénine. Elle déclenche une cascade : l'angiotensine II resserre les artérioles, et l'aldostérone fait retenir du sel et de l'eau. La pression remonte. C'est pourquoi les diurétiques, les IEC et les sartans, qui agissent sur ce système, font baisser la tension.",
+      "points": [
+        { "t": "Le rein règle le sel et l'eau", "k": ["sel","sodium"] },
+        { "t": "Le volume sanguin fait la pression", "k": ["volume"] },
+        { "t": "Il libère de la rénine quand la pression baisse", "k": ["renine"] },
+        { "t": "Angiotensine II et aldostérone font remonter la pression", "k": ["angiotensine","aldosterone"] },
+        { "t": "Des médicaments ciblent ce système", "k": ["diuretique","iec","sartan","medicament"] }
+      ] }
+  ]
+}

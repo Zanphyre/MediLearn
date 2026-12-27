@@ -1,0 +1,58 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "anatomie-du-c-ur", "q": "Pourquoi le **ventricule gauche** a-t-il une paroi plus épaisse que le ventricule droit ?", "a": "Il doit envoyer le sang dans **tout le corps**, contre une pression élevée. Le ventricule droit ne l'envoie qu'aux **poumons**, tout proches et à basse pression. Un muscle qui travaille contre une plus forte pression est plus **épais**.",
+      "points": [
+        { "t": "Le gauche envoie le sang dans tout le corps", "k": ["tout le corps","organes","grande circulation","aorte","entier"] },
+        { "t": "Le droit ne l'envoie qu'aux poumons", "k": ["poumon","petite circulation"] },
+        { "t": "La pression à vaincre est plus forte à gauche", "k": ["pression","force","resistance","loin"] }
+      ] },
+    { "id": "w2", "section": "les-deux-circulations", "q": "Pourquoi l'**artère pulmonaire** transporte-t-elle du sang **pauvre** en oxygène ?", "a": "Une artère se définit par son sens : elle **part du cœur**, quel que soit l'oxygène qu'elle contient. L'artère pulmonaire part du ventricule droit avec du sang qui revient des organes, déjà vidé d'une partie de son oxygène, et l'emmène **se recharger** aux poumons.",
+      "points": [
+        { "t": "Une artère part du cœur, c'est sa définition", "k": ["part du coeur","quitte","sort du coeur","definition","sens"] },
+        { "t": "Ce sang revient des organes, qui ont pris l'oxygène", "k": ["organes","revient","utilise","consomme","vide"] },
+        { "t": "Il va aux poumons pour se recharger", "k": ["poumon","recharg","oxygener"] }
+      ] },
+    { "id": "w3", "section": "l-electricite-du-c-ur", "q": "Pourquoi l'influx est-il **ralenti** au niveau du nœud auriculo-ventriculaire ?", "a": "Ce court délai laisse aux **oreillettes** le temps de finir de se contracter et de **remplir les ventricules**. Si tout se contractait en même temps, les ventricules éjecteraient trop peu de sang.",
+      "points": [
+        { "t": "Les oreillettes se contractent d'abord", "k": ["oreillette"] },
+        { "t": "Les ventricules ont le temps de se remplir", "k": ["rempli"] },
+        { "t": "Sinon l'éjection serait moins efficace", "k": ["efficace","moins de sang","ejec","meme temps"] }
+      ] },
+    { "id": "w4", "section": "la-pression-arterielle", "q": "Pourquoi une hypertension peut-elle faire des dégâts pendant des années **sans qu'on s'en rende compte** ?", "a": "Une pression trop élevée ne donne le plus souvent **aucun symptôme**. Pourtant elle **abîme la paroi des artères** jour après jour et fatigue le cœur. Le premier signe peut être une complication : AVC, infarctus, insuffisance rénale ou cardiaque. D'où l'intérêt de la **mesurer**.",
+      "points": [
+        { "t": "Elle ne donne souvent aucun symptôme", "k": ["symptome","silenc","ne sent","ressent","aucun signe"] },
+        { "t": "Elle abîme les artères progressivement", "k": ["artere","vaisseaux","abime"] },
+        { "t": "Elle mène à des complications (AVC, infarctus, rein)", "k": ["avc","infarctus","insuffisance","complication","rein"] }
+      ] },
+    { "id": "w5", "section": "les-grandes-maladies-cardiovasculaires", "q": "Pourquoi une insuffisance du cœur **gauche** rend-elle **essoufflé** ?", "a": "Quand le ventricule gauche pompe mal, le sang **s'accumule en amont**, dans les veines pulmonaires et les poumons. La pression y monte et du **liquide** passe dans les alvéoles, ce qui gêne les **échanges d'oxygène**.",
+      "points": [
+        { "t": "Le sang s'accumule en amont du cœur gauche", "k": ["amont","accumul","stagn","reflue","arriere","bouchon"] },
+        { "t": "En amont se trouvent les poumons", "k": ["poumon","pulmonaire"] },
+        { "t": "Du liquide gêne les échanges gazeux", "k": ["liquide","eau","oedeme","echange","oxygene"] }
+      ] },
+    { "id": "w6", "section": "les-medicaments-cardiovasculaires-courants", "q": "Pourquoi donne-t-on un **anticoagulant** à une personne en fibrillation atriale ?", "a": "Les oreillettes tremblent au lieu de se contracter : le sang y **stagne** et peut former un **caillot**. Si ce caillot part dans la circulation, il peut boucher une artère du cerveau et provoquer un **AVC**. L'anticoagulant empêche le caillot de se former.",
+      "points": [
+        { "t": "Les oreillettes ne se contractent plus bien, le sang stagne", "k": ["stagn","trembl","contract","immobile"] },
+        { "t": "Un caillot peut se former", "k": ["caillot"] },
+        { "t": "Il peut migrer au cerveau : AVC", "k": ["avc","cerveau"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "Le trajet du sang", "consigne": "Raconte le voyage d'un globule rouge qui part de l'oreillette droite et y revient.", "a": "De l'oreillette droite, il passe dans le ventricule droit, qui l'envoie par l'artère pulmonaire vers les poumons. Là, il dépose du CO₂ et se charge en oxygène. Il revient par les veines pulmonaires dans l'oreillette gauche, puis le ventricule gauche, qui l'éjecte dans l'aorte. Les artères le mènent jusqu'aux capillaires d'un organe, où il livre son oxygène. Il rentre enfin par les veines, puis les veines caves, dans l'oreillette droite. Les valves l'empêchent de revenir en arrière.",
+      "points": [
+        { "t": "Ventricule droit, puis artère pulmonaire", "k": ["ventricule droit","artere pulmonaire"] },
+        { "t": "Poumons : prise d'oxygène, rejet du CO₂", "k": ["poumon"] },
+        { "t": "Retour par les veines pulmonaires au cœur gauche", "k": ["veines pulmonaires","oreillette gauche","coeur gauche","ventricule gauche"] },
+        { "t": "Aorte, artères, capillaires des organes", "k": ["aorte","capillaire","organe"] },
+        { "t": "Retour par les veines caves", "k": ["veine cave","veines caves"] }
+      ] },
+    { "id": "e2", "sujet": "Ce qui fait la tension", "consigne": "Explique ce qui détermine la pression artérielle, puis pourquoi des médicaments très différents peuvent tous la faire baisser.", "a": "La pression dépend de deux choses : la quantité de sang envoyée chaque minute (le débit cardiaque) et la résistance des petites artères. C'est comme un tuyau d'arrosage : la pression monte si on ouvre le robinet ou si on pince le tuyau. On peut donc agir à plusieurs endroits. Le bêtabloquant ralentit le cœur, donc réduit le débit. L'inhibiteur calcique dilate les artères, donc réduit la résistance. Le diurétique fait éliminer du sel et de l'eau, donc réduit le volume. Les IEC et les sartans bloquent l'angiotensine, qui resserre les vaisseaux et fait retenir le sel.",
+      "points": [
+        { "t": "Le débit cardiaque", "k": ["debit"] },
+        { "t": "La résistance des artérioles", "k": ["resistance","arteriole","serr","contract","tuyau"] },
+        { "t": "Un médicament qui agit sur le cœur (bêtabloquant)", "k": ["betabloquant","ralenti"] },
+        { "t": "Un médicament qui dilate ou évite de resserrer les vaisseaux", "k": ["dilat","calcique","iec","sartan","angiotensine"] },
+        { "t": "Un médicament qui réduit le volume (diurétique)", "k": ["diuretique","volume","sel"] }
+      ] }
+  ]
+}

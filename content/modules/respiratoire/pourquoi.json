@@ -1,0 +1,58 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "anatomie-les-voies-aeriennes", "q": "Pourquoi le tabac favorise-t-il les **infections** des bronches ?", "a": "Le mucus piège poussières et microbes, et les **cils** le font remonter vers la gorge. Le tabac **paralyse les cils** : le mucus **stagne**, et les microbes avec lui.",
+      "points": [
+        { "t": "Les cils font remonter le mucus", "k": ["cils","cil","remont"] },
+        { "t": "Le tabac paralyse les cils", "k": ["paralys","abime","detrui","bloque"] },
+        { "t": "Mucus et microbes stagnent", "k": ["stagn","microbe","bacterie","accumul","reste"] }
+      ] },
+    { "id": "w2", "section": "les-poumons-et-la-plevre", "q": "Pourquoi le poumon se rétracte-t-il quand de l'air entre dans la **plèvre** ?", "a": "Le poumon est **élastique** et tend naturellement à se rétracter. Normalement, le mince film de liquide entre les deux feuillets le garde **collé** au thorax. Si de l'air s'y glisse, les feuillets se **décollent** et plus rien ne retient le poumon : c'est le **pneumothorax**.",
+      "points": [
+        { "t": "Le poumon est élastique", "k": ["elasti","retract","ballon"] },
+        { "t": "La plèvre le garde collé au thorax", "k": ["colle","adhere","plaque","film","liquide"] },
+        { "t": "L'air décolle les deux feuillets", "k": ["decoll","separe","feuillet","air"] }
+      ] },
+    { "id": "w3", "section": "les-alveoles-et-les-echanges-gazeux", "q": "Pourquoi l'oxygène passe-t-il de l'alvéole **vers le sang**, et non l'inverse ?", "a": "Les gaz **diffusent** du côté où leur pression partielle est la plus **élevée** vers le côté où elle l'est moins. L'alvéole reçoit de l'air frais, riche en O₂, alors que le sang qui arrive des organes en est pauvre. Pour le CO₂, c'est l'inverse.",
+      "points": [
+        { "t": "Les gaz diffusent du plus vers le moins", "k": ["diffus","plus concentre","plus eleve","gradient"] },
+        { "t": "L'alvéole est riche en O₂", "k": ["alveole","riche","air frais"] },
+        { "t": "Le sang qui arrive est pauvre en O₂", "k": ["pauvre","moins","organes"] }
+      ] },
+    { "id": "w4", "section": "la-mecanique-ventilatoire", "q": "Pourquoi l'air **entre** dans les poumons quand le diaphragme se contracte ?", "a": "En se contractant, le diaphragme **s'abaisse** et le thorax **s'agrandit**. Le volume augmente, donc la **pression** dans les poumons devient plus basse que celle de l'air extérieur. L'air va de la haute vers la basse pression : il entre.",
+      "points": [
+        { "t": "Le diaphragme s'abaisse", "k": ["abaiss","descend"] },
+        { "t": "Le volume du thorax augmente", "k": ["volume","agrandi","augmente","place"] },
+        { "t": "La pression baisse, l'air est aspiré", "k": ["pression","aspire"] }
+      ] },
+    { "id": "w5", "section": "le-transport-des-gaz-dans-le-sang", "q": "Pourquoi n'arrive-t-on pas à **retenir sa respiration** très longtemps ?", "a": "Pendant l'apnée, le **CO₂** s'accumule et rend le sang plus **acide**. Les centres du **tronc cérébral** le détectent et déclenchent une envie irrésistible de respirer. C'est l'excès de CO₂, plus que le manque d'O₂, qui donne le signal.",
+      "points": [
+        { "t": "Le CO₂ s'accumule", "k": ["co2","dioxyde","carbon"] },
+        { "t": "Le sang devient plus acide", "k": ["acid","ph"] },
+        { "t": "Le tronc cérébral commande de respirer", "k": ["tronc","bulbe","cerveau","centre"] }
+      ] },
+    { "id": "w6", "section": "les-medicaments-respiratoires-courants", "q": "Pourquoi un asthmatique ne doit-il pas se contenter du **salbutamol** ?", "a": "Le salbutamol **ouvre les bronches** en quelques minutes, mais ne traite pas la cause : l'**inflammation** chronique. Sans **corticoïde inhalé**, l'inflammation persiste et les crises reviennent, parfois plus graves.",
+      "points": [
+        { "t": "Il ouvre les bronches vite, mais soulage seulement", "k": ["dilat","ouvre","soulage","minutes","relach","symptome"] },
+        { "t": "La cause est l'inflammation", "k": ["inflamm"] },
+        { "t": "Il faut un corticoïde inhalé en traitement de fond", "k": ["cortico","fond"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "Une respiration complète", "consigne": "Explique ce qui se passe pendant une inspiration puis une expiration, du muscle jusqu'au sang.", "a": "Pour inspirer, le diaphragme se contracte et descend, les côtes se soulèvent. Le thorax grandit, la pression baisse dans les poumons et l'air entre, jusqu'aux alvéoles. Leur paroi est très fine et entourée de capillaires : l'oxygène passe dans le sang et le CO₂ fait le chemin inverse, chacun allant du plus concentré vers le moins concentré. À l'expiration, au repos, les muscles se relâchent simplement : les poumons, élastiques, reprennent leur taille et l'air chargé de CO₂ sort.",
+      "points": [
+        { "t": "Le diaphragme se contracte et descend", "k": ["diaphragme"] },
+        { "t": "Le volume augmente, la pression baisse", "k": ["pression","volume"] },
+        { "t": "Les échanges se font dans les alvéoles, par diffusion", "k": ["alveole","diffus"] },
+        { "t": "O₂ vers le sang, CO₂ vers l'air", "k": ["co2","dioxyde"] },
+        { "t": "L'expiration au repos est passive", "k": ["passi","relach","elasti"] }
+      ] },
+    { "id": "e2", "sujet": "Asthme et BPCO", "consigne": "Explique la différence entre l'asthme et la BPCO à une personne qui pense que c'est la même chose.", "a": "Dans les deux cas, les bronches sont rétrécies et l'air sort mal. Dans l'asthme, l'inflammation, souvent allergique, provoque des crises où les bronches se resserrent. Entre les crises, tout peut redevenir normal : l'obstruction est réversible. La BPCO est due surtout au tabac. Elle s'installe lentement, l'obstruction ne disparaît presque plus et les alvéoles peuvent être détruites. Dans l'asthme, le traitement de fond est un corticoïde inhalé. Dans la BPCO, la première mesure est d'arrêter de fumer, avec des bronchodilatateurs.",
+      "points": [
+        { "t": "Dans les deux cas, les bronches sont rétrécies", "k": ["retreci","resserr","obstru"] },
+        { "t": "Asthme : par crises, réversible", "k": ["crise","reversible"] },
+        { "t": "BPCO : surtout le tabac", "k": ["tabac","fum"] },
+        { "t": "BPCO : peu réversible, s'aggrave", "k": ["peu reversible","irreversible","aggrav","permanen","detrui"] },
+        { "t": "Les traitements diffèrent", "k": ["cortico","arret","bronchodilat","traitement"] }
+      ] }
+  ]
+}

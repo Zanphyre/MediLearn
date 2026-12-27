@@ -1,0 +1,58 @@
+{
+  "pourquoi": [
+    { "id": "w1", "section": "le-squelette", "q": "Pourquoi les os se fragilisent-ils après la **ménopause** ?", "a": "L'os se renouvelle sans cesse : les **ostéoclastes** détruisent, les **ostéoblastes** reconstruisent. Les **œstrogènes** freinent la destruction. Quand ils chutent, la **destruction l'emporte** : l'os perd en densité, c'est l'**ostéoporose**.",
+      "points": [
+        { "t": "L'os se renouvelle en permanence", "k": ["renouvel","remani","osteoclaste","osteoblaste"] },
+        { "t": "Les œstrogènes chutent", "k": ["oestrogene","hormone"] },
+        { "t": "La destruction dépasse la construction", "k": ["destruct","detrui","emporte","densite"] }
+      ] },
+    { "id": "w2", "section": "les-articulations", "q": "Pourquoi la douleur de l'arthrose survient-elle à l'**effort**, et celle de l'arthrite plutôt la **nuit** ?", "a": "Dans l'arthrose, le **cartilage est usé** : c'est l'appui et le **mouvement** qui font mal, et le repos soulage. Dans l'arthrite, la douleur vient de l'**inflammation**, présente même **au repos**, avec une raideur au réveil.",
+      "points": [
+        { "t": "Arthrose : cartilage usé", "k": ["cartilage","use","usure"] },
+        { "t": "Elle fait mal au mouvement, le repos soulage", "k": ["mouvement","appui","charge","repos"] },
+        { "t": "Arthrite : l'inflammation agit même au repos", "k": ["inflamm"] }
+      ] },
+    { "id": "w3", "section": "les-muscles-squelettiques", "q": "Pourquoi les muscles fonctionnent-ils par **paires** ?", "a": "Un muscle ne peut que **tirer**, jamais pousser. Pour plier puis tendre le coude, il faut donc deux muscles **opposés** : le **biceps** fléchit, le **triceps** étend. Quand l'un se contracte, l'autre se relâche.",
+      "points": [
+        { "t": "Un muscle ne peut que tirer", "k": ["tire","pousse","raccourc"] },
+        { "t": "Il faut un muscle opposé pour revenir", "k": ["oppose","antagoniste","inverse","autre"] },
+        { "t": "L'exemple biceps et triceps", "k": ["biceps","triceps"] }
+      ] },
+    { "id": "w4", "section": "les-muscles-squelettiques", "q": "Pourquoi le **curare** paralyse-t-il sans endormir ?", "a": "Il bloque les récepteurs de l'**acétylcholine** à la **jonction neuromusculaire** : l'ordre du nerf n'atteint plus le muscle. Il n'agit pas sur le **cerveau** : la conscience et la douleur persistent. En anesthésie, on l'associe donc toujours à un médicament qui endort.",
+      "points": [
+        { "t": "Il bloque les récepteurs de l'acétylcholine du muscle", "k": ["acetylcholine","recepteur"] },
+        { "t": "L'ordre du nerf n'arrive plus au muscle", "k": ["jonction","ordre","nerf"] },
+        { "t": "Le cerveau n'est pas touché, on reste conscient", "k": ["cerveau","conscien"] }
+      ] },
+    { "id": "w5", "section": "les-medicaments-de-la-douleur-et-de-l-inflammation", "q": "Pourquoi ne sert-il à rien de prendre **deux AINS** en même temps ?", "a": "Tous bloquent la **même cible**, les enzymes **COX**. Un seul, à la bonne dose, suffit : en ajouter un autre n'augmente pas l'**efficacité**, mais **cumule les risques** pour l'estomac, le rein et les saignements.",
+      "points": [
+        { "t": "Ils ont la même cible, les COX", "k": ["meme cible","cox","meme mecanisme","meme chose"] },
+        { "t": "L'efficacité n'augmente pas", "k": ["efficac","pas plus"] },
+        { "t": "Les risques s'additionnent (estomac, rein, saignement)", "k": ["risque","estomac","rein","saign"] }
+      ] },
+    { "id": "w6", "section": "les-medicaments-de-la-douleur-et-de-l-inflammation", "q": "Pourquoi le **paracétamol** ne remplace-t-il pas toujours l'ibuprofène ?", "a": "Le paracétamol calme la **douleur** et la **fièvre**, mais il n'est **pas anti-inflammatoire** aux doses usuelles. Quand l'inflammation est la cause principale, un AINS peut mieux soulager. En revanche, le paracétamol épargne l'estomac et le rein, d'où son usage en **premier choix**.",
+      "points": [
+        { "t": "Il calme douleur et fièvre", "k": ["douleur","fievre"] },
+        { "t": "Il n'est pas anti-inflammatoire", "k": ["inflamm"] },
+        { "t": "Il est mieux toléré (estomac, rein)", "k": ["estomac","rein","tolere","premier","sur"] }
+      ] }
+  ],
+  "feynman": [
+    { "id": "e1", "sujet": "De l'ordre au mouvement", "consigne": "Explique tout ce qui se passe entre l'arrivée d'un influx au bout d'un nerf et le raccourcissement du muscle.", "a": "Au bout du neurone moteur, l'influx fait libérer de l'acétylcholine. Elle se fixe sur des récepteurs de la fibre musculaire et y déclenche un signal électrique. Ce signal fait sortir du calcium de ses réserves à l'intérieur de la cellule. Le calcium permet aux filaments d'actine et de myosine de s'accrocher. La myosine tire sur l'actine, un peu comme des rameurs, en consommant de l'ATP : les filaments glissent et le muscle raccourcit. Quand le calcium est repompé, le muscle se relâche.",
+      "points": [
+        { "t": "Le nerf libère de l'acétylcholine", "k": ["acetylcholine"] },
+        { "t": "Un signal électrique parcourt la fibre", "k": ["electri","potentiel"] },
+        { "t": "Du calcium est libéré", "k": ["calcium"] },
+        { "t": "Actine et myosine glissent", "k": ["actine","myosine","gliss"] },
+        { "t": "Cela consomme de l'ATP", "k": ["atp","energie"] }
+      ] },
+    { "id": "e2", "sujet": "L'os est vivant", "consigne": "Explique à quelqu'un qui voit l'os comme une pierre pourquoi c'est un tissu vivant.", "a": "L'os se renouvelle en permanence. Des cellules, les ostéoclastes, creusent l'os ancien, et d'autres, les ostéoblastes, en fabriquent du neuf. C'est pour cela qu'une fracture se répare et que l'os se renforce quand on bouge. Il sert aussi de réserve de calcium, dans laquelle le corps puise, et sa moelle rouge fabrique les cellules du sang. Si la destruction dépasse la construction, l'os devient fragile : c'est l'ostéoporose.",
+      "points": [
+        { "t": "Il se renouvelle en permanence", "k": ["renouvel","permanence","remani"] },
+        { "t": "Ostéoclastes et ostéoblastes", "k": ["osteoclaste","osteoblaste"] },
+        { "t": "Il réserve le calcium", "k": ["calcium"] },
+        { "t": "Sa moelle fabrique les cellules du sang", "k": ["moelle","sang"] },
+        { "t": "Il se répare et s'adapte à l'activité", "k": ["repar","activite","renforc","fracture"] }
+      ] }
+  ]
+}
