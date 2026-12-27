@@ -3,7 +3,7 @@
 // et on retombe sur le cache sans connexion ou si le réseau est trop lent.
 const IMAGES = 'medilearn-images'; // images Wikimedia, conservées d'une version à l'autre
 const CACHE = 'medilearn-v5';
-const CORE = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/store.js', 'js/srs.js', 'js/markdown.js', 'js/content.js', 'js/nav.js', 'js/fullscreen.js',
+const CORE = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/store.js', 'js/sync.js', 'js/sync-config.js', 'js/sync-merge.js', 'js/sync-ui.js', 'js/srs.js', 'js/markdown.js', 'js/content.js', 'js/nav.js', 'js/fullscreen.js',
   'js/anim/engine.js', 'js/anim/registry.js',
   'js/anim/defs/asthme.js', 'js/anim/defs/conduction-ecg.js', 'js/anim/defs/cycle-cardiaque.js', 'js/anim/defs/echanges-gazeux.js', 'js/anim/defs/glycemie.js', 'js/anim/defs/hemostase.js', 'js/anim/defs/nephron.js', 'js/anim/defs/peristaltisme.js', 'js/anim/defs/pharmacocinetique.js', 'js/anim/defs/pompe-na-k.js', 'js/anim/defs/potentiel-action.js', 'js/anim/defs/propagation.js', 'js/anim/defs/sarcomere.js', 'js/anim/defs/synapse.js', 'js/anim/defs/thermoregulation.js', 'js/anim/defs/ventilation.js',
   'content/index.json', 'content/methode.md', 'manifest.webmanifest', 'icons/icon.svg', 'content/schemas.json', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];

@@ -313,7 +313,7 @@ input[type="search"] { width: 100%; max-width: 420px; }
   .toc li { padding: 5px 0; }
   input[type="checkbox"] { width: 18px; height: 18px; flex-shrink: 0; }
   .option input { margin-top: 3px; }
-  input[type="search"], input[type="number"] { min-height: 44px; }
+  input[type="search"], input[type="number"], .sync-form input { min-height: 44px; }
 }
 @media (hover: none) {
   .kbd-only, .kbd-hint:not(:has(a)) { display: none; }
@@ -345,3 +345,6 @@ input[type="search"] { width: 100%; max-width: 420px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* Connexion pour la synchronisation */
+.sync-form input { flex: 1 1 220px; min-width: 0; padding: 10px 12px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 8px; }
