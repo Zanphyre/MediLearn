@@ -90,6 +90,8 @@ export async function vueListe(app) {
   return null;
 }
 
+const photo = (s) => (s.photo ? `<figure class="figure"><img loading="lazy" src="${esc(s.photo.src)}" alt="${esc(s.photo.alt)}"><figcaption>${esc(s.photo.alt)}<span class="credit"><a href="${esc(s.photo.lien)}" target="_blank" rel="noopener">Source : ${esc(s.photo.credit)}</a></span></figcaption></figure>` : '');
+
 /* ---------- Fiche ---------- */
 export async function vueSigne(app, id) {
   await css(); const d = await data();
@@ -107,7 +109,7 @@ export async function vueSigne(app, id) {
         ${normal !== s ? `<div class="card son"><h3>↔️ Pour comparer : ${esc(normal.titre)}</h3><div data-l="normal"></div></div>` : ''}
       </div><div class="figure semio-foyer">${thorax(d.foyers, [s.foyer])}<figcaption><strong>${esc(d.foyers[s.foyer][0])}</strong><br>${inline(d.foyers[s.foyer][1])}</figcaption></div></div>
       <p class="a3d-hint">${CONSEIL}</p>`
-    : `${s.dessin ? `<div class="figure semio-dessin">${DESSINS[s.dessin]}<figcaption><span class="credit">Dessin MediLearn</span></figcaption></div>` : ''}${s.photo ? `<figure class="figure"><img loading="lazy" src="${esc(s.photo.src)}" alt="${esc(s.photo.alt)}"><figcaption>${esc(s.photo.alt)}<span class="credit"><a href="${esc(s.photo.lien)}" target="_blank" rel="noopener">Source : ${esc(s.photo.credit)}</a></span></figcaption></figure>` : ''}`}
+    : `${s.dessin ? `<div class="figure semio-dessin">${DESSINS[s.dessin]}<figcaption><span class="credit">Dessin MediLearn</span></figcaption></div>` : ''}${photo(s)}`}
     <article class="lesson">
       <h2>${estSon ? 'Ce qu\'on entend' : 'Ce qu\'on voit'}</h2><p>${inline(estSon ? s.entend : s.voit)}</p>
       <h2>Pourquoi</h2><p>${inline(s.pourquoi)}</p>
@@ -147,7 +149,7 @@ function quiz(app, d, type) {
         const juste = b.dataset.o === s.id; if (juste) ok++; answered();
         app.querySelectorAll('[data-o]').forEach((x) => { x.disabled = true; if (x.dataset.o === s.id) x.classList.add('correct'); else if (x === b) x.classList.add('wrong'); });
         if (sons) { const joue = enCours() === s.id; l.fin(); l = lecteur(app.querySelector('#son'), s.id, () => synth(s.id)); if (joue) l.marche(); }
-        app.querySelector('#fb').innerHTML = `<div class="explanation"><strong>${juste ? '✅ Juste' : `❌ C'était : ${esc(s.titre)}`}</strong><br>${inline(sons ? s.entend : s.voit)}</div><div class="actions"><button class="btn primary" id="suite">${i + 1 < qs.length ? 'Question suivante' : 'Voir mon score'}</button><a class="btn" href="#/semiologie/${s.id}">Ouvrir la fiche</a></div>`;
+        app.querySelector('#fb').innerHTML = `<div class="explanation"><strong>${juste ? '✅ Juste' : `❌ C'était : ${esc(s.titre)}`}</strong><br>${inline(sons ? s.entend : s.voit)}</div>${sons ? '' : photo(s)}<div class="actions"><button class="btn primary" id="suite">${i + 1 < qs.length ? 'Question suivante' : 'Voir mon score'}</button><a class="btn" href="#/semiologie/${s.id}">Ouvrir la fiche</a></div>`;
         app.querySelector('#suite').onclick = () => { i++; question(); };
       }; });
     };

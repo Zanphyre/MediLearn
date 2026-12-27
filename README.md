@@ -14,7 +14,7 @@ Application web (PWA) pour se construire une culture générale médicale solide
 - **Révisions mélangées** : cartes de plusieurs modules entrelacées (jamais deux du même module d'affilée), modules au choix, ou révision bloc par bloc.
 - **16 animations pédagogiques** (cycle cardiaque, ECG, hémostase, ventilation, échanges gazeux, asthme, néphron, potentiel d'action, myéline, synapse, péristaltisme, glycémie, thermorégulation, pharmacocinétique, pompe Na⁺/K⁺, sarcomère) : lecture étape par étape, curseur, vitesse, comparaison normal / maladie / médicament, et deux questions de vérification à la fin. Elles respectent le réglage « réduire les animations » du système.
 - **Anatomie en 3D** : 9 modèles à faire tourner (squelette, cœur, poumons, digestif, urinaire, cerveau, glandes, vaisseaux, muscles), environ 150 structures expliquées, vue à travers les organes et quiz. 1,6 Mo au total, chargés un par un.
-- **Sémiologie** : 20 bruits du cœur et des poumons à écouter avec leur tracé, 3 enregistrements réels de cœur, 6 sons de poumons enregistrés sur mannequin, foyers d'auscultation, 12 signes visibles et 3 quiz.
+- **Sémiologie** : 20 bruits du cœur et des poumons à écouter avec leur tracé, 3 enregistrements réels de cœur, 6 sons de poumons enregistrés sur mannequin, foyers d'auscultation, 12 signes visibles (8 avec photo) et 3 quiz.
 - **Carte des concepts** : 61 notions reliées par 124 liens de cause à effet entre les modules, avec un quiz.
 - **Schémas à compléter** (légendes masquées, en liste ou de mémoire) et **flux à remettre dans l'ordre** (circulation, trajet de l'urine, potentiel d'action…).
 - **QCM** au format EDN (plusieurs réponses justes possibles) et **cas cliniques** en dossiers progressifs.
