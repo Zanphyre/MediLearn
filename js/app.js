@@ -10,6 +10,8 @@ import { viewSeance } from './learn/seance.js';
 import { viewStats } from './learn/stats.js';
 import { ANIMATIONS, loadAnimation } from './anim/registry.js';
 import { mount as mountAnimation } from './anim/engine.js';
+import * as sync from './sync.js';
+import { mountSyncCard, mountSyncBadge } from './sync-ui.js';
 
 const app = document.getElementById('app');
 
@@ -411,7 +413,8 @@ function viewReglages() {
   const d = store.get();
   app.innerHTML = `
     <h1>Réglages</h1>
-    <div class="card">
+    <div class="card" id="syncCard"></div>
+    <div class="card" style="margin-top:16px">
       <h3>Nouvelles cartes par jour</h3>
       <p>Commence doucement (10 à 20 par jour) : chaque nouvelle carte génère des révisions les jours suivants.</p>
       <div class="actions"><input type="number" id="npd" min="0" max="100" value="${d.settings.newPerDay}"><button class="btn primary" id="saveNpd">Enregistrer</button></div>
@@ -432,7 +435,7 @@ function viewReglages() {
     </div>
     <div class="card" style="margin-top:16px">
       <h3>Sauvegarde de la progression</h3>
-      <p>Ta progression est enregistrée dans ce navigateur. Exporte-la de temps en temps (ou pour la transférer sur un autre appareil, en attendant la synchronisation).</p>
+      <p>Ta progression est enregistrée dans ce navigateur. Un export de temps en temps te garde une copie de secours. Si la synchronisation est active, importer un fichier ou tout réinitialiser s'applique à tous tes appareils.</p>
       <div class="actions">
         <button class="btn" id="export">⬇️ Exporter (JSON)</button>
         <label class="btn">⬆️ Importer<input type="file" id="import" accept="application/json" hidden></label>
@@ -444,6 +447,7 @@ function viewReglages() {
       <h3>Installer l'app</h3>
       <p>Sur Mac avec Safari : menu <strong>Fichier › Ajouter au Dock</strong>. Avec Chrome : icône d'installation dans la barre d'adresse. Sur iPhone : bouton Partager › <strong>Sur l'écran d'accueil</strong>. L'app fonctionne ensuite hors ligne.</p>
     </div>`;
+  mountSyncCard(document.getElementById('syncCard'));
   const msg = document.getElementById('msg');
   app.querySelectorAll('[data-ret]').forEach((b) => b.addEventListener('click', () => {
     store.update((x) => { x.settings.retention = +b.dataset.ret; });
@@ -480,6 +484,16 @@ function viewReglages() {
 
 /* ---------------- Démarrage ---------------- */
 srs.setRetention(store.get().settings.retention);
+store.subscribe((d, reason) => {
+  srs.setRetention(d.settings.retention);
+  // Progression reçue d'un autre appareil : on rafraîchit les pages de suivi, jamais un exercice en cours.
+  if (reason !== 'remote' || !/^#?\/?(parcours|animations|schemas|reglages)?$/.test(location.hash)) return;
+  if (document.activeElement?.id === 'npd') return; // réglage en cours de saisie
+  const y = window.scrollY;
+  router().then(() => window.scrollTo(0, y));
+});
+sync.init();
+mountSyncBadge();
 router();
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});

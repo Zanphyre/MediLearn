@@ -21,6 +21,7 @@ Application web (PWA) pour se construire une culture générale médicale solide
 - **QCM** au format EDN (plusieurs réponses justes possibles) et **cas cliniques** en dossiers progressifs.
 - **Tableau de bord** : cartes à réviser, série de jours, activité sur 30 jours, progression par module.
 - **PWA** : installable sur Mac (Safari › Fichier › Ajouter au Dock) et iPhone, fonctionne hors ligne.
+- **Synchronisation** de la progression entre ordinateur et téléphone, avec ou sans connexion.
 - Progression stockée dans le navigateur, avec **export/import JSON**.
 
 ## Lancer en local
@@ -63,7 +64,8 @@ Créer `js/anim/defs/<id>.js` qui exporte une définition (titre, `viewBox`, `st
 ```
 index.html, css/, manifest.webmanifest, sw.js   coquille de l'app (PWA)
 js/app.js       routeur et vues
-js/store.js     stockage de la progression (adapter local, prêt pour une synchro)
+js/store.js     stockage local de la progression
+js/sync*.js     synchronisation entre appareils (échange, fusion, interface, configuration)
 js/srs.js       algorithme de répétition espacée (FSRS-4.5)
 js/markdown.js  rendu Markdown + extensions
 js/content.js   chargement du contenu
@@ -74,9 +76,13 @@ content/        leçons et exercices
 assets/schemas/ schémas SVG interactifs
 ```
 
-### Synchronisation (prévue)
+### Synchronisation entre appareils
 
-Toute la persistance passe par `js/store.js`, qui utilise un *adapter* (`load()` / `save(data)`). Pour synchroniser entre Mac et téléphone, il suffira d'écrire un adapter Supabase (authentification + une table de progression) et de l'activer avec `setAdapter()`.
+- Connexion par lien e-mail (Supabase Auth), dans Réglages. Dans l'app installée sur iPhone, copier le lien de l'e-mail et le coller dans l'app.
+- L'app écrit d'abord en local (hors ligne compris). `js/sync.js` récupère à l'ouverture et envoie après chaque réponse ; ce qui n'est pas parti repart à la prochaine connexion.
+- Table `progress` : une ligne par élément (`cards/cardio:c1`, `activity/2026-12-27`…), protégée par RLS. Schéma et fonction dans `supabase/migrations/`.
+- `js/sync-merge.js` fusionne les deux appareils : les révisions d'une même carte sont rejouées dans l'ordre (champ `h` de la carte), les compteurs s'additionnent, le meilleur score est gardé. Une nouvelle section de `store.js` est synchronisée sans rien ajouter ; un objet avec `updatedAt` suit la règle « le plus récent gagne ».
+- Tests : `node --test tests/*.test.mjs`
 
 ## Crédits des images
 

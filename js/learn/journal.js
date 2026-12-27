@@ -16,10 +16,7 @@ export const CONFIDENCE = [
 export const askConfidence = () => store.get().settings.confidence !== false;
 
 /** Jour local « AAAA-MM-JJ » d'un instant en secondes. */
-export function dayOf(sec) {
-  const d = new Date(sec * 1000);
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-}
+export const dayOf = (sec) => store.dayOf(new Date(sec * 1000));
 
 /** Ajoute une réponse au journal et à l'activité du jour. Renvoie l'identifiant de l'entrée. */
 export function record({ id, grade, conf = '', pred = '', kind }) {
