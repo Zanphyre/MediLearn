@@ -234,3 +234,6 @@ input[type="search"] { width: 100%; max-width: 420px; }
   .anim-btn { min-width: 34px; height: 34px; }
   .anim-options .anim-quiz-btn { margin-left: 0; }
 }
+
+/* Connexion pour la synchronisation */
+.sync-form input { flex: 1 1 220px; min-width: 0; padding: 10px 12px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 8px; }
