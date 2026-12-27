@@ -4,8 +4,11 @@ import { render, inline, extractTerms } from './markdown.js';
 import { getIndex, getModule, getAllModules, getSchema, getSchemas } from './content.js';
 import { ANIMATIONS, loadAnimation } from './anim/registry.js';
 import { mount as mountAnimation } from './anim/engine.js';
+import { renderNav, setActive, setMenu } from './nav.js';
+import './fullscreen.js';
 
 const app = document.getElementById('app');
+const tooltip = document.getElementById('tooltip');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const cardKey = (moduleId, cardId) => `${moduleId}:${cardId}`;
@@ -29,23 +32,51 @@ const routes = [
   [/^\/reglages$/, viewReglages, 'reglages'],
 ];
 
-async function router() {
+const currentPath = () => location.hash.replace(/^#/, '') || '/';
+const findRoute = (path) => { for (const [re, view, nav] of routes) { const m = path.match(re); if (m) return { view, nav, args: m.slice(1) }; } return null; };
+
+// Position de défilement par page, pour la retrouver avec le bouton Retour.
+const scrolls = new Map();
+let shownPath = null; // page affichée (null pendant un changement de page)
+let byLink = false;   // navigation par un lien (on repart du haut) ou par Retour / Suivant
+history.scrollRestoration = 'manual';
+window.addEventListener('scroll', () => { if (shownPath != null) scrolls.set(shownPath, window.scrollY); tooltip.hidden = true; }, { passive: true });
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#/"]');
+  if (a && a.getAttribute('href') !== location.hash) byLink = true;
+  if (!e.target.closest('.term')) tooltip.hidden = true;
+});
+
+async function showPage(first) {
   if (cleanup) { cleanup(); cleanup = null; }
-  const path = location.hash.replace(/^#/, '') || '/';
-  document.getElementById('sidebar').classList.remove('open');
-  for (const [re, view, nav] of routes) {
-    const m = path.match(re);
-    if (m) {
-      document.querySelectorAll('.nav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === nav));
-      try { await view(...m.slice(1)); } catch (e) { console.error(e); app.innerHTML = `<h1>Oups</h1><p>Impossible de charger cette page : ${esc(e.message)}</p>`; }
-      window.scrollTo(0, 0);
-      return;
-    }
-  }
-  app.innerHTML = '<h1>Page introuvable</h1><p><a href="#/">Retour au tableau de bord</a></p>';
+  shownPath = null;
+  const path = currentPath();
+  const top = byLink ? 0 : scrolls.get(path) || 0;
+  byLink = false;
+  tooltip.hidden = true;
+  setMenu(false, { focus: false });
+  const route = findRoute(path);
+  setActive(route?.nav);
+  if (route) {
+    try { await route.view(...route.args); } catch (e) { console.error(e); app.innerHTML = `<h1>Oups</h1><p>Impossible de charger cette page : ${esc(e.message)}</p><div class="actions"><button class="btn primary" id="retryPage">Réessayer</button></div>`; document.getElementById('retryPage').addEventListener('click', router); }
+  } else app.innerHTML = '<h1>Page introuvable</h1><p><a href="#/">Retour au tableau de bord</a></p>';
+  const title = app.querySelector('h1')?.textContent.replace(/[^\p{L}\p{N}\p{P}\s]/gu, '').trim();
+  document.title = title && path !== '/' ? `${title} · MediLearn` : 'MediLearn';
+  // Le lecteur d'écran et le clavier repartent du début de la nouvelle page.
+  if (!first && !app.contains(document.activeElement)) app.focus({ preventScroll: true });
+  window.scrollTo(0, top);
+  shownPath = path;
+}
+
+// Une seule page à la fois : si on change de page pendant un chargement, seule la dernière demandée s'affiche.
+let routing = false; let again = false; let firstPage = true;
+async function router() {
+  if (routing) { again = true; return; }
+  routing = true;
+  try { do { again = false; await showPage(firstPage); firstPage = false; } while (again); } finally { routing = false; }
 }
 window.addEventListener('hashchange', router);
-document.getElementById('menuToggle').addEventListener('click', () => document.getElementById('sidebar').classList.toggle('open'));
+document.getElementById('skipLink').addEventListener('click', (e) => { e.preventDefault(); app.focus(); });
 
 /* ---------------- Helpers de progression ---------------- */
 function moduleStats(mod) {
@@ -80,16 +111,16 @@ async function viewHome() {
   app.innerHTML = `
     <h1>Bonjour 👋</h1>
     <p class="subtitle">${idx.tagline}</p>
-    <div class="grid">
+    <div class="actions">
+      <a class="btn primary" href="#/revision">🃏 Lancer ma session de révision</a>
+      <a class="btn" href="#/module/${next.m.id}">${next.m.emoji} Continuer : ${esc(next.m.title)}</a>
+    </div>
+    <div class="grid stats">
       <div class="card stat"><div class="value">${due}</div><div class="label">cartes à réviser aujourd'hui</div></div>
       <div class="card stat"><div class="value">${newLeft}</div><div class="label">nouvelles cartes disponibles aujourd'hui</div></div>
       <div class="card stat"><div class="value">${learned}<span style="font-size:1rem;color:var(--muted)"> / ${totalCards}</span></div><div class="label">cartes apprises</div></div>
       <div class="card stat"><div class="value">${store.streak()} 🔥</div><div class="label">jours d'affilée</div></div>
       <div class="card stat" title="Moyenne, sur les cartes déjà apprises, de la probabilité estimée par FSRS que tu t'en souviennes aujourd'hui."><div class="value">${retention == null ? '–' : `${retention} %`}</div><div class="label">rétention estimée (FSRS)</div></div>
-    </div>
-    <div class="actions">
-      <a class="btn primary" href="#/revision">🃏 Lancer ma session de révision</a>
-      <a class="btn" href="#/module/${next.m.id}">${next.m.emoji} Continuer : ${esc(next.m.title)}</a>
     </div>
     <h2>Activité sur 30 jours</h2>
     <div class="card">${activityChart(d.activity)}</div>
@@ -113,12 +144,14 @@ function activityChart(activity) {
   const max = Math.max(10, ...vals);
   const w = 600; const h = 120; const bw = w / 30;
   const bars = vals.map((v, i) => {
-    const bh = (v / max) * (h - 20);
-    return `<rect x="${i * bw + 2}" y="${h - 16 - bh}" width="${bw - 4}" height="${Math.max(bh, v ? 2 : 0)}" rx="2"><title>${days[i].toLocaleDateString('fr-FR')} : ${v}</title></rect>`;
+    const bh = (v / max) * (h - 4);
+    return `<rect x="${i * bw + 2}" y="${h - bh}" width="${bw - 4}" height="${Math.max(bh, v ? 2 : 0)}" rx="2"><title>${days[i].toLocaleDateString('fr-FR')} : ${v}</title></rect>`;
   }).join('');
-  const labels = [0, 10, 20, 29].map((i) => `<text x="${i === 0 ? 2 : i === 29 ? w - 2 : i * bw + bw / 2}" y="${h - 2}" text-anchor="${i === 0 ? 'start' : i === 29 ? 'end' : 'middle'}">${days[i].toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}</text>`).join('');
+  const labels = [0, 10, 20, 29].map((i) => `<span>${days[i].toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}</span>`).join('');
   const total = vals.reduce((a, b) => a + b, 0);
-  return `<svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Activité">${bars}${labels}</svg>
+  if (!total) return '<p>Ton activité apparaîtra ici après ta première révision.</p>';
+  return `<svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Activité : ${total} révisions et réponses en 30 jours">${bars}</svg>
+    <div class="chart-labels">${labels}</div>
     <p style="margin:6px 0 0;color:var(--muted);font-size:.85rem">${total} révisions et réponses sur les 30 derniers jours.</p>`;
 }
 
@@ -203,7 +236,6 @@ function renderCardList(el, mod) {
 }
 
 /* ---------------- Améliorations : termes, schémas, zoom ---------------- */
-const tooltip = document.getElementById('tooltip');
 function enhance(root) {
   root.querySelectorAll('.term').forEach((t) => {
     t.tabIndex = 0;
@@ -389,7 +421,7 @@ async function viewQcmRoute(moduleId) {
     app.innerHTML = '<h1>QCM : mélange de tous les modules</h1><div id="tab"></div>';
     return runQcm(document.getElementById('tab'), pool, null);
   }
-  if (moduleId) { location.hash = `#/module/${moduleId}/qcm`; return; }
+  if (moduleId) { location.replace(`#/module/${moduleId}/qcm`); return; }
   const d = store.get();
   app.innerHTML = `
     <h1>QCM</h1>
@@ -571,7 +603,7 @@ async function viewSchemaExercise(file, mode) {
       <button class="chip ${mode === 'liste' ? 'on' : ''}" data-m="liste">Choisir dans une liste</button>
       <button class="chip ${mode === 'memoire' ? 'on' : ''}" data-m="memoire">De mémoire (plus difficile)</button>
     </div>
-    <figure class="figure schema"><div class="schema-svg" id="svgbox"></div></figure>
+    <figure class="figure schema exercise"><div class="schema-svg" id="svgbox"></div></figure>
     <div id="answers"></div>
     <div class="actions"><button class="btn primary" id="check">Vérifier</button>${meta.module ? `<a class="btn" href="#/module/${meta.module}">Revoir la leçon</a>` : ''}</div>
     <div id="result"></div>`;
@@ -592,9 +624,11 @@ async function viewSchemaExercise(file, mode) {
     const anchor = it.g.getAttribute('data-anchor');
     if (anchor) [x, y] = anchor.split(',').map(Number);
     else { const b = it.g.getBBox(); x = b.x + b.width / 2; y = b.y + b.height / 2; }
+    // Sur un petit écran, le schéma est réduit : on grossit les pastilles pour qu'elles restent lisibles.
+    const r = Math.min(19, Math.max(14, 11 / (svg.getScreenCTM()?.a || 1)));
     const badge = document.createElementNS(NS, 'g');
     badge.setAttribute('class', 'badge'); badge.style.cursor = 'pointer';
-    badge.innerHTML = `<circle cx="${x}" cy="${y}" r="14" fill="#111827" stroke="#fff" stroke-width="2"/><text x="${x}" y="${y + 5}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="system-ui">${it.n}</text>`;
+    badge.innerHTML = `<circle cx="${x}" cy="${y}" r="${r}" fill="#111827" stroke="#fff" stroke-width="2"/><text x="${x}" y="${y + r * 0.36}" text-anchor="middle" font-size="${r}" font-weight="700" fill="#fff" font-family="system-ui">${it.n}</text>`;
     badge.addEventListener('click', () => document.getElementById(`ans${it.n}`)?.focus());
     svg.appendChild(badge); it.badge = badge;
   });
@@ -603,9 +637,9 @@ async function viewSchemaExercise(file, mode) {
   document.getElementById('answers').innerHTML = `<div class="question">${sorted.map((it) => `
     <label class="option" style="align-items:center"><strong style="min-width:28px">${it.n}.</strong>
       ${mode === 'liste'
-        ? `<select id="ans${it.n}" style="flex:1;font:inherit;padding:6px;border-radius:8px;border:1px solid var(--border);background:var(--panel);color:var(--text)"><option value="">— choisir —</option>${options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`
-        : `<input id="ans${it.n}" type="search" autocomplete="off" placeholder="Nom de l'élément ${it.n}" style="flex:1;max-width:none">`}
-      <span class="fbk" id="fb${it.n}" style="flex:1"></span></label>`).join('')}</div>`;
+        ? `<select id="ans${it.n}" style="flex:1;min-width:0;font:inherit;padding:6px;border-radius:8px;border:1px solid var(--border);background:var(--panel);color:var(--text)"><option value="">— choisir —</option>${options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`
+        : `<input id="ans${it.n}" type="search" autocomplete="off" placeholder="Nom de l'élément ${it.n}" style="flex:1;min-width:0;max-width:none">`}
+      <span class="fbk" id="fb${it.n}"></span></label>`).join('')}</div>`;
 
   document.getElementById('check').addEventListener('click', () => {
     let ok = 0;
@@ -689,7 +723,7 @@ async function viewAnimation(id) {
   app.innerHTML = `
     <div class="breadcrumb"><a href="#/animations">Animations</a> › ${esc(meta.titre)}</div>
     <h1>🎬 ${esc(meta.titre)}</h1>
-    <p class="subtitle">${mod ? `${mod.emoji} ${esc(mod.title)} · ` : ''}Appuie sur ▶ (ou la barre d'espace). Les flèches ← → passent d'une étape à l'autre.</p>
+    <p class="subtitle">${mod ? `${mod.emoji} ${esc(mod.title)} · ` : ''}Appuie sur ▶ pour lancer l'étape.<span class="kbd-only"> Au clavier : espace pour lire, ← → pour changer d'étape.</span></p>
     <div class="figure anim-figure"><div id="animBox"></div></div>
     <div class="actions">
       ${mod ? `<a class="btn" href="#/module/${mod.id}">📘 Revoir la leçon</a>` : ''}
@@ -785,7 +819,10 @@ function viewReglages() {
 
 /* ---------------- Démarrage ---------------- */
 srs.setRetention(store.get().settings.retention);
+renderNav(findRoute);
 router();
+// Demande au navigateur de ne pas effacer la progression pour gagner de la place.
+navigator.storage?.persist?.().catch(() => {});
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }

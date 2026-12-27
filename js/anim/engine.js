@@ -140,7 +140,8 @@ export function mount(root, def, { compact = false } = {}) {
       <button class="anim-btn play" data-act="play" title="Lecture / pause (espace)" aria-label="Lecture">▶</button>
       <button class="anim-btn" data-act="next" title="Étape suivante (→)" aria-label="Étape suivante">⏭</button>
       <div class="anim-track"><input type="range" min="0" max="1000" value="0" aria-label="Position dans l'animation"><div class="anim-ticks"></div></div>
-      <button class="anim-btn speed" data-act="speed" title="Vitesse">1×</button>
+      <button class="anim-btn speed" data-act="speed" title="Vitesse" aria-label="Vitesse de lecture">1×</button>
+      ${root.closest('.figure') ? '<button class="anim-btn" data-fullscreen title="Agrandir" aria-label="Agrandir">⛶</button>' : ''}
     </div>
     <div class="anim-options">
       <label><input type="checkbox" data-act="autopause" ${autoPause ? 'checked' : ''}> Pause à la fin de chaque étape</label>
