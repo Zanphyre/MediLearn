@@ -7,6 +7,8 @@ async function fetchText(url) {
   if (cache.has(url)) return cache.get(url);
   const p = fetch(url).then((r) => { if (!r.ok) throw new Error(`${url} : ${r.status}`); return r.text(); });
   cache.set(url, p);
+  // Un échec (réseau coupé) ne doit pas rester en mémoire : on réessaiera à la prochaine visite.
+  p.catch(() => cache.delete(url));
   return p;
 }
 

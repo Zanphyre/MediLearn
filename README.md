@@ -53,11 +53,17 @@ Les exercices de schémas et de flux sont déclarés dans `content/schemas.json`
 
 Créer `js/anim/defs/<id>.js` qui exporte une définition (titre, `viewBox`, `steps` avec leur instant de début, `duree`, `build(svg, ctx)` qui dessine et renvoie une fonction `update(t)`, `quiz`, et éventuellement des `variants`). `update(t)` doit dépendre uniquement du temps `t`, pour que le curseur, le retour en arrière et le mode « mouvement réduit » fonctionnent. Puis l'ajouter à `js/anim/registry.js` et à la liste `CORE` de `sw.js` (hors ligne).
 
+### Ajouter une page
+
+Ajouter une route dans `js/app.js` et une ligne dans `js/nav.js` avec le même identifiant. Sur téléphone, la hauteur de la barre d'onglets est dans la variable CSS `--tabbar` (0 sur ordinateur).
+
 ## Architecture
 
 ```
 index.html, css/, manifest.webmanifest, sw.js   coquille de l'app (PWA)
 js/app.js       routeur et vues
+js/nav.js       menu (barre latérale et onglets du téléphone)
+js/fullscreen.js  plein écran des schémas et animations
 js/store.js     stockage local de la progression
 js/sync*.js     synchronisation entre appareils (échange, fusion, interface, configuration)
 js/srs.js       algorithme de répétition espacée (FSRS-4.5)
